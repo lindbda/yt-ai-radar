@@ -606,6 +606,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="subtitle" id="metaLine"></div>
     </div>
     <div class="header-actions">
+      <a class="btn" href="./landing.html" style="text-decoration:none;">Overview</a>
       <button class="btn btn-coral" id="resetBtn">Reset Filters</button>
       <button class="btn" id="themeBtn">Light / Dark</button>
     </div>

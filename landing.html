@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT-AI Radar — Zero-Fluff AI Video Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #000a06;
+      --surface: #0a1a14;
+      --surface-2: #10241c;
+      --surface-3: #161818;
+      --border: #183328;
+      --border-strong: #275240;
+      --text: #ffffff;
+      --text-soft: #d9d9d9;
+      --muted: #828282;
+      --accent: #7affb4;
+      --accent-dim: rgba(122, 255, 180, 0.13);
+      --accent-border: rgba(122, 255, 180, 0.36);
+      --accent-ink: #001a10;
+      --coral: #ff6363;
+      --coral-dim: rgba(255, 99, 99, 0.13);
+      --coral-border: rgba(255, 99, 99, 0.38);
+      --amber: #fbbf24;
+      --amber-dim: rgba(251, 191, 36, 0.14);
+      --amber-border: rgba(251, 191, 36, 0.38);
+      --dock-bg: rgba(10, 26, 20, 0.82);
+      --keycap-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+      --card-shadow: 0 0 0 1px rgba(122, 255, 180, 0.06) inset, 0 18px 44px rgba(0, 0, 0, 0.52);
+    }
+    body.light {
+      --bg: #f4f5f4;
+      --surface: #ffffff;
+      --surface-2: #edf2ef;
+      --surface-3: #e4ece7;
+      --border: #d8e2dc;
+      --border-strong: #9cc4b0;
+      --text: #18181b;
+      --text-soft: #3f3f46;
+      --muted: #52525b;
+      --accent: #059669;
+      --accent-dim: rgba(5, 150, 105, 0.11);
+      --accent-border: rgba(5, 150, 105, 0.35);
+      --accent-ink: #ffffff;
+      --coral: #dc2626;
+      --coral-dim: rgba(220, 38, 38, 0.09);
+      --coral-border: rgba(220, 38, 38, 0.3);
+      --amber: #d97706;
+      --amber-dim: rgba(217, 119, 6, 0.11);
+      --amber-border: rgba(217, 119, 6, 0.32);
+      --dock-bg: rgba(255, 255, 255, 0.88);
+      --keycap-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 0 0 1px rgba(24, 24, 27, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+      --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 12px 28px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono {
+      font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Slim Frosted Top Nav (Basedash + Raycast) */
+    .nav-shell {
+      position: sticky; top: 14px; z-index: 50; padding: 0 20px; pointer-events: none;
+    }
+    .nav {
+      pointer-events: auto; max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 10px 14px; border-radius: 14px;
+      background: var(--dock-bg);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border); box-shadow: var(--card-shadow);
+    }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.92rem; letter-spacing: -0.02em; }
+    .brand-mark {
+      width: 24px; height: 24px; border-radius: 7px;
+      background: var(--accent-dim); border: 1px solid var(--accent-border);
+      display: grid; place-items: center; color: var(--accent); font-size: 0.72rem; font-weight: 700;
+    }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 0.83rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    @media (max-width: 720px) { .nav-links { display: none; } }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+
+    /* Tactile Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 8px; cursor: pointer;
+      font-family: inherit; font-size: 0.82rem; font-weight: 500;
+      box-shadow: var(--keycap-shadow); transition: border-color .15s, transform .12s, box-shadow .15s;
+    }
+    .btn:hover { border-color: var(--accent-border); transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+      font-weight: 600; box-shadow: 0 0 24px -4px rgba(122, 255, 180, 0.45);
+    }
+    .btn-primary:hover { opacity: 0.94; border-color: var(--accent); box-shadow: 0 0 32px -2px rgba(122, 255, 180, 0.65); }
+    .btn-lg { padding: 12px 22px; font-size: 0.9rem; border-radius: 999px; }
+
+    /* 21st.dev Fused Hero (AI Code Hero Beams + 3D Perspective Floating Glass Frame) */
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden;
+      padding: 84px 0 88px; text-align: center;
+    }
+    .hero-grid {
+      position: absolute; inset: 0; z-index: -2; pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(122, 255, 180, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(122, 255, 180, 0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+      -webkit-mask-image: radial-gradient(ellipse 78% 62% at 50% 24%, #000 30%, transparent 100%);
+      mask-image: radial-gradient(ellipse 78% 62% at 50% 24%, #000 30%, transparent 100%);
+    }
+    body.light .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(5, 150, 105, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(5, 150, 105, 0.1) 1px, transparent 1px);
+    }
+    .hero-bloom {
+      position: absolute; left: 50%; top: -70px; z-index: -1; pointer-events: none;
+      width: 900px; max-width: 120vw; height: 420px; transform: translateX(-50%);
+      background: radial-gradient(ellipse at center, rgba(16, 112, 76, 0.45) 0%, rgba(10, 58, 43, 0.18) 45%, transparent 75%);
+      filter: blur(22px);
+    }
+    body.light .hero-bloom {
+      background: radial-gradient(ellipse at center, rgba(16, 185, 129, 0.18) 0%, rgba(236, 253, 245, 0) 70%);
+    }
+    .beam-v {
+      position: absolute; left: 22%; width: 1px; height: 150px; z-index: -1; pointer-events: none;
+      background: linear-gradient(to bottom, transparent, var(--accent), transparent);
+      animation: beamV 6s cubic-bezier(.4,0,.2,1) infinite;
+    }
+    .beam-v.r { left: 78%; animation-delay: 2.8s; }
+    .beam-h-line {
+      position: absolute; top: 34%; left: 0; right: 0; height: 1px; z-index: -1; pointer-events: none;
+      background: linear-gradient(to right, transparent, rgba(122, 255, 180, 0.14), transparent);
+    }
+    .beam-h {
+      position: absolute; top: 0; height: 1px; width: 160px;
+      background: linear-gradient(to right, transparent, var(--accent), transparent);
+      animation: beamH 7s cubic-bezier(.4,0,.2,1) infinite;
+    }
+    @keyframes beamV {
+      0% { opacity: 0; top: -150px; }
+      15%, 85% { opacity: 0.75; }
+      100% { opacity: 0; top: 100%; }
+    }
+    @keyframes beamH {
+      0% { opacity: 0; left: -160px; }
+      15%, 85% { opacity: 0.85; }
+      100% { opacity: 0; left: 100%; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { box-shadow: 0 0 16px -3px rgba(122, 255, 180, 0.22); }
+      50% { box-shadow: 0 0 28px -2px rgba(122, 255, 180, 0.45); }
+    }
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes radarPulse {
+      0% { box-shadow: 0 0 0 0 rgba(122, 255, 180, 0.6); }
+      70% { box-shadow: 0 0 0 8px rgba(122, 255, 180, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(122, 255, 180, 0); }
+    }
+
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 6px 15px; border-radius: 999px;
+      background: var(--accent-dim); border: 1px solid var(--accent-border);
+      color: var(--accent); font-size: 0.72rem; font-weight: 500;
+      text-transform: uppercase; letter-spacing: 0.14em;
+      backdrop-filter: blur(10px); animation: glowPulse 2.6s ease-in-out infinite;
+    }
+    .pulse-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--accent); animation: radarPulse 2.2s infinite; }
+
+    .hero h1 {
+      margin: 22px auto 18px; max-width: 920px;
+      font-size: clamp(2.4rem, 5.4vw, 4.35rem); font-weight: 600;
+      line-height: 1.04; letter-spacing: -0.04em;
+      background: linear-gradient(180deg, var(--text) 40%, rgba(255, 255, 255, 0.62) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    body.light .hero h1 {
+      background: linear-gradient(180deg, #18181b 40%, #52525b 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero h1 .mint-span {
+      background: linear-gradient(90deg, var(--accent), #b8ffd8, var(--accent));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    body.light .hero h1 .mint-span {
+      background: linear-gradient(90deg, #059669, #10b981);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-sub {
+      margin: 0 auto; max-width: 640px;
+      font-size: clamp(1rem, 1.4vw, 1.15rem); color: var(--text-soft); opacity: 0.86;
+    }
+    .hero-ctas {
+      margin-top: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
+    }
+
+    /* 3D Perspective Showcase Frame + Floating Glass Layers (21st.dev @themeocean) */
+    .stage {
+      position: relative; margin: 54px auto 0; max-width: 980px;
+      perspective: 1200px;
+    }
+    .stage-3d {
+      position: relative; transform-style: preserve-3d;
+      transform: rotateX(7deg);
+      transition: transform .45s cubic-bezier(.2,.8,.2,1);
+    }
+    .stage:hover .stage-3d { transform: rotateX(1.5deg); }
+    .frame-glass {
+      background: var(--dock-bg);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-strong); border-radius: 18px;
+      padding: 18px; box-shadow: var(--card-shadow);
+      text-align: left;
+    }
+    .frame-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    .win-dots { display: inline-flex; gap: 6px; }
+    .win-dots span { width: 9px; height: 9px; border-radius: 999px; background: var(--border-strong); }
+    .win-dots span:first-child { background: var(--coral); opacity: 0.8; }
+    .win-dots span:nth-child(2) { background: var(--amber); opacity: 0.8; }
+    .win-dots span:nth-child(3) { background: var(--accent); opacity: 0.85; }
+    .frame-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ftab {
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--muted);
+      padding: 4px 11px; border-radius: 999px; font-size: 0.72rem; cursor: pointer;
+    }
+    .ftab.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+
+    .preview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+    .p-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+      padding: 12px; display: flex; flex-direction: column; gap: 7px;
+    }
+    .p-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .p-title { font-size: 0.84rem; font-weight: 600; letter-spacing: -0.015em; line-height: 1.3; }
+    .p-badge {
+      padding: 2px 7px; border-radius: 5px; font-size: 0.7rem; font-weight: 600; flex-shrink: 0;
+      background: var(--accent-dim); color: var(--accent); border: 1px solid var(--accent-border);
+    }
+    .p-meta { font-size: 0.7rem; color: var(--muted); }
+    .p-sum { font-size: 0.77rem; color: var(--text-soft); opacity: 0.9; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+    .float-layer {
+      position: absolute; z-index: 4; padding: 11px 14px; border-radius: 13px;
+      background: var(--dock-bg); backdrop-filter: blur(16px);
+      border: 1px solid var(--accent-border); box-shadow: var(--card-shadow);
+      text-align: left; animation: floatCard 4.2s ease-in-out infinite;
+    }
+    .float-tr { right: -18px; top: -22px; max-width: 245px; }
+    .float-bl { left: -18px; bottom: -20px; max-width: 240px; animation-delay: 1.6s; }
+    @media (max-width: 960px) { .float-layer { display: none; } }
+
+    /* Source Channel Ticker Strip (Basedash) */
+    .source-strip {
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      background: var(--surface); padding: 20px 0;
+    }
+    .source-label {
+      text-align: center; font-size: 0.7rem; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px;
+    }
+    .source-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .src-chip {
+      font-size: 0.75rem; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--text-soft);
+    }
+
+    /* Section Framing */
+    section.band { padding: 78px 0; }
+    .band-alt { background: rgba(10, 26, 20, 0.42); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    body.light .band-alt { background: var(--surface); }
+    .sec-eyebrow {
+      font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--accent); margin-bottom: 10px; font-weight: 500;
+    }
+    .sec-title {
+      margin: 0 0 12px; font-size: clamp(1.65rem, 3vw, 2.45rem); font-weight: 600;
+      letter-spacing: -0.03em; line-height: 1.12;
+    }
+    .sec-sub { margin: 0; max-width: 620px; color: var(--muted); font-size: 0.96rem; }
+
+    /* DataVendor Signal-Gap Thesis + Vertical-Tabbed Signal Explorer */
+    .thesis-grid {
+      margin-top: 34px; display: grid; grid-template-columns: 260px 1fr; gap: 18px; align-items: start;
+    }
+    @media (max-width: 820px) { .thesis-grid { grid-template-columns: 1fr; } }
+    .v-rail { display: flex; flex-direction: column; gap: 8px; }
+    .v-tab {
+      text-align: left; background: var(--surface); border: 1px solid var(--border);
+      padding: 13px 14px; border-radius: 12px; cursor: pointer; color: var(--text-soft);
+      font-family: inherit; transition: border-color .15s, background-color .15s;
+    }
+    .v-tab:hover { border-color: var(--border-strong); }
+    .v-tab.active {
+      background: var(--surface-2); border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent-border);
+    }
+    .v-tab strong { display: block; font-size: 0.88rem; color: var(--text); }
+    .v-tab span { display: block; font-size: 0.75rem; color: var(--muted); margin-top: 3px; }
+    .v-pane {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 20px; box-shadow: var(--card-shadow);
+    }
+    .signal-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 14px; }
+
+    /* Checkly Vertical Telemetry Spine (How the 5PM PT Pipeline Works) */
+    .spine { position: relative; margin-top: 42px; display: flex; flex-direction: column; gap: 28px; }
+    .spine::before {
+      content: ""; position: absolute; left: 20px; top: 10px; bottom: 10px; width: 1px;
+      background: linear-gradient(to bottom, var(--accent), var(--border-strong), transparent);
+    }
+    @media (max-width: 720px) { .spine::before { left: 16px; } }
+    .spine-step {
+      display: grid; grid-template-columns: 42px 1fr 1fr; gap: 20px; align-items: center;
+    }
+    @media (max-width: 820px) { .spine-step { grid-template-columns: 34px 1fr; } }
+    .spine-num {
+      width: 40px; height: 40px; border-radius: 10px; position: relative; z-index: 2;
+      background: var(--surface-2); border: 1px solid var(--accent-border);
+      display: grid; place-items: center; color: var(--accent); font-weight: 600; font-size: 0.8rem;
+      box-shadow: var(--keycap-shadow);
+    }
+    @media (max-width: 720px) { .spine-num { width: 32px; height: 32px; font-size: 0.72rem; } }
+    .spine-copy h3 { margin: 0 0 6px; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .spine-copy p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    .spine-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 15px 17px; box-shadow: var(--card-shadow); font-size: 0.78rem;
+    }
+    @media (max-width: 820px) { .spine-card { grid-column: 2; } }
+
+    /* Checkly 3x2 Capability Matrix + Signal Wave */
+    .cap-grid {
+      margin-top: 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px;
+    }
+    .cap-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; box-shadow: var(--card-shadow);
+    }
+    .cap-card h3 { margin: 8px 0 6px; font-size: 0.96rem; letter-spacing: -0.015em; }
+    .cap-card p { margin: 0; font-size: 0.83rem; color: var(--muted); }
+    .signal-wave {
+      margin-top: 30px; height: 54px; display: flex; align-items: flex-end; gap: 4px; overflow: hidden;
+      opacity: 0.65;
+    }
+    .signal-wave span {
+      flex: 1; background: linear-gradient(to top, var(--accent-dim), var(--accent));
+      border-radius: 3px 3px 0 0; min-width: 4px;
+    }
+
+    /* DataVendor FAQ Accordion */
+    .faq-list { margin-top: 28px; border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item summary {
+      padding: 16px 4px; cursor: pointer; font-weight: 500; font-size: 0.95rem;
+      list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .faq-item summary::after { content: "+"; color: var(--accent); font-family: 'Geist Mono', monospace; font-size: 1.1rem; }
+    .faq-item[open] summary::after { content: "−"; color: var(--coral); }
+    .faq-item p { margin: 0 0 16px; color: var(--muted); font-size: 0.87rem; max-width: 780px; }
+
+    /* Closing CTA + Footer */
+    .cta-box {
+      background: radial-gradient(ellipse at top, rgba(16, 102, 70, 0.35), var(--surface) 70%);
+      border: 1px solid var(--border-strong); border-radius: 22px;
+      padding: 52px 24px; text-align: center; box-shadow: var(--card-shadow);
+    }
+    body.light .cta-box {
+      background: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.14), var(--surface) 70%);
+    }
+    footer {
+      border-top: 1px solid var(--border); padding: 34px 0 48px; margin-top: 64px;
+      font-size: 0.8rem; color: var(--muted);
+    }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+  </style>
+</head>
+<body>
+
+<div class="nav-shell">
+  <nav class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark mono">YR</span>
+      <span>YT-AI Radar</span>
+    </a>
+    <div class="nav-links">
+      <a href="#explorer">Signal Explorer</a>
+      <a href="#pipeline">5 PM PT Pipeline</a>
+      <a href="#rubric">10-Point Rubric</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn" id="themeBtn">Light / Dark</button>
+      <a class="btn btn-primary" href="./index.html">Open Live Radar →</a>
+    </div>
+  </nav>
+</div>
+
+<main id="top">
+  <!-- 21st.dev Fused Hero -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-bloom"></div>
+    <div class="beam-v"></div>
+    <div class="beam-v r"></div>
+    <div class="beam-h-line"><div class="beam-h"></div></div>
+
+    <div class="wrap">
+      <div class="hero-pill mono">
+        <span class="pulse-dot"></span>
+        <span id="heroPillText">LIVE SIGNAL RADAR · 5:00 PM PT CLOUD RUN · 13 CHANNELS</span>
+      </div>
+
+      <h1>
+        Stop scrubbing AI hype.<br />
+        Watch only the <span class="mint-span">builds that ship.</span>
+      </h1>
+
+      <p class="hero-sub">
+        YT-AI Radar watches every new upload across 13 curated AI, Google Antigravity, and EdTech channels every day at 5:00 PM PT—stripping out Shorts, watching the real video via Gemini, and ranking what is actually worth your time.
+      </p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg" href="./index.html">Open Live Radar →</a>
+        <a class="btn btn-lg" href="#pipeline">See How It Scores</a>
+      </div>
+
+      <!-- 3D Perspective Showcase Frame + Floating Glass Layers -->
+      <div class="stage">
+        <div class="float-layer float-tr">
+          <div class="mono" style="font-size:0.68rem;color:var(--accent);">DAILY 5:00 PM PT SYNC</div>
+          <div id="floatRightVal" style="font-size:0.86rem;font-weight:600;margin-top:3px;">142 / 142 Deep-Verified</div>
+          <div class="mono" style="font-size:0.7rem;color:var(--muted);margin-top:2px;">Gemini Video + Chapters</div>
+        </div>
+        <div class="float-layer float-bl">
+          <div class="mono" style="font-size:0.68rem;color:var(--amber);">TOP CHANNEL · BAYESIAN M=5</div>
+          <div id="floatLeftVal" style="font-size:0.86rem;font-weight:600;margin-top:3px;">01 @BenAI92 · 8.82/10</div>
+          <div class="mono" style="font-size:0.7rem;color:var(--muted);margin-top:2px;">13 Must-Watch in 30d</div>
+        </div>
+
+        <div class="stage-3d">
+          <div class="frame-glass">
+            <div class="frame-top">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div class="win-dots"><span></span><span></span><span></span></div>
+                <span class="mono" style="font-size:0.72rem;color:var(--muted);">lindbda.github.io/yt-ai-radar</span>
+              </div>
+              <div class="frame-tabs" id="heroTabs">
+                <button class="ftab mono active" data-mode="mustwatch">Must-Watch (8–10)</button>
+                <button class="ftab mono" data-mode="antigravity">#antigravity</button>
+                <button class="ftab mono" data-mode="claude">#claude-code</button>
+                <button class="ftab mono" data-mode="channels">Top Channels</button>
+              </div>
+            </div>
+            <div class="preview-grid" id="heroPreviewGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Source Channels Ticker (Basedash) -->
+  <div class="source-strip">
+    <div class="wrap">
+      <div class="source-label mono">Monitored Signal Sources (Shorts &le; 90s Auto-Filtered)</div>
+      <div class="source-pills mono" id="sourceStrip"></div>
+    </div>
+  </div>
+
+  <!-- Signal Explorer (DataVendor Vertical Rail) -->
+  <section class="band" id="explorer">
+    <div class="wrap">
+      <div class="sec-eyebrow mono">Curated Signal Explorer</div>
+      <h2 class="sec-title">Every upload graded on real video evidence, not clickbait titles.</h2>
+      <p class="sec-sub">Switch views to preview live scored cards straight from the latest 30-day dataset—from Google Antigravity workflows to Claude Code builds and EdTech tools.</p>
+
+      <div class="thesis-grid">
+        <div class="v-rail" id="vRail">
+          <button class="v-tab active" data-cat="apex">
+            <strong>Apex Builds (10/10)</strong>
+            <span>Step-by-step reproducible systems</span>
+          </button>
+          <button class="v-tab" data-cat="antigravity">
+            <strong>Google Antigravity</strong>
+            <span>Agentic IDE, Swarm & Gemini 4</span>
+          </button>
+          <button class="v-tab" data-cat="education">
+            <strong>AI in Education</strong>
+            <span>Classroom & educator workflows</span>
+          </button>
+          <button class="v-tab" data-cat="sponsored">
+            <strong>Sponsored Reality Check</strong>
+            <span>Signal capped at 2/3 when paid</span>
+          </button>
+        </div>
+
+        <div class="v-pane">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <span class="mono" id="vPaneLabel" style="font-size:0.75rem;color:var(--accent);">LIVE SNAPSHOT // APEX BUILDS (10/10)</span>
+            <a class="mono" href="./index.html" style="font-size:0.75rem;color:var(--text-soft);">Filter all <span id="totalCountInline">142</span> videos →</a>
+          </div>
+          <div class="signal-list" id="vPaneGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vertical Telemetry Spine (Checkly) -->
+  <section class="band band-alt" id="pipeline">
+    <div class="wrap">
+      <div class="sec-eyebrow mono">Daily 5:00 PM PT Cloud Architecture</div>
+      <h2 class="sec-title">Automated from YouTube upload to live dashboard while your laptop is closed.</h2>
+      <p class="sec-sub">No fragile caption scrapers. No manual runs. A zero-dependency Python pipeline runs in GitHub Actions every evening.</p>
+
+      <div class="spine">
+        <div class="spine-step">
+          <div class="spine-num mono">01</div>
+          <div class="spine-copy">
+            <h3>Fetch &amp; Strip Shorts via YouTube Data API v3</h3>
+            <p>Scans the 30-day upload window across all channels in <code class="mono">channels.json</code>, skips livestreams and Shorts (&le; 90s), and extracts timestamped chapters.</p>
+          </div>
+          <div class="spine-card mono">
+            <div style="color:var(--accent);margin-bottom:4px;">$ python daily_update.py --skip-transcripts</div>
+            <div style="color:var(--muted);">[@BenAI92] 14 videos in window (skipped 1 &lt;= 90s)<br />[@dylandavisAI] 15 videos (skipped 86 &lt;= 90s)<br />[@nateherk] 24 videos (skipped 33 &lt;= 90s)</div>
+          </div>
+        </div>
+
+        <div class="spine-step">
+          <div class="spine-num mono">02</div>
+          <div class="spine-copy">
+            <h3>Gemini Native YouTube Video Comprehension</h3>
+            <p>Passes each new YouTube URL directly to Gemini (<code class="mono">file_data</code>) so the model watches demos and hears spoken steps—rotating cleanly across Free-tier Flash models.</p>
+          </div>
+          <div class="spine-card mono">
+            <div style="color:var(--accent);margin-bottom:4px;">basis: "Gemini Video + Description"</div>
+            <div style="color:var(--muted);">actionability: 3/3 · signal: 3/3 · demo_proof: 2/2<br />Auto-flags #sponsored-tool · Extracts timestamps</div>
+          </div>
+        </div>
+
+        <div class="spine-step">
+          <div class="spine-num mono">03</div>
+          <div class="spine-copy">
+            <h3>Bayesian Ranking &amp; GitHub Pages Deploy</h3>
+            <p>Ranks channels with confidence weighting (<code class="mono">m=5</code> prior) so small sample sizes can't hijack #1, compiles static Markdown + HTML, and pushes live at 5:00 PM PT.</p>
+          </div>
+          <div class="spine-card mono">
+            <div style="color:var(--accent);margin-bottom:4px;">cron: 0 0 * * * / 0 1 * * * (PT gate == 17)</div>
+            <div style="color:var(--muted);">Built 142 videos across 13 channels → index.html<br />Published: https://lindbda.github.io/yt-ai-radar/</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10-Point Rubric & Capabilities + Signal Wave (Checkly) -->
+  <section class="band" id="rubric">
+    <div class="wrap">
+      <div class="sec-eyebrow mono">The 10-Point Filter</div>
+      <h2 class="sec-title">Built to eliminate fluff, sponsors, and 20-minute intros.</h2>
+      <p class="sec-sub">Every video earns its score across four strict axes—making "Today" and "Last 7 Days" triage effortless.</p>
+
+      <div class="cap-grid">
+        <div class="cap-card">
+          <div class="mono" style="font-size:0.72rem;color:var(--accent);">01 / ACTIONABILITY (0–3)</div>
+          <h3>Reproducible Workflows First</h3>
+          <p>3/3 is reserved for step-by-step setups, prompts, or architectures you can actually replicate—not vague commentary.</p>
+        </div>
+        <div class="cap-card">
+          <div class="mono" style="font-size:0.72rem;color:var(--accent);">02 / SIGNAL-TO-NOISE (0–3)</div>
+          <h3>Sponsor &amp; Hype Caps</h3>
+          <p>Sponsored tool promos are automatically tagged <code class="mono" style="color:var(--coral);">#sponsored-tool</code> and capped at 2/3 Signal unless independent tests are shown.</p>
+        </div>
+        <div class="cap-card">
+          <div class="mono" style="font-size:0.72rem;color:var(--accent);">03 / LIVE PROOF (0–2)</div>
+          <h3>On-Screen Verification</h3>
+          <p>Full points require real builds, terminal runs, or controlled side-by-side benchmarks shown live on screen.</p>
+        </div>
+        <div class="cap-card">
+          <div class="mono" style="font-size:0.72rem;color:var(--accent);">04 / SHELF LIFE (0–2)</div>
+          <h3>Evergreen vs. Weekly News</h3>
+          <p>Separates durable patterns and Skills from ephemeral news roundups so top picks stay valuable weeks later.</p>
+        </div>
+        <div class="cap-card">
+          <div class="mono" style="font-size:0.72rem;color:var(--accent);">05 / TIME WINDOWS</div>
+          <h3>"What Came Out Today?"</h3>
+          <p>Filter immediately by Today, Last 48h, Last 7 Days, or Last 14 Days in Pacific Time without scrolling through older posts.</p>
+        </div>
+        <div class="cap-card">
+          <div class="mono" style="font-size:0.72rem;color:var(--accent);">06 / SHAREABLE STATIC WEB</div>
+          <h3>Zero Backend, Instant Load</h3>
+          <p>Self-contained HTML + embedded JSON hosted free on GitHub Pages—fast on desktop or mobile and ready to share via one link.</p>
+        </div>
+      </div>
+
+      <div class="signal-wave" id="signalWave" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- FAQ (DataVendor) -->
+  <section class="band band-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-eyebrow mono">System Notes &amp; FAQ</div>
+      <h2 class="sec-title">How it stays fast, free, and reliable.</h2>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How does Gemini understand videos without scraping YouTube transcripts?</summary>
+          <p>Instead of scraping captions (which YouTube blocks from cloud IPs), <code class="mono">daily_update.py</code> passes the public YouTube watch URL directly to the Gemini API via <code class="mono">file_data</code>, letting Gemini analyze both spoken audio and on-screen demos natively.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why is Top Channels ranked by Bayesian score instead of raw average?</summary>
+          <p>Raw averages let a channel with 1 or 2 videos jump to #1 ahead of high-output creators. Confidence weighting (<code class="mono">m = 5</code>) blends each channel's average with the global mean so #1 reflects both quality and consistency.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I add or remove monitored creators?</summary>
+          <p>Edit <code class="mono">channels.json</code> with any YouTube <code class="mono">@handle</code>. The next 5:00 PM PT GitHub Actions run automatically backfills that channel's 30-day window and rebuilds the dashboard.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does this cost anything to run every day?</summary>
+          <p>No—it runs on GitHub Actions public repo minutes, GitHub Pages static hosting, YouTube Data API v3 free daily quota, and your dedicated <code class="mono">YT-AI-Radar</code> Google AI Studio Free-tier key.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="band">
+    <div class="wrap">
+      <div class="cta-box">
+        <div class="sec-eyebrow mono">Ready To Triage Today's Uploads?</div>
+        <h2 class="sec-title" style="max-width:680px;margin:0 auto 14px;">Skip the noise. Jump straight into today's highest-signal AI videos.</h2>
+        <p class="sec-sub" style="margin:0 auto 26px;">Updated daily at 5:00 PM PT across 13 curated creators, complete with clickable timestamped chapters.</p>
+        <a class="btn btn-primary btn-lg" href="./index.html">Launch Live Radar Dashboard →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <div>
+      <strong style="color:var(--text);">YT-AI Practical Video Radar</strong> · Bioluminescent Command Radar Design System
+    </div>
+    <div class="mono" style="font-size:0.74rem;">
+      Geist + Metaview + Raycast · Lapa.ninja (Basedash · Checkly · DataVendor) · 21st.dev Hero
+    </div>
+  </div>
+</footer>
+
+<script>
+const FALLBACK = {
+  total_videos: 142,
+  channels: [
+    { channel: { handle: "@BenAI92", slug: "BenAI92", weighted_score: 8.82, avg_score: 9.21, video_count: 14, must_watch_count: 13, top_tags: ["claude","automation","mcp-and-tools"] } },
+    { channel: { handle: "@dylandavisAI", slug: "dylandavisAI", weighted_score: 8.74, avg_score: 9.07, video_count: 15, must_watch_count: 15, top_tags: ["claude","skills-and-prompts","chatgpt"] } },
+    { channel: { handle: "@jamesnocode", slug: "jamesnocode", weighted_score: 8.52, avg_score: 9.00, video_count: 8, must_watch_count: 6, top_tags: ["app-and-web-building","ai-agents","mcp-and-tools"] } },
+    { channel: { handle: "@JeffSu", slug: "JeffSu", weighted_score: 8.39, avg_score: 10.00, video_count: 2, must_watch_count: 2, top_tags: ["claude","chatgpt","gemini"] } },
+    { channel: { handle: "@RoboNuggets", slug: "RoboNuggets", weighted_score: 7.98, avg_score: 8.11, video_count: 9, must_watch_count: 6, top_tags: ["claude","claude-code","ai-agents"] } },
+    { channel: { handle: "@princeeliot", slug: "princeeliot", weighted_score: 7.98, avg_score: 8.12, video_count: 8, must_watch_count: 5, top_tags: ["ai-business","claude","claude-workspace"] } },
+    { channel: { handle: "@wearenocode", slug: "wearenocode", weighted_score: 7.87, avg_score: 7.92, video_count: 13, must_watch_count: 11, top_tags: ["claude","claude-code","automation"] } },
+    { channel: { handle: "@EricCurts", slug: "EricCurts", weighted_score: 7.79, avg_score: 8.00, video_count: 1, must_watch_count: 1, top_tags: ["gemini","education","skills-and-prompts"] } },
+    { channel: { handle: "@googleantigravity", slug: "googleantigravity", weighted_score: 7.61, avg_score: 7.50, video_count: 6, must_watch_count: 3, top_tags: ["gemini","antigravity","ai-agents"] } },
+    { channel: { handle: "@aiexplained-official", slug: "aiexplained", weighted_score: 7.59, avg_score: 7.33, video_count: 3, must_watch_count: 2, top_tags: ["claude","gemini","model-benchmarks"] } },
+    { channel: { handle: "@nicksaraev", slug: "nicksaraev", weighted_score: 7.20, avg_score: 7.05, video_count: 19, must_watch_count: 8, top_tags: ["claude","app-and-web-building","automation"] } },
+    { channel: { handle: "@nateherk", slug: "nateherk", weighted_score: 6.99, avg_score: 6.83, video_count: 24, must_watch_count: 8, top_tags: ["claude","claude-code","ai-business"] } },
+    { channel: { handle: "@PaulJLipsky", slug: "PaulJLipsky", weighted_score: 6.71, avg_score: 6.45, video_count: 20, must_watch_count: 6, top_tags: ["gemini","claude","chatgpt"] } }
+  ],
+  videos: [
+    { video_id: "KUtFranDRaw", url: "https://www.youtube.com/watch?v=KUtFranDRaw", channel_handle: "@jamesnocode", title: "Learn 90% of the NEW Google Antigravity in 20 Minutes (2026 Update)", upload_date: "2026-11-26", duration_label: "21m 24s", score: 10, tags: ["antigravity","gemini","ai-agents"], practical_summary: "Comprehensive tour and live Fridge Chef build in the redesigned Google Antigravity: Swarm, Marketplace plugins, /schedule, Voice Mode, and built-in browser testing." },
+    { video_id: "6JkQlMufzGE", url: "https://www.youtube.com/watch?v=6JkQlMufzGE", channel_handle: "@BenAI92", title: "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)", upload_date: "2026-11-27", duration_label: "17m 00s", score: 10, tags: ["claude","app-and-web-building"], practical_summary: "Hands-on masterclass in Claude Design 2.0 covering design systems, iterative UI components, and turning brand files into production-grade interfaces." },
+    { video_id: "IMSYKloMFrE", url: "https://www.youtube.com/watch?v=IMSYKloMFrE", channel_handle: "@RoboNuggets", title: "Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)", upload_date: "2026-11-23", duration_label: "16m 34s", score: 10, tags: ["claude","claude-code","skills-and-prompts"], practical_summary: "Walks through a 7-level maturity ladder shifting from brittle custom agent harnesses to modular, portable Claude Skills." },
+    { video_id: "0ZvYc-ztsnQ", url: "https://www.youtube.com/watch?v=0ZvYc-ztsnQ", channel_handle: "@EricCurts", title: "GEG Ohio - November 2026", upload_date: "2026-11-18", duration_label: "1h 52m", score: 8, tags: ["gemini","education","skills-and-prompts"], practical_summary: "Timestamped Ohio Google Educator Group roundup covering Gemini Skills, Student Hub, Google Classroom updates, and publishing Gemini apps to Google Sites." },
+    { video_id: "gwDGb9z_nHA", url: "https://www.youtube.com/watch?v=gwDGb9z_nHA", channel_handle: "@wearenocode", title: "Make ChatGPT & Claude Promote YOU for FREE (AEO + SEO)", upload_date: "2026-11-27", duration_label: "12m 38s", score: 9, tags: ["claude","chatgpt","sponsored-tool"], practical_summary: "5-step AEO/GEO workflow using Semrush AI Visibility and Claude to audit bot access, citation gaps, and weekly maintenance skills." }
+  ]
+};
+
+let LIVE = FALLBACK;
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function renderWave() {
+  const heights = [18,32,24,48,38,62,44,85,54,70,96,64,42,78,88,52,36,68,92,58,40,74,60,46,82,94,50,34,66,76,42,28,56,40,22];
+  document.getElementById("signalWave").innerHTML = heights.map(h => `<span style="height:${h}%"></span>`).join("");
+}
+
+function renderHeroPreview(mode) {
+  const grid = document.getElementById("heroPreviewGrid");
+  if (mode === "channels") {
+    grid.innerHTML = LIVE.channels.slice(0, 6).map((b, i) => {
+      const c = b.channel;
+      return `
+        <a class="p-card" href="./index.html">
+          <div class="p-head">
+            <span class="p-title mono">#0${i+1} ${esc(c.handle)}</span>
+            <span class="p-badge mono">${(c.weighted_score ?? c.avg_score).toFixed(2)}</span>
+          </div>
+          <div class="p-meta mono">${c.video_count} vids · ${c.must_watch_count} Must-Watch · avg ${c.avg_score.toFixed(2)}</div>
+          <div class="p-meta mono" style="color:var(--accent);">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</div>
+        </a>
+      `;
+    }).join("");
+    return;
+  }
+
+  let list = LIVE.videos;
+  if (mode === "mustwatch") list = list.filter(v => v.score >= 8);
+  else if (mode === "antigravity") list = list.filter(v => v.tags.includes("antigravity"));
+  else if (mode === "claude") list = list.filter(v => v.tags.includes("claude-code") || v.tags.includes("claude"));
+
+  grid.innerHTML = list.slice(0, 3).map(v => `
+    <a class="p-card" href="${esc(v.url)}" target="_blank" rel="noopener">
+      <div class="p-head">
+        <span class="p-title">${esc(v.title)}</span>
+        <span class="p-badge mono">${v.score}/10</span>
+      </div>
+      <div class="p-meta mono">${esc(v.channel_handle)} · ${esc(v.upload_date)} · ${esc(v.duration_label)}</div>
+      <div class="p-sum">${esc(v.practical_summary)}</div>
+    </a>
+  `).join("");
+}
+
+function renderExplorer(cat) {
+  const label = document.getElementById("vPaneLabel");
+  const grid = document.getElementById("vPaneGrid");
+  let list = LIVE.videos;
+  let title = "LIVE SNAPSHOT // APEX BUILDS (10/10)";
+
+  if (cat === "apex") {
+    list = list.filter(v => v.score === 10);
+  } else if (cat === "antigravity") {
+    list = list.filter(v => v.tags.includes("antigravity"));
+    title = "LIVE SNAPSHOT // GOOGLE ANTIGRAVITY";
+  } else if (cat === "education") {
+    list = list.filter(v => v.tags.includes("education"));
+    title = "LIVE SNAPSHOT // AI IN EDUCATION";
+  } else if (cat === "sponsored") {
+    list = list.filter(v => v.tags.includes("sponsored-tool"));
+    title = "LIVE SNAPSHOT // SPONSORED REALITY CHECK";
+  }
+
+  label.textContent = title;
+  grid.innerHTML = list.slice(0, 4).map(v => `
+    <a class="p-card" href="${esc(v.url)}" target="_blank" rel="noopener">
+      <div class="p-head">
+        <span class="p-title">${esc(v.title)}</span>
+        <span class="p-badge mono" style="${v.tags.includes('sponsored-tool') ? 'background:var(--coral-dim);color:var(--coral);border-color:var(--coral-border);' : ''}">${v.score}/10</span>
+      </div>
+      <div class="p-meta mono">${esc(v.channel_handle)} · ${esc(v.upload_date)} · ${esc(v.duration_label)}</div>
+      <div class="p-sum">${esc(v.practical_summary)}</div>
+    </a>
+  `).join("");
+}
+
+function hydrateAll() {
+  const chCount = LIVE.channels.length;
+  const totalV = LIVE.total_videos;
+  const topCh = LIVE.channels[0]?.channel;
+  const deepCount = LIVE.videos.filter(v => !v.source_basis || !v.source_basis.includes("Title")).length;
+
+  document.getElementById("heroPillText").textContent = `LIVE SIGNAL RADAR · 5:00 PM PT CLOUD RUN · ${chCount} CHANNELS`;
+  document.getElementById("totalCountInline").textContent = totalV;
+  document.getElementById("floatRightVal").textContent = `${deepCount || totalV} / ${totalV} Deep-Verified`;
+  if (topCh) {
+    document.getElementById("floatLeftVal").textContent = `01 ${topCh.handle} · ${(topCh.weighted_score ?? topCh.avg_score).toFixed(2)}/10`;
+  }
+  document.getElementById("sourceStrip").innerHTML = LIVE.channels.map(b =>
+    `<a class="src-chip" href="./index.html">${esc(b.channel.handle)} (${b.channel.video_count})</a>`
+  ).join("");
+
+  renderHeroPreview("mustwatch");
+  renderExplorer("apex");
+}
+
+document.getElementById("heroTabs").addEventListener("click", e => {
+  const btn = e.target.closest(".ftab");
+  if (!btn) return;
+  document.querySelectorAll(".ftab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderHeroPreview(btn.dataset.mode);
+});
+
+document.getElementById("vRail").addEventListener("click", e => {
+  const btn = e.target.closest(".v-tab");
+  if (!btn) return;
+  document.querySelectorAll(".v-tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderExplorer(btn.dataset.cat);
+});
+
+document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));
+
+renderWave();
+hydrateAll();
+
+fetch("./data/videos.json")
+  .then(r => r.ok ? r.json() : null)
+  .then(data => {
+    if (data && Array.isArray(data.videos) && data.videos.length) {
+      LIVE = data;
+      hydrateAll();
+    }
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>

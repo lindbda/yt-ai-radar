@@ -6,6 +6,7 @@ Previous setup conversation: [Setup & v1 Build](conversation://587fe8ff-77dd-486
 
 - **GitHub Repository (Public):** [lindbda/yt-ai-radar](https://github.com/lindbda/yt-ai-radar)
 - **Live GitHub Pages Dashboard:** https://lindbda.github.io/yt-ai-radar/
+- **Product Landing Page:** https://lindbda.github.io/yt-ai-radar/landing.html (`landing.html`, built with `DESIGN.md` + `lapa.ninja` [Basedash · Checkly · DataVendor] + `21st.dev` hero, dynamically hydrated from `data/videos.json`)
 - **Daily Cloud Automation:** `.github/workflows/daily-radar.yml` runs `daily_update.py --skip-transcripts` every day at **5:00 PM `America/Los_Angeles`** (dual `0 0 * * *` and `0 1 * * *` UTC cron + PT hour gate, plus manual `workflow_dispatch`) and commits updated `data/`, `Channels/`, `Summaries/`, and `index.html` back to `main`.
 - **Video-Level Ingestion:** `daily_update.py` passes each newly uploaded YouTube URL directly to the Gemini API (`file_data` / `file_uri`) so Gemini watches/listens to the actual video (with model rotation across `gemini-3-flash-preview`, `gemini-4-hydrogen`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, etc. and metadata fallback for >75-minute videos).
 - **Secrets Configured:**
