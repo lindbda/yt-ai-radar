@@ -136,7 +136,7 @@ def merge_data() -> dict[str, Any]:
     )
 
     canonical = {
-        "generated_at": dt.datetime.now().isoformat(timespec="seconds"),
+        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "cutoff_date": raw["cutoff_date"],
         "days": raw["days"],
         "total_videos": len(all_videos),
@@ -424,10 +424,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     /* Dedicated Dynamic Stats Strip */
     .stats-strip {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
       padding: 20px 0; border-bottom: 1px solid var(--line);
     }
-    @media (max-width: 720px) { .stats-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 680px) { .stats-strip { grid-template-columns: 1fr; } }
     .stat-box {
       background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
       padding: 14px 16px;
@@ -491,10 +491,32 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     /* Filter & Discovery Controls */
     .controls {
       background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
-      padding: 18px; margin: 18px 0; box-shadow: var(--shadow);
-      display: flex; flex-direction: column; gap: 13px;
+      padding: 16px 18px; margin: 18px 0; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 12px;
     }
     .controls-top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .drawer-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--tint); color: var(--ink); border: 1px solid var(--line);
+      border-radius: 999px; padding: 8px 14px; font-family: inherit; font-size: 0.84rem;
+      font-weight: 600; cursor: pointer; transition: all .15s; white-space: nowrap;
+    }
+    .drawer-btn:hover { border-color: var(--line-strong); background: var(--tint-hover); }
+    .drawer-btn.has-active {
+      background: var(--accent-soft); color: var(--accent); border-color: var(--accent-line);
+    }
+    .filter-drawer {
+      display: none; flex-direction: column; gap: 11px;
+      padding-top: 12px; border-top: 1px solid var(--line);
+    }
+    .filter-drawer.open { display: flex; }
+    .clear-link {
+      background: var(--sp-bg); color: var(--sp-fg); border: 1px solid var(--sp-line);
+      padding: 3px 10px; border-radius: 999px; font-family: inherit; font-size: 0.78rem;
+      font-weight: 600; cursor: pointer; transition: opacity .12s;
+    }
+    .clear-link:hover { opacity: 0.85; }
+    .clear-link[hidden] { display: none; }
     .tier-tabs {
       display: inline-flex; flex-wrap: wrap; gap: 6px;
       background: var(--tint); padding: 4px; border-radius: 999px; border: 1px solid var(--line);
@@ -714,11 +736,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <header class="masthead">
     <div class="brand-group">
       <a class="brand" href="#top">The Daily Cut<span class="brand-dot">.</span></a>
-      <span class="update-stamp" id="updateStamp">Updated daily at 5:00 PM PT</span>
+      <span class="update-stamp" id="updateStamp">Last updated</span>
     </div>
     <div class="nav-actions">
       <button class="btn btn-subtle" id="themeBtn" type="button">Charcoal Dark</button>
-      <button class="btn btn-subtle" id="resetBtn" type="button">Reset Filters</button>
       <button class="btn btn-primary" id="heroWatchBtn" type="button">▶ Watch Today's Pick</button>
     </div>
   </header>
@@ -772,14 +793,20 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <option value="views">Sort: Most Popular</option>
         <option value="shortest">Sort: Quickest Watch</option>
       </select>
+      <button class="drawer-btn" id="drawerToggleBtn" type="button" aria-expanded="false">Topics &amp; Dates ▾</button>
     </div>
-    <div class="pill-bar" id="windowBar"></div>
-    <div class="pill-bar" id="platformBar"></div>
-    <div class="pill-bar" id="tagBar"></div>
+    <div class="filter-drawer" id="filterDrawer">
+      <div class="pill-bar" id="windowBar"></div>
+      <div class="pill-bar" id="platformBar"></div>
+      <div class="pill-bar" id="tagBar"></div>
+    </div>
   </section>
 
   <div class="results-info">
-    <span id="resultsCount"></span>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+      <span id="resultsCount"></span>
+      <button class="clear-link" id="resetBtn" type="button" hidden>Clear filters ×</button>
+    </div>
     <span>Click a video thumbnail or chapter timestamp to watch right inside this page</span>
   </div>
 
@@ -975,6 +1002,21 @@ function closePlayer() {
   activeModalVideo = null;
 }
 
+function formatLastUpdated(iso) {
+  if (!iso) return "Last updated recently";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return `Last updated: ${iso}`;
+  const datePart = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    month: "short", day: "numeric", year: "numeric"
+  }).format(d);
+  const timePart = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    hour: "numeric", minute: "2-digit", timeZoneName: "short"
+  }).format(d);
+  return `Last updated: ${datePart} | ${timePart}`;
+}
+
 function renderHeroAndStats() {
   const topPicks = DATA.videos
     .filter(v => v.score >= 9)
@@ -982,7 +1024,7 @@ function renderHeroAndStats() {
   const preferChaptered = topPicks.find(v => v.chapters && v.chapters.length >= 2) || topPicks[0] || DATA.videos[0];
   spotlightVideo = preferChaptered;
 
-  document.getElementById("updateStamp").textContent = `Updated ${DATA.generated_at.slice(0, 10)} · Daily 5:00 PM PT`;
+  document.getElementById("updateStamp").textContent = formatLastUpdated(DATA.generated_at);
   document.getElementById("coverageStamp").textContent = `Window: ${DATA.cutoff_date} → ${DATA.generated_at.slice(0, 10)}`;
 
   if (spotlightVideo) {
@@ -1006,32 +1048,24 @@ function renderHeroAndStats() {
     document.getElementById("spotlightTitleBtn").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
   }
 
+  const newThisWeek = DATA.videos.filter(v => inTimeWindow(v, "7d")).length;
   const topCount = DATA.videos.filter(v => v.score >= 9).length;
-  const fullWatched = DATA.videos.filter(v =>
-    v.source_basis.includes("Video") || v.source_basis.includes("Chapters") || v.source_basis.includes("Transcript")
-  ).length;
-  const fullPct = Math.round((fullWatched / Math.max(1, DATA.total_videos)) * 100);
 
   document.getElementById("statsStrip").innerHTML = `
     <div class="stat-box">
-      <div class="stat-label">Videos Reviewed</div>
-      <div class="stat-val">${DATA.total_videos}</div>
-      <div class="stat-sub">Last ${DATA.days} days</div>
+      <div class="stat-label">New This Week</div>
+      <div class="stat-val">${newThisWeek}</div>
+      <div class="stat-sub">Published in last 7 days</div>
     </div>
     <div class="stat-box">
       <div class="stat-label">Top Picks</div>
       <div class="stat-val" style="color:var(--accent);">${topCount}</div>
-      <div class="stat-sub">Practical, hands-on guides</div>
+      <div class="stat-sub">Standout, hands-on guides</div>
     </div>
     <div class="stat-box">
       <div class="stat-label">Creators Tracked</div>
       <div class="stat-val">${DATA.channels.length}</div>
-      <div class="stat-sub">Educators & builders</div>
-    </div>
-    <div class="stat-box">
-      <div class="stat-label">Watched in Full</div>
-      <div class="stat-val">${fullPct}%</div>
-      <div class="stat-sub">${fullWatched} of ${DATA.total_videos} videos</div>
+      <div class="stat-sub">Builders &amp; everyday teachers</div>
     </div>
   `;
 }
@@ -1162,6 +1196,17 @@ function renderCards() {
 
   document.getElementById("resultsCount").textContent = `Showing ${list.length} of ${DATA.total_videos} videos`;
 
+  const drawerCount = state.tags.size + (state.window !== "all" ? 1 : 0);
+  const drawerBtn = document.getElementById("drawerToggleBtn");
+  const isDrawerOpen = document.getElementById("filterDrawer").classList.contains("open");
+  drawerBtn.classList.toggle("has-active", drawerCount > 0);
+  drawerBtn.textContent = drawerCount > 0
+    ? `Topics & Dates (${drawerCount}) ${isDrawerOpen ? "▴" : "▾"}`
+    : `Topics & Dates ${isDrawerOpen ? "▴" : "▾"}`;
+
+  const hasFilters = state.channel !== "all" || state.tier !== "all" || state.window !== "all" || state.tags.size > 0 || q !== "";
+  document.getElementById("resetBtn").hidden = !hasFilters;
+
   const grid = document.getElementById("cardsGrid");
   if (list.length === 0) {
     grid.innerHTML = `<div class="empty-state">No videos match these filters yet. Try clearing a topic or changing the timeframe.</div>`;
@@ -1256,6 +1301,12 @@ document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(btn =>
 const searchEl = document.getElementById("searchInput");
 searchEl.addEventListener("input", e => { state.search = e.target.value; renderCards(); });
 document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderCards(); });
+document.getElementById("drawerToggleBtn").addEventListener("click", () => {
+  const drawer = document.getElementById("filterDrawer");
+  const open = drawer.classList.toggle("open");
+  document.getElementById("drawerToggleBtn").setAttribute("aria-expanded", String(open));
+  renderCards();
+});
 document.getElementById("resetBtn").addEventListener("click", () => {
   state.channel = "all"; state.tags.clear(); state.search = ""; state.tier = "all"; state.sort = "picks"; state.window = "all";
   searchEl.value = "";
