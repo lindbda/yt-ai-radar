@@ -1,6 +1,6 @@
 # @EricCurts (Eric Curts) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 1 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.0 / 10 | **Must-Watch (8–10):** 1
 - **Top Tags:** `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news`

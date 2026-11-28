@@ -3,264 +3,213 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cutline AI — Pre-Screened AI Workflows, Ranked by Live Proof</title>
+  <title>AI Briefing — Structured Intelligence From 13 AI Creators</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #000a06; --surface: #0a1a14; --surface-2: #10241c;
-      --border: #183328; --border-strong: #275240;
-      --text: #ffffff; --text-soft: #d9d9d9; --muted: #828282;
-      --accent: #7affb4; --accent-dim: rgba(122, 255, 180, 0.13);
-      --accent-border: rgba(122, 255, 180, 0.36); --accent-ink: #001a10;
-      --coral: #ff6363; --coral-dim: rgba(255, 99, 99, 0.13); --coral-border: rgba(255, 99, 99, 0.38);
-      --amber: #fbbf24; --dock-bg: rgba(10, 26, 20, 0.84);
-      --keycap: inset 0 1px 0 rgba(255,255,255,.08), 0 0 0 1px rgba(255,255,255,.08), inset 0 -1px 0 rgba(0,0,0,.45);
-      --shadow: 0 0 0 1px rgba(122,255,180,.06) inset, 0 18px 44px rgba(0,0,0,.5);
-    }
-    body.light {
-      --bg: #f4f5f4; --surface: #ffffff; --surface-2: #edf2ef;
-      --border: #d8e2dc; --border-strong: #9cc4b0;
-      --text: #18181b; --text-soft: #3f3f46; --muted: #52525b;
-      --accent: #059669; --accent-dim: rgba(5, 150, 105, 0.11);
-      --accent-border: rgba(5, 150, 105, 0.35); --accent-ink: #ffffff;
-      --coral: #dc2626; --coral-dim: rgba(220, 38, 38, 0.09); --coral-border: rgba(220, 38, 38, 0.3);
-      --amber: #d97706; --dock-bg: rgba(255, 255, 255, 0.9);
-      --keycap: inset 0 1px 0 rgba(255,255,255,.9), 0 0 0 1px rgba(24,24,27,.08), 0 1px 2px rgba(0,0,0,.06);
-      --shadow: 0 1px 2px rgba(0,0,0,.05), 0 12px 28px rgba(15,23,42,.06);
+      --bg: #f1f5f9; --surface: #ffffff; --tint: #e2e8f0;
+      --ink: #0f172a; --muted: #475569; --line: #cbd5e1;
+      --cobalt: #1d4ed8; --cobalt-soft: #eff6ff; --cobalt-line: #bfdbfe;
+      --red: #b91c1c; --red-soft: #fef2f2;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    html, body { max-width: 100%; overflow-x: hidden; }
+    html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
     body {
-      margin: 0; font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.55; -webkit-font-smoothing: antialiased;
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: 'IBM Plex Sans', -apple-system, sans-serif; line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
-    .mono { font-family: 'Geist Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .mono { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
     a { color: inherit; text-decoration: none; }
-    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 
-    .nav-shell { position: sticky; top: 14px; z-index: 50; padding: 0 20px; }
-    .nav {
-      max-width: 1160px; margin: 0 auto; padding: 10px 14px; border-radius: 14px;
-      background: var(--dock-bg); backdrop-filter: blur(16px); border: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-      box-shadow: var(--shadow);
-    }
-    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.94rem; letter-spacing: -0.02em; }
-    .mark {
-      width: 24px; height: 24px; border-radius: 7px; background: var(--accent-dim);
-      border: 1px solid var(--accent-border); display: grid; place-items: center; color: var(--accent); font-size: 0.72rem; font-weight: 700;
-    }
-    .var-switch { display: inline-flex; gap: 4px; background: var(--surface-2); padding: 3px; border-radius: 999px; border: 1px solid var(--border); }
-    .var-pill { font-size: 0.72rem; padding: 4px 10px; border-radius: 999px; color: var(--muted); font-weight: 500; }
-    .var-pill.active { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
-    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; flex-wrap: wrap; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; font-size: 0.96rem; letter-spacing: -0.02em; }
+    .sq { width: 22px; height: 22px; border-radius: 5px; background: var(--cobalt); color: #fff; display: grid; place-items: center; font-size: 0.72rem; }
+    .var-switch { display: inline-flex; gap: 4px; background: var(--bg); padding: 3px; border-radius: 8px; border: 1px solid var(--line); }
+    .var-pill { font-size: 0.72rem; padding: 4px 10px; border-radius: 6px; color: var(--muted); font-weight: 500; }
+    .var-pill.active { background: var(--cobalt); color: #fff; }
     .btn {
-      display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 8px;
-      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      font-family: inherit; font-size: 0.82rem; font-weight: 500; cursor: pointer; box-shadow: var(--keycap);
-      transition: border-color .15s, transform .12s;
+      display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 7px;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      font-weight: 600; font-size: 0.84rem; cursor: pointer;
     }
-    .btn:hover { border-color: var(--accent-border); transform: translateY(-1px); }
-    .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
-    .btn-lg { padding: 12px 22px; font-size: 0.9rem; border-radius: 999px; }
+    .btn:hover { border-color: var(--ink); }
+    .btn-blue { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+    .btn-blue:hover { background: #1e40af; border-color: #1e40af; }
 
-    /* Hero (Recall + Feedly Editorial Trust) */
-    .hero { position: relative; isolation: isolate; overflow: hidden; padding: 78px 0 70px; text-align: center; }
-    .hero-bloom {
-      position: absolute; left: 50%; top: -80px; z-index: -1; width: 920px; max-width: 120vw; height: 420px;
-      transform: translateX(-50%); pointer-events: none; filter: blur(24px);
-      background: radial-gradient(ellipse, rgba(16,112,76,.42) 0%, rgba(10,58,43,.16) 45%, transparent 75%);
+    /* Crisp Swiss Grid Hero */
+    .hero {
+      padding: 58px 0 54px; background: var(--surface); border-bottom: 1px solid var(--line);
+      background-image: linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+      background-size: 44px 44px;
     }
-    body.light .hero-bloom { background: radial-gradient(ellipse, rgba(16,185,129,.16) 0%, transparent 70%); }
-    .eyebrow {
-      font-size: 0.73rem; letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--accent); font-weight: 600;
+    .kicker {
+      display: inline-block; padding: 4px 10px; border-radius: 5px;
+      background: var(--cobalt-soft); border: 1px solid var(--cobalt-line); color: var(--cobalt);
+      font-size: 0.72rem; font-weight: 600; margin-bottom: 16px;
     }
     .hero h1 {
-      margin: 16px auto; max-width: 880px; font-size: clamp(2.35rem, 4.9vw, 3.95rem);
-      font-weight: 600; line-height: 1.05; letter-spacing: -0.04em;
+      margin: 0 0 16px; max-width: 820px; font-size: clamp(2.15rem, 4.3vw, 3.35rem);
+      font-weight: 700; line-height: 1.08; letter-spacing: -0.03em;
     }
-    .hero h1 span { color: var(--accent); }
-    .hero-sub { margin: 0 auto; max-width: 640px; font-size: 1.05rem; color: var(--text-soft); opacity: 0.88; }
-    .hero-ctas { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .hero-sub { margin: 0 0 26px; max-width: 640px; font-size: 1.02rem; color: var(--muted); }
+    .metrics-bar {
+      margin-top: 38px; display: grid; grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden;
+    }
+    @media (max-width: 720px) { .metrics-bar { grid-template-columns: repeat(2, 1fr); } }
+    .m-cell { padding: 16px 18px; border-right: 1px solid var(--line); }
+    .m-cell:last-child { border-right: none; }
+    .m-cell strong { display: block; font-size: 1.5rem; color: var(--cobalt); }
+    .m-cell span { font-size: 0.75rem; color: var(--muted); }
 
-    /* Feedly 3-Stage Collect -> Analyze -> Deliver Tabs */
-    .workflow-box {
-      margin: 46px auto 0; max-width: 960px; text-align: left;
-      background: var(--surface); border: 1px solid var(--border-strong); border-radius: 18px;
-      padding: 20px; box-shadow: var(--shadow);
+    /* Workflow Switcher + Comparison */
+    .band { padding: 54px 0; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tab {
+      padding: 8px 14px; border-radius: 7px; border: 1px solid var(--line); background: var(--bg);
+      color: var(--muted); font-family: inherit; font-weight: 600; font-size: 0.82rem; cursor: pointer;
     }
-    .wf-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
-    @media (max-width: 640px) { .wf-tabs { grid-template-columns: 1fr; } }
-    .wf-tab {
-      text-align: left; padding: 12px 14px; border-radius: 10px; cursor: pointer;
-      background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); font-family: inherit;
+    .tab.active { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+    .tab-body { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; }
+    @media (max-width: 720px) { .tab-body { grid-template-columns: 1fr; } }
+    .code-box {
+      background: #0f172a; color: #e2e8f0; border-radius: 9px; padding: 16px;
+      font-size: 0.78rem; line-height: 1.65;
     }
-    .wf-tab.active { border-color: var(--accent); color: var(--text); box-shadow: 0 0 0 1px var(--accent-border); }
-    .wf-tab strong { display: block; font-size: 0.86rem; color: var(--text); }
-    .wf-tab span { font-size: 0.74rem; }
-    .wf-panel {
-      padding: 16px; border-radius: 12px; background: var(--bg); border: 1px solid var(--border);
-      display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: center;
-    }
-    @media (max-width: 720px) { .wf-panel { grid-template-columns: 1fr; } }
 
-    /* What Makes the Cut vs What Gets Filtered */
-    section.band { padding: 72px 0; border-top: 1px solid var(--border); }
-    .sec-eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--accent); margin-bottom: 8px; }
-    .sec-title { margin: 0 0 10px; font-size: clamp(1.6rem, 2.8vw, 2.3rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.12; }
-    .sec-sub { margin: 0; max-width: 620px; color: var(--muted); font-size: 0.95rem; }
+    .split-table { margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 760px) { .split-table { grid-template-columns: 1fr; } }
+    .box-good { background: var(--surface); border: 1px solid var(--cobalt-line); border-left: 4px solid var(--cobalt); border-radius: 10px; padding: 20px; }
+    .box-bad { background: var(--surface); border: 1px solid #fecaca; border-left: 4px solid var(--red); border-radius: 10px; padding: 20px; }
 
-    .compare-grid { margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    @media (max-width: 760px) { .compare-grid { grid-template-columns: 1fr; } }
-    .cut-card {
-      background: var(--surface); border: 1px solid var(--accent-border); border-radius: 16px;
-      padding: 22px; box-shadow: var(--shadow);
-    }
-    .skip-card {
-      background: var(--surface); border: 1px solid var(--coral-border); border-radius: 16px;
-      padding: 22px; box-shadow: var(--shadow);
-    }
-    .badge-mint {
-      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 0.72rem; font-weight: 600;
-      background: var(--accent-dim); color: var(--accent); border: 1px solid var(--accent-border);
-    }
-    .badge-coral {
-      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 0.72rem; font-weight: 600;
-      background: var(--coral-dim); color: var(--coral); border: 1px solid var(--coral-border);
-    }
-    .rubric-line { margin-top: 14px; font-size: 0.76rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 12px; }
-
-    .cta-panel {
-      background: radial-gradient(ellipse at top, rgba(16,102,70,.32), var(--surface) 70%);
-      border: 1px solid var(--border-strong); border-radius: 20px; padding: 48px 24px; text-align: center;
-      box-shadow: var(--shadow);
-    }
-    footer { padding: 28px 0 44px; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--muted); }
-    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    footer { background: var(--surface); border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 0.78rem; color: var(--muted); }
+    .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
   </style>
 </head>
 <body>
-<div class="nav-shell">
-  <nav class="nav">
-    <a class="brand" href="./landing-v2.html"><span class="mark mono">CA</span><span>Cutline AI</span></a>
-    <div class="var-switch mono" aria-label="Landing page variations">
-      <a class="var-pill" href="./landing-v1.html">V1 · SignalBrief</a>
-      <a class="var-pill active" href="./landing-v2.html">V2 · Cutline AI</a>
-      <a class="var-pill" href="./landing-v3.html">V3 · WatchLess</a>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="./landing-v2.html"><span class="sq mono">AB</span><span>AI Briefing</span></a>
+    <div class="var-switch mono">
+      <a class="var-pill" href="./landing-v1.html">V1 · Editorial</a>
+      <a class="var-pill active" href="./landing-v2.html">V2 · Swiss Blue</a>
+      <a class="var-pill" href="./landing-v3.html">V3 · Charcoal Gold</a>
     </div>
-    <div class="nav-actions">
-      <button class="btn" id="themeBtn">Light / Dark</button>
-      <a class="btn btn-primary" href="./index.html">Browse Must-Watch Builds →</a>
-    </div>
-  </nav>
-</div>
+    <a class="btn btn-blue" href="./index.html">Open Briefing Console →</a>
+  </div>
+</header>
 
 <main>
   <section class="hero">
-    <div class="hero-bloom"></div>
     <div class="wrap">
-      <div class="eyebrow mono">V2 · EDITORIAL AI FILTER &amp; PROOF LAB</div>
-      <h1>AI YouTube is noisy.<br />Your watchlist <span>shouldn't be.</span></h1>
+      <div class="kicker mono" id="swissKicker">DAILY 5:00 PM PT BRIEFING · NO LOGIN REQUIRED</div>
+      <h1>Practical AI tutorials, pre-watched and graded for real work.</h1>
       <p class="hero-sub">
-        AI gave everyone the same tools—curated proof is your edge. Cutline AI screens 13 top builders daily, flags paid hype, and surfaces only reproducible workflows.
+        Stop gambling 25 minutes on a vague YouTube thumbnail. AI Briefing checks 13 trusted channels every afternoon, verifies the live demo, and hands you the score, summary, and chapter timestamps.
       </p>
-      <div class="hero-ctas">
-        <a class="btn btn-primary btn-lg" href="./index.html">Browse Must-Watch Builds →</a>
-        <a class="btn btn-lg" href="#cutline">See What Makes the Cut</a>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a class="btn btn-blue" href="./index.html">Open Briefing Console →</a>
+        <a class="btn" href="#pipeline">Inspect the 3-Step Pipeline</a>
       </div>
 
-      <div class="workflow-box">
-        <div class="wf-tabs" id="wfTabs">
-          <button class="wf-tab active" data-step="collect"><strong>01 · Collect</strong><span>13 pre-screened AI, Antigravity &amp; EdTech channels</span></button>
-          <button class="wf-tab" data-step="analyze"><strong>02 · Verify Proof</strong><span>Gemini watches the video &amp; caps paid sponsors</span></button>
-          <button class="wf-tab" data-step="deliver"><strong>03 · Deliver</strong><span>Daily 5:00 PM PT dashboard + chapters</span></button>
-        </div>
-        <div class="wf-panel" id="wfPanel"></div>
+      <div class="metrics-bar">
+        <div class="m-cell"><strong class="mono" id="mVideos">142</strong><span>Full-length videos (30d)</span></div>
+        <div class="m-cell"><strong class="mono" id="mCreators">13</strong><span>Vetted AI &amp; EdTech creators</span></div>
+        <div class="m-cell"><strong class="mono" id="mMust">86</strong><span>Passed Must-Watch (8–10)</span></div>
+        <div class="m-cell"><strong class="mono">5:00 PM</strong><span>Automated PT daily run</span></div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="cutline">
+  <section class="band" id="pipeline">
     <div class="wrap">
-      <div class="sec-eyebrow mono">Evidence-Backed Curation</div>
-      <h2 class="sec-title">See why a 10/10 passes—and why fluff gets cut.</h2>
-      <p class="sec-sub">Every video is scored out of 10 across Actionability (0–3), Signal-to-Noise (0–3), Live Proof (0–2), and Shelf Life (0–2).</p>
-
-      <div class="compare-grid" id="compareGrid">
-        <div class="cut-card">
-          <span class="badge-mint mono">PASSES CUTLINE · 10/10 MUST-WATCH</span>
-          <h3 id="passTitle" style="margin:12px 0 6px;font-size:1.1rem;">Learn 90% of the NEW Google Antigravity in 20 Minutes</h3>
-          <p id="passMeta" class="mono" style="font-size:0.75rem;color:var(--muted);margin:0 0 10px;">@jamesnocode · 21m 24s · Gemini Video + Chapters</p>
-          <p id="passSum" style="font-size:0.86rem;color:var(--text-soft);margin:0;">End-to-end working Fridge Chef build with Swarm, /schedule automations, Voice Mode, and live browser testing—immediately reproducible.</p>
-          <div class="rubric-line mono"><span>ACT 3/3</span><span>SIG 3/3</span><span>DEMO 2/2</span><span>SHELF 2/2</span></div>
+      <div class="panel">
+        <div class="tabs" id="wfTabs">
+          <button class="tab active" data-k="collect">01 · Filter Shorts &amp; Fetch</button>
+          <button class="tab" data-k="watch">02 · Gemini Video Analysis</button>
+          <button class="tab" data-k="rank">03 · Bayesian Ranking</button>
         </div>
+        <div class="tab-body" id="wfBody"></div>
+      </div>
 
-        <div class="skip-card">
-          <span class="badge-coral mono">FILTERED DOWN · 3/10 SKIP / LIGHT</span>
-          <h3 style="margin:12px 0 6px;font-size:1.1rem;">Sponsored Hardware Spot / Hype Announcement</h3>
-          <p class="mono" style="font-size:0.75rem;color:var(--muted);margin:0 0 10px;">#sponsored-tool · 2m 00s · Signal capped</p>
-          <p style="font-size:0.86rem;color:var(--text-soft);margin:0;">Short sponsored showcase or launch-day reaction without independent benchmarks or copyable workflows. Automatically flagged and pushed below the cutline.</p>
-          <div class="rubric-line mono"><span>ACT 1/3</span><span>SIG 1/3</span><span>DEMO 1/2</span><span>SHELF 0/2</span></div>
+      <div class="split-table">
+        <div class="box-good">
+          <div class="mono" style="font-size:0.72rem;color:var(--cobalt);font-weight:600;">HIGH SIGNAL · 10/10 MUST-WATCH</div>
+          <h3 id="goodTitle" style="margin:8px 0 6px;font-size:1.05rem;">Learn 90% of the NEW Google Antigravity in 20 Minutes</h3>
+          <p id="goodMeta" class="mono" style="font-size:0.74rem;color:var(--muted);margin:0 0 10px;">@jamesnocode · 21m 24s · 3/3 Actionability · 2/2 Live Proof</p>
+          <p id="goodSum" style="margin:0;font-size:0.87rem;color:var(--muted);">Full step-by-step build with verified on-screen output and zero filler.</p>
+        </div>
+        <div class="box-bad">
+          <div class="mono" style="font-size:0.72rem;color:var(--red);font-weight:600;">FLAGGED · 3/10 SKIP / LIGHT</div>
+          <h3 style="margin:8px 0 6px;font-size:1.05rem;">Sponsored Product Plug / Launch Reaction</h3>
+          <p class="mono" style="font-size:0.74rem;color:var(--muted);margin:0 0 10px;">#sponsored-tool · Signal capped at 2/3</p>
+          <p style="margin:0;font-size:0.87rem;color:var(--muted);">Paid placements and surface-level hype are automatically tagged and pushed below the cutline.</p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section class="band">
-    <div class="wrap">
-      <div class="cta-panel">
-        <div class="sec-eyebrow mono">Goal: Trust Every Click Before You Press Play</div>
-        <h2 class="sec-title" style="max-width:640px;margin:0 auto 12px;">Your pre-screened AI library is live.</h2>
-        <p class="sec-sub" style="margin:0 auto 24px;">Filter by Today, Antigravity, Claude Code, Education, or search any tool across 30 days of verified videos.</p>
-        <a class="btn btn-primary btn-lg" href="./index.html">Open Cutline Dashboard →</a>
+      <div style="margin-top:28px;text-align:center;">
+        <a class="btn btn-blue" href="./index.html">Launch Interactive Dashboard →</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap foot-row">
-    <div><strong style="color:var(--text);">Cutline AI</strong> · Variation 2 (Editorial Filter &amp; Proof Lab · Recall + Feedly Framing)</div>
-    <div class="mono"><a href="./index.html">Dashboard</a> · <a href="./landing-v1.html">Try V1</a> · <a href="./landing-v3.html">Try V3</a></div>
+  <div class="wrap foot-flex">
+    <div><strong style="color:var(--ink);">AI Briefing</strong> · Variation 2 (Cool Swiss Utility · IBM Plex + Cobalt Blue)</div>
+    <div class="mono"><a href="./index.html">Dashboard</a> · <a href="./landing-v1.html">View V1</a> · <a href="./landing-v3.html">View V3</a></div>
   </div>
 </footer>
 
 <script>
 const STEPS = {
   collect: {
-    left: `<div class="mono" style="font-size:0.72rem;color:var(--accent);margin-bottom:6px;">STEP 01 · SOURCE CURATION</div><h3 style="margin:0 0 8px;font-size:1.1rem;">Pre-screened builders, zero Shorts clutter.</h3><p style="margin:0;color:var(--muted);font-size:0.86rem;">Monitors 13 high-craft channels across Claude Code, Google Antigravity, workplace prompting, model benchmarks, and EdTech—automatically skipping Shorts &le; 90s.</p>`,
-    right: `<div class="mono" style="font-size:0.75rem;color:var(--text-soft);line-height:1.7;">Active Lineup: @BenAI92 · @dylandavisAI · @jamesnocode · @JeffSu · @RoboNuggets · @princeeliot · @googleantigravity · @EricCurts + 5 more</div>`
+    title: "Automatic upload scanning without Shorts clutter",
+    desc: "Pulls every new video from 13 curated creators via YouTube Data API v3, stripping out Shorts <= 90 seconds and livestreams before analysis.",
+    code: "channels: 13 monitored\nfilter: duration > 90s\nextracted: chapters + descriptions + publish time"
   },
-  analyze: {
-    left: `<div class="mono" style="font-size:0.72rem;color:var(--accent);margin-bottom:6px;">STEP 02 · GEMINI VIDEO WATCHER</div><h3 style="margin:0 0 8px;font-size:1.1rem;">AI watches the actual demos before you do.</h3><p style="margin:0;color:var(--muted);font-size:0.86rem;">Passes each YouTube URL natively to Gemini Flash so spoken steps and screen-shared builds are verified—and paid promos are tagged #sponsored-tool.</p>`,
-    right: `<div class="mono" style="font-size:0.75rem;color:var(--text-soft);line-height:1.7;">Basis: Gemini Video + Description<br/>Checks: Actionability (0–3) · Signal (0–3)<br/>Live Proof (0–2) · Shelf Life (0–2)</div>`
+  watch: {
+    title: "Gemini watches the real video—no fragile scraping",
+    desc: "Passes public YouTube URLs natively to Gemini Flash so spoken demos and on-screen workflows are evaluated directly without IP blocks.",
+    code: "basis: Gemini Video + Description\nrubric: Actionability(3) + Signal(3) + Proof(2) + Shelf(2)\nsponsor_check: auto-tag #sponsored-tool"
   },
-  deliver: {
-    left: `<div class="mono" style="font-size:0.72rem;color:var(--accent);margin-bottom:6px;">STEP 03 · BAYESIAN LEADERBOARD</div><h3 style="margin:0 0 8px;font-size:1.1rem;">Updated daily at 5:00 PM PT on GitHub Pages.</h3><p style="margin:0;color:var(--muted);font-size:0.86rem;">Bayesian weighting (m=5) ranks channels fairly by quality and volume, compiling an instant-load dashboard ready to share with one link.</p>`,
-    right: `<div class="mono" style="font-size:0.75rem;color:var(--text-soft);line-height:1.7;">#01 @BenAI92 (8.82) · #02 @dylandavisAI (8.74)<br/>#03 @jamesnocode (8.52) · #04 @JeffSu (8.39)<br/>Published: 5:00 PM America/Los_Angeles</div>`
+  rank: {
+    title: "Confidence-weighted creator ranking (Bayesian m=5)",
+    desc: "Prevents a channel with 1 or 2 uploads from skewing #1, blending channel average with the global score so consistency counts.",
+    code: "#01 @BenAI92 (8.82)  #02 @dylandavisAI (8.74)\n#03 @jamesnocode (8.52)  #04 @JeffSu (8.39)\nbuild: static index.html on GitHub Pages"
   }
 };
-function showStep(k) {
+function renderStep(k) {
   const s = STEPS[k];
-  document.getElementById("wfPanel").innerHTML = `<div>${s.left}</div><div style="background:var(--surface-2);border:1px solid var(--border);padding:14px;border-radius:10px;">${s.right}</div>`;
+  document.getElementById("wfBody").innerHTML = `
+    <div><h3 style="margin:0 0 8px;font-size:1.15rem;">${s.title}</h3><p style="margin:0;color:var(--muted);font-size:0.9rem;">${s.desc}</p></div>
+    <pre class="code-box mono" style="margin:0;white-space:pre-wrap;">${s.code}</pre>
+  `;
 }
 document.getElementById("wfTabs").addEventListener("click", e => {
-  const b = e.target.closest(".wf-tab"); if (!b) return;
-  document.querySelectorAll(".wf-tab").forEach(x => x.classList.remove("active"));
-  b.classList.add("active"); showStep(b.dataset.step);
+  const b = e.target.closest(".tab"); if (!b) return;
+  document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); renderStep(b.dataset.k);
 });
-document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));
-showStep("collect");
+renderStep("collect");
 fetch("./data/videos.json").then(r => r.ok ? r.json() : null).then(d => {
-  if (d && d.videos && d.videos[0]) {
+  if (d && d.videos) {
+    document.getElementById("mVideos").textContent = d.total_videos;
+    document.getElementById("mCreators").textContent = d.channels.length;
+    document.getElementById("mMust").textContent = d.videos.filter(v => v.score >= 8).length;
     const top = d.videos.find(v => v.score === 10) || d.videos[0];
-    document.getElementById("passTitle").textContent = top.title;
-    document.getElementById("passMeta").textContent = `${top.channel_handle} · ${top.duration_label} · ${top.source_basis}`;
-    document.getElementById("passSum").textContent = top.practical_summary;
+    if (top) {
+      document.getElementById("goodTitle").textContent = top.title;
+      document.getElementById("goodMeta").textContent = `${top.channel_handle} · ${top.duration_label} · ${top.source_basis}`;
+      document.getElementById("goodSum").textContent = top.practical_summary;
+    }
   }
 }).catch(() => {});
 </script>

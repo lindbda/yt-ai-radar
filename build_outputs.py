@@ -412,16 +412,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       display: flex; align-items: center; gap: 8px;
     }
     .section-head span { font-size: 0.78rem; color: var(--muted); }
+    .channels-wrap { position: relative; margin-bottom: 18px; }
     .channels-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 10px;
-      margin-bottom: 24px;
+      display: flex; gap: 10px; overflow-x: auto; scroll-behavior: smooth;
+      scroll-snap-type: x mandatory; padding: 2px 2px 8px;
+      scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
     }
+    .channels-grid::-webkit-scrollbar { height: 5px; }
+    .channels-grid::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
     .ch-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-      padding: 12px 14px 14px; cursor: pointer; position: relative; overflow: hidden; min-width: 0;
+      flex: 0 0 228px; scroll-snap-align: start;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+      padding: 10px 12px 12px; cursor: pointer; position: relative; overflow: hidden; min-width: 0;
       box-shadow: var(--card-shadow);
       transition: border-color .15s, transform .15s;
     }
+    .ch-nav-btns { display: inline-flex; gap: 6px; align-items: center; }
+    .ch-arrow {
+      width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center;
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+      cursor: pointer; font-size: 0.9rem; box-shadow: var(--keycap-shadow);
+    }
+    .ch-arrow:hover { border-color: var(--accent-border); color: var(--accent); }
     .ch-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
     .ch-card.active {
       border-color: var(--accent); background: var(--surface-2);
@@ -606,7 +618,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="subtitle" id="metaLine"></div>
     </div>
     <div class="header-actions">
-      <a class="btn" href="./landing.html" style="text-decoration:none;">Overview</a>
+      <a class="btn" href="./landing-v1.html" style="text-decoration:none;">Landing Concepts</a>
       <button class="btn btn-coral" id="resetBtn">Reset Filters</button>
       <button class="btn" id="themeBtn">Light / Dark</button>
     </div>
@@ -616,9 +628,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   <div class="section-head">
     <h2>Top Channels <span class="mono" style="font-size:0.72rem;color:var(--accent);font-weight:500;">BAYESIAN M=5</span></h2>
-    <span>Ranked by confidence-weighted rating (quality × volume)</span>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span>Scroll or click a creator to filter</span>
+      <div class="ch-nav-btns">
+        <button class="ch-arrow" id="chPrev" aria-label="Scroll channels left">‹</button>
+        <button class="ch-arrow" id="chNext" aria-label="Scroll channels right">›</button>
+      </div>
+    </div>
   </div>
-  <section class="channels-grid" id="channelsGrid"></section>
+  <div class="channels-wrap">
+    <section class="channels-grid" id="channelsGrid"></section>
+  </div>
 
   <section class="controls">
     <div class="controls-row">
@@ -966,6 +986,12 @@ document.getElementById("resetBtn").addEventListener("click", () => {
   renderChannels(); renderWindowBar(); renderTags(); renderCards();
 });
 document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));
+document.getElementById("chPrev").addEventListener("click", () => {
+  document.getElementById("channelsGrid").scrollBy({ left: -480, behavior: "smooth" });
+});
+document.getElementById("chNext").addEventListener("click", () => {
+  document.getElementById("channelsGrid").scrollBy({ left: 480, behavior: "smooth" });
+});
 document.addEventListener("keydown", e => {
   if (e.key === "/" && document.activeElement !== searchEl && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
     e.preventDefault();

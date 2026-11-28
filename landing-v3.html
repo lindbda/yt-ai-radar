@@ -3,260 +3,150 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WatchLess — Watch Less AI YouTube. Master What Actually Works.</title>
+  <title>WatchWise — Watch Less AI YouTube. Keep What Actually Works.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #000a06; --surface: #0a1a14; --surface-2: #10241c;
-      --border: #183328; --border-strong: #275240;
-      --text: #ffffff; --text-soft: #d9d9d9; --muted: #828282;
-      --accent: #7affb4; --accent-dim: rgba(122, 255, 180, 0.13);
-      --accent-border: rgba(122, 255, 180, 0.36); --accent-ink: #001a10;
-      --coral: #ff6363; --amber: #fbbf24; --dock-bg: rgba(10, 26, 20, 0.84);
-      --keycap: inset 0 1px 0 rgba(255,255,255,.08), 0 0 0 1px rgba(255,255,255,.08), inset 0 -1px 0 rgba(0,0,0,.45);
-      --shadow: 0 0 0 1px rgba(122,255,180,.06) inset, 0 18px 44px rgba(0,0,0,.5);
-    }
-    body.light {
-      --bg: #f4f5f4; --surface: #ffffff; --surface-2: #edf2ef;
-      --border: #d8e2dc; --border-strong: #9cc4b0;
-      --text: #18181b; --text-soft: #3f3f46; --muted: #52525b;
-      --accent: #059669; --accent-dim: rgba(5, 150, 105, 0.11);
-      --accent-border: rgba(5, 150, 105, 0.35); --accent-ink: #ffffff;
-      --coral: #dc2626; --amber: #d97706; --dock-bg: rgba(255, 255, 255, 0.9);
-      --keycap: inset 0 1px 0 rgba(255,255,255,.9), 0 0 0 1px rgba(24,24,27,.08), 0 1px 2px rgba(0,0,0,.06);
-      --shadow: 0 1px 2px rgba(0,0,0,.05), 0 12px 28px rgba(15,23,42,.06);
+      --bg: #111318; --card: #191c24; --well: #212530;
+      --line: #2c313e; --ink: #f5f5f4; --muted: #9ca3af;
+      --gold: #f59e0b; --gold-soft: rgba(245, 158, 11, 0.13); --gold-line: rgba(245, 158, 11, 0.35);
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    html, body { max-width: 100%; overflow-x: hidden; }
+    html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
     body {
-      margin: 0; font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.55; -webkit-font-smoothing: antialiased;
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: 'Inter', -apple-system, sans-serif; line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
-    .mono { font-family: 'Geist Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .serif { font-family: 'Instrument Serif', Georgia, serif; }
+    .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
     a { color: inherit; text-decoration: none; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
 
-    .nav-shell { position: sticky; top: 14px; z-index: 50; padding: 0 20px; }
-    .nav {
-      max-width: 1180px; margin: 0 auto; padding: 10px 14px; border-radius: 14px;
-      background: var(--dock-bg); backdrop-filter: blur(16px); border: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-      box-shadow: var(--shadow);
-    }
-    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.94rem; letter-spacing: -0.02em; }
-    .mark {
-      width: 24px; height: 24px; border-radius: 7px; background: var(--accent-dim);
-      border: 1px solid var(--accent-border); display: grid; place-items: center; color: var(--accent); font-size: 0.72rem; font-weight: 700;
-    }
-    .var-switch { display: inline-flex; gap: 4px; background: var(--surface-2); padding: 3px; border-radius: 999px; border: 1px solid var(--border); }
+    .topbar { border-bottom: 1px solid var(--line); background: rgba(17, 19, 24, 0.88); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 40; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 0; flex-wrap: wrap; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.96rem; }
+    .dot-gold { width: 10px; height: 10px; border-radius: 3px; background: var(--gold); }
+    .var-switch { display: inline-flex; gap: 4px; background: var(--card); padding: 3px; border-radius: 999px; border: 1px solid var(--line); }
     .var-pill { font-size: 0.72rem; padding: 4px 10px; border-radius: 999px; color: var(--muted); font-weight: 500; }
-    .var-pill.active { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
-    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .var-pill.active { background: var(--gold); color: #111318; font-weight: 600; }
     .btn {
-      display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 8px;
-      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      font-family: inherit; font-size: 0.82rem; font-weight: 500; cursor: pointer; box-shadow: var(--keycap);
-      transition: border-color .15s, transform .12s;
+      display: inline-flex; align-items: center; gap: 7px; padding: 10px 18px; border-radius: 8px;
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      font-weight: 600; font-size: 0.85rem; cursor: pointer;
     }
-    .btn:hover { border-color: var(--accent-border); transform: translateY(-1px); }
-    .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
-    .btn-lg { padding: 12px 22px; font-size: 0.9rem; border-radius: 999px; }
+    .btn:hover { border-color: var(--gold-line); }
+    .btn-gold { background: var(--gold); border-color: var(--gold); color: #111318; }
+    .btn-gold:hover { background: #fbbf24; border-color: #fbbf24; }
 
-    /* Asymmetric 2-Column Split Hero (Eightify Outcome + Live Feed Console) */
-    .split-hero { padding: 68px 0 64px; position: relative; }
-    .split-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
-    @media (max-width: 900px) { .split-grid { grid-template-columns: 1fr; } }
-    .split-eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 12px; }
-    .split-hero h1 {
-      margin: 0 0 16px; font-size: clamp(2.25rem, 4.3vw, 3.55rem);
-      font-weight: 600; line-height: 1.05; letter-spacing: -0.04em;
+    .hero { padding: 66px 0 64px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 38px; align-items: center; }
+    @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } }
+    .eyebrow { font-size: 0.74rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px; }
+    .hero h1 {
+      margin: 0 0 18px; font-size: clamp(2.6rem, 4.8vw, 4.1rem);
+      font-weight: 400; line-height: 1.03; letter-spacing: -0.02em;
     }
-    .split-hero h1 span { color: var(--accent); }
-    .split-sub { margin: 0 0 26px; font-size: 1.02rem; color: var(--text-soft); opacity: 0.88; max-width: 540px; }
-    .stat-strip {
-      margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border);
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
-    }
-    .stat-strip strong { display: block; font-size: 1.35rem; color: var(--accent); }
-    .stat-strip span { font-size: 0.74rem; color: var(--muted); }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero-sub { color: var(--muted); font-size: 1.02rem; max-width: 520px; margin: 0 0 28px; }
+    .stat-row { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .stat-row strong { display: block; font-size: 1.4rem; color: var(--gold); }
+    .stat-row span { font-size: 0.75rem; color: var(--muted); }
 
-    .console-card {
-      background: var(--surface); border: 1px solid var(--border-strong); border-radius: 18px;
-      padding: 18px; box-shadow: var(--shadow);
+    .digest-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .d-row {
+      display: block; padding: 13px; border-radius: 10px; background: var(--well);
+      border: 1px solid var(--line); margin-bottom: 10px; transition: border-color .15s;
     }
-    .console-head {
-      display: flex; justify-content: space-between; align-items: center;
-      padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
-    }
-    .pick-item {
-      display: block; padding: 12px; border-radius: 11px; margin-bottom: 10px;
-      background: var(--surface-2); border: 1px solid var(--border); transition: border-color .15s;
-    }
-    .pick-item:last-child { margin-bottom: 0; }
-    .pick-item:hover { border-color: var(--accent-border); }
+    .d-row:last-child { margin-bottom: 0; }
+    .d-row:hover { border-color: var(--gold-line); }
 
-    /* Bento + Leaderboard */
-    section.band { padding: 68px 0; border-top: 1px solid var(--border); }
-    .sec-eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--accent); margin-bottom: 8px; }
-    .sec-title { margin: 0 0 10px; font-size: clamp(1.6rem, 2.8vw, 2.25rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.12; }
-    .bento {
-      margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
-    }
-    @media (max-width: 820px) { .bento { grid-template-columns: 1fr; } }
-    .bento-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-      padding: 20px; box-shadow: var(--shadow);
-    }
-    .bento-card h3 { margin: 8px 0 6px; font-size: 0.98rem; }
-    .bento-card p { margin: 0; font-size: 0.84rem; color: var(--muted); }
-
-    .table-wrap {
-      margin-top: 24px; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 14px; overflow-x: auto; box-shadow: var(--shadow);
-    }
-    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; }
-    th, td { padding: 11px 14px; border-bottom: 1px solid var(--border); }
-    th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 500; }
+    .band { padding: 62px 0; border-bottom: 1px solid var(--line); }
+    .sec-title { margin: 0 0 8px; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 400; }
+    .table-box { margin-top: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; }
+    th, td { padding: 12px 15px; border-bottom: 1px solid var(--line); }
+    th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 500; }
     tr:last-child td { border-bottom: none; }
 
-    footer { padding: 28px 0 44px; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--muted); }
-    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    footer { padding: 30px 0 44px; font-size: 0.78rem; color: var(--muted); }
+    .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
   </style>
 </head>
 <body>
-<div class="nav-shell">
-  <nav class="nav">
-    <a class="brand" href="./landing-v3.html"><span class="mark mono">WL</span><span>WatchLess</span></a>
-    <div class="var-switch mono" aria-label="Landing page variations">
-      <a class="var-pill" href="./landing-v1.html">V1 · SignalBrief</a>
-      <a class="var-pill" href="./landing-v2.html">V2 · Cutline AI</a>
-      <a class="var-pill active" href="./landing-v3.html">V3 · WatchLess</a>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="./landing-v3.html"><span class="dot-gold"></span><span>WatchWise</span></a>
+    <div class="var-switch mono">
+      <a class="var-pill" href="./landing-v1.html">V1 · Editorial</a>
+      <a class="var-pill" href="./landing-v2.html">V2 · Swiss Blue</a>
+      <a class="var-pill active" href="./landing-v3.html">V3 · Charcoal Gold</a>
     </div>
-    <div class="nav-actions">
-      <button class="btn" id="themeBtn">Light / Dark</button>
-      <a class="btn btn-primary" href="./index.html">Jump Into Top Picks →</a>
-    </div>
-  </nav>
-</div>
+    <a class="btn btn-gold" href="./index.html">Open Top Picks →</a>
+  </div>
+</header>
 
 <main>
-  <section class="split-hero">
-    <div class="wrap split-grid">
+  <section class="hero">
+    <div class="wrap hero-grid">
       <div>
-        <div class="split-eyebrow mono">V3 · TIME-SAVED PRODUCTIVITY CONSOLE</div>
-        <h1>Watch less AI YouTube. <span>Master what actually works.</span></h1>
-        <p class="split-sub">
-          An AI analyst that watches 13 top Claude, Google Antigravity, and EdTech channels for you every evening at 5:00 PM PT—delivering takeaways, scores, and timestamped chapters.
+        <div class="eyebrow mono">Daily 5:00 PM PT Curation · Built For Practical Learners</div>
+        <h1 class="serif">Watch less AI YouTube.<br />Keep what <em>actually works.</em></h1>
+        <p class="hero-sub">
+          Skip the breathless thumbnails and 20-minute intros. Every evening at 5:00 PM PT, Gemini reviews new uploads across 13 top AI &amp; EdTech creators and ranks the tutorials worth your time.
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:12px;">
-          <a class="btn btn-primary btn-lg" href="./index.html">Jump Into Top Picks →</a>
-          <a class="btn btn-lg" href="#creators">Compare All 13 Creators</a>
+          <a class="btn btn-gold" href="./index.html">Open Top Picks →</a>
+          <a class="btn" href="#leaderboard">Creator Track Record</a>
         </div>
-        <div class="stat-strip">
-          <div><strong class="mono" id="hrsSaved">42h+</strong><span>Video runtime screened</span></div>
-          <div><strong class="mono">5:00 PM</strong><span>Daily PT refresh</span></div>
-          <div><strong class="mono" id="mwRatio">61%</strong><span>Pass Must-Watch (8–10)</span></div>
+        <div class="stat-row">
+          <div><strong class="mono" id="hrs">37h+</strong><span>Screened in 30 days</span></div>
+          <div><strong class="mono">5:00 PM</strong><span>Daily PT update</span></div>
+          <div><strong class="mono" id="chCnt">13</strong><span>Vetted creators</span></div>
         </div>
       </div>
 
-      <div class="console-card">
-        <div class="console-head">
-          <span class="mono" style="font-size:0.74rem;color:var(--accent);">TOP PICKS · CLICK TO WATCH</span>
-          <a class="mono" href="./index.html" style="font-size:0.72rem;color:var(--muted);">See all →</a>
+      <div class="digest-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span class="mono" style="font-size:0.72rem;color:var(--gold);">STANDOUT PICKS RIGHT NOW</span>
+          <a class="mono" href="./index.html" style="font-size:0.72rem;color:var(--muted);">View all →</a>
         </div>
-        <div id="topPicksBox"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <div class="sec-eyebrow mono">Designed For Busy Builders &amp; Curious Friends</div>
-      <h2 class="sec-title">Go from 40-minute video to 3-minute execution.</h2>
-      <div class="bento">
-        <div class="bento-card">
-          <div class="mono" style="font-size:0.72rem;color:var(--accent);">TODAY FILTER</div>
-          <h3>See Only What Dropped Today</h3>
-          <p>One click narrows the feed to Today, Last 48h, or Last 7 Days in Pacific Time.</p>
-        </div>
-        <div class="bento-card">
-          <div class="mono" style="font-size:0.72rem;color:var(--accent);">TIMESTAMP JUMPS</div>
-          <h3>Skip Straight to the Demo</h3>
-          <p>Expandable chapter links drop you straight into the exact setup step or benchmark on YouTube.</p>
-        </div>
-        <div class="bento-card">
-          <div class="mono" style="font-size:0.72rem;color:var(--accent);">PLATFORM PILLS</div>
-          <h3>Filter by Stack</h3>
-          <p>Slice instantly by #claude, #chatgpt, #gemini, #antigravity, #grok, or #education.</p>
-        </div>
+        <div id="topList"></div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="creators">
+  <section class="band" id="leaderboard">
     <div class="wrap">
-      <div class="sec-eyebrow mono">Bayesian Channel Leaderboard (Prior m=5)</div>
-      <h2 class="sec-title">Which creators consistently ship real value?</h2>
-      <div class="table-wrap">
+      <div class="eyebrow mono" style="margin-bottom:6px;">Confidence-Weighted Leaderboard (Bayesian m=5)</div>
+      <h2 class="sec-title serif">Creators ranked by consistency, not one-hit averages.</h2>
+      <div class="table-box">
         <table>
           <thead>
-            <tr><th>Rank</th><th>Creator</th><th>Weighted</th><th>Raw Avg</th><th>Videos (30d)</th><th>Must-Watch</th><th>Focus</th></tr>
+            <tr><th>Rank</th><th>Creator</th><th>Weighted</th><th>Avg Score</th><th>30d Videos</th><th>Must-Watch</th><th>Topics</th></tr>
           </thead>
-          <tbody id="creatorRows"></tbody>
+          <tbody id="boardRows"></tbody>
         </table>
       </div>
       <div style="margin-top:26px;text-align:center;">
-        <a class="btn btn-primary btn-lg" href="./index.html">Open Full Interactive Dashboard →</a>
+        <a class="btn btn-gold" href="./index.html">Jump Into Today's Dashboard →</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap foot-row">
-    <div><strong style="color:var(--text);">WatchLess</strong> · Variation 3 (Split Console + Creator Leaderboard · Eightify + TLDR Framing)</div>
-    <div class="mono"><a href="./index.html">Dashboard</a> · <a href="./landing-v1.html">Try V1</a> · <a href="./landing-v2.html">Try V2</a></div>
+  <div class="wrap foot-flex">
+    <div><strong style="color:var(--ink);">WatchWise</strong> · Variation 3 (Matte Charcoal + Brushed Amber-Gold · Instrument Serif)</div>
+    <div class="mono"><a href="./index.html">Dashboard</a> · <a href="./landing-v1.html">View V1</a> · <a href="./landing-v2.html">View V2</a></div>
   </div>
 </footer>
 
 <script>
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));
-function hydrate(d) {
-  const totalSec = d.videos.reduce((a,v) => a + (v.duration_seconds || 0), 0);
-  if (totalSec > 0) document.getElementById("hrsSaved").textContent = Math.round(totalSec / 3600) + "h+";
-  const mw = d.videos.filter(v => v.score >= 8).length;
-  document.getElementById("mwRatio").textContent = Math.round((mw / Math.max(1, d.videos.length)) * 100) + "%";
-
-  document.getElementById("topPicksBox").innerHTML = d.videos.slice(0, 3).map(v => `
-    <a class="pick-item" href="${esc(v.url)}" target="_blank" rel="noopener">
-      <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
-        <strong style="font-size:0.87rem;line-height:1.3;">${esc(v.title)}</strong>
-        <span class="mono" style="font-size:0.72rem;color:var(--accent);flex-shrink:0;">${v.score}/10</span>
-      </div>
-      <div class="mono" style="font-size:0.7rem;color:var(--muted);margin-top:4px;">${esc(v.channel_handle)} · ${esc(v.upload_date)} · ${esc(v.duration_label)}</div>
-    </a>
-  `).join("");
-
-  document.getElementById("creatorRows").innerHTML = d.channels.slice(0, 8).map((b, i) => {
-    const c = b.channel;
-    return `
-      <tr>
-        <td class="mono">#0${i+1}</td>
-        <td><strong>${esc(c.handle)}</strong></td>
-        <td class="mono" style="color:var(--accent);">${(c.weighted_score ?? c.avg_score).toFixed(2)}</td>
-        <td class="mono">${c.avg_score.toFixed(2)}</td>
-        <td class="mono">${c.video_count}</td>
-        <td class="mono">${c.must_watch_count}</td>
-        <td class="mono" style="color:var(--muted);">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</td>
-      </tr>
-    `;
-  }).join("");
-}
-const FALLBACK_V3 = {
+const FALLBACK = {
   channels: [
     { channel: { handle:"@BenAI92", weighted_score:8.82, avg_score:9.21, video_count:14, must_watch_count:13, top_tags:["claude","automation","mcp-and-tools"] } },
     { channel: { handle:"@dylandavisAI", weighted_score:8.74, avg_score:9.07, video_count:15, must_watch_count:15, top_tags:["claude","skills-and-prompts","chatgpt"] } },
@@ -268,7 +158,35 @@ const FALLBACK_V3 = {
     { url:"https://www.youtube.com/watch?v=IMSYKloMFrE", channel_handle:"@RoboNuggets", upload_date:"2026-11-23", duration_label:"16m 34s", duration_seconds:994, score:10, title:"Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)" }
   ]
 };
-hydrate(FALLBACK_V3);
+function hydrate(d) {
+  const sec = d.videos.reduce((a,v) => a + (v.duration_seconds || 0), 0);
+  if (sec > 0) document.getElementById("hrs").textContent = Math.round(sec / 3600) + "h+";
+  document.getElementById("chCnt").textContent = d.channels.length;
+  document.getElementById("topList").innerHTML = d.videos.slice(0, 3).map(v => `
+    <a class="d-row" href="${esc(v.url)}" target="_blank" rel="noopener">
+      <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;">
+        <strong style="font-size:0.88rem;line-height:1.3;">${esc(v.title)}</strong>
+        <span class="mono" style="font-size:0.74rem;color:var(--gold);flex-shrink:0;">${v.score}/10</span>
+      </div>
+      <div class="mono" style="font-size:0.72rem;color:var(--muted);margin-top:4px;">${esc(v.channel_handle)} · ${esc(v.upload_date)} · ${esc(v.duration_label)}</div>
+    </a>
+  `).join("");
+  document.getElementById("boardRows").innerHTML = d.channels.slice(0, 8).map((b, i) => {
+    const c = b.channel;
+    return `
+      <tr>
+        <td class="mono">#0${i+1}</td>
+        <td><strong>${esc(c.handle)}</strong></td>
+        <td class="mono" style="color:var(--gold);">${(c.weighted_score ?? c.avg_score).toFixed(2)}</td>
+        <td class="mono">${c.avg_score.toFixed(2)}</td>
+        <td class="mono">${c.video_count}</td>
+        <td class="mono">${c.must_watch_count}</td>
+        <td class="mono" style="color:var(--muted);">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</td>
+      </tr>
+    `;
+  }).join("");
+}
+hydrate(FALLBACK);
 fetch("./data/videos.json").then(r => r.ok ? r.json() : null).then(d => { if (d) hydrate(d); }).catch(() => {});
 </script>
 </body>

@@ -1,6 +1,6 @@
 # @aiexplained-official (AI Explained) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 3 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.33 / 10 | **Must-Watch (8–10):** 2
 - **Top Tags:** `#claude`, `#gemini`, `#model-benchmarks`, `#chatgpt`, `#ai-news`

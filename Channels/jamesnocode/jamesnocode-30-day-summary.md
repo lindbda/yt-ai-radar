@@ -1,6 +1,6 @@
 # @jamesnocode (James NoCode) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts`, `#gemini`
