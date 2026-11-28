@@ -305,7 +305,7 @@
     },
     {
       "video_id": "cMPisrqH1eQ",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "sponsored-tool",
         "ai-agents"
@@ -314,11 +314,12 @@
         "actionability": 1,
         "signal": 1,
         "demo_proof": 1,
-        "shelf_life": 0
+        "shelf_life": 1
       },
-      "practical_summary": "2-minute sponsored hardware spot demonstrating local AI agent execution on the MSI Prestige N16 Flip AI+ laptop with NVIDIA RTX Spark.",
+      "practical_summary": "Overview of the MSI Prestige N16 Flip AI+ laptop, detailing its NVIDIA RTX Spark processor and 128GB unified memory for executing AI models and agents entirely offline.",
       "practical_takeaways": [
-        "Sponsored hardware overview; consider only if shopping for a local-LLM laptop."
+        "Run large-scale local AI models and agent workflows entirely offline using up to 128GB unified memory (0:21).",
+        "Utilize a 2-in-1 convertible laptop hardware setup to handle local document processing, AI workflows, and content creation (1:04)."
       ],
       "tools_mentioned": [
         "MSI Prestige N16 Flip AI+",

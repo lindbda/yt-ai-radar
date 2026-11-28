@@ -2,28 +2,29 @@
 
 Previous setup conversation: [Setup & v1 Build](conversation://587fe8ff-77dd-486a-ac43-43ec930525b0)
 
-## What Is Built & Live (v2)
+## What Is Built & Live (v2.1)
 
 - **GitHub Repository (Public):** [lindbda/yt-ai-radar](https://github.com/lindbda/yt-ai-radar)
 - **Live GitHub Pages Dashboard:** https://lindbda.github.io/yt-ai-radar/
 - **Daily Cloud Automation:** `.github/workflows/daily-radar.yml` runs `daily_update.py --skip-transcripts` every day at **5:00 PM `America/Los_Angeles`** (dual `0 0 * * *` and `0 1 * * *` UTC cron + PT hour gate, plus manual `workflow_dispatch`) and commits updated `data/`, `Channels/`, `Summaries/`, and `index.html` back to `main`.
+- **Video-Level Ingestion:** `daily_update.py` passes each newly uploaded YouTube URL directly to the Gemini API (`file_data` / `file_uri`) so Gemini watches/listens to the actual video (with model rotation across `gemini-3-flash-preview`, `gemini-4-hydrogen`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, etc. and metadata fallback for >75-minute videos).
 - **Secrets Configured:**
   - `YOUTUBE_API_KEY` — YouTube Data API v3 (`SignalStream AI` / `thermal-slice-516021-u2`)
-  - `GEMINI_API_KEY` — Free-tier Gemini API key (`atticus-party` / `gen-lang-client-0094525476`, auto-resolving `gemini-3-flash-preview` or active Flash model)
+  - `GEMINI_API_KEY` — Dedicated Free-tier Gemini API key (`YT-AI-Radar` / `gen-lang-client-0217212891`)
   - Stored locally in `.env` (gitignored) and as encrypted GitHub Actions Secrets — **never commit `.env`**.
 - **Google Drive Sync (`YT-AI`):** Folder IDs remain in `drive_folders.json` for optional local backups via `sync_to_drive.py`; daily cloud delivery targets GitHub Pages (`index.html`).
 
-### Monitored Channels (14)
+### Monitored Channels (12)
 - **Original 6:** `@RoboNuggets`, `@wearenocode`, `@princeeliot`, `@dylandavisAI`, `@PaulJLipsky`, `@nateherk`
 - **Starter Picks:** `@nicksaraev`, `@JeffSu`, `@aiexplained-official`
 - **Google Antigravity:** `@googleantigravity`, `@jamesnocode`
-- **AI in Education:** `@EricCurts`, `@ShareMyLesson`, `@ItsTheAIEducator`
+- **AI in Education:** `@EricCurts`
 
 ### Key Files
 - `channels.json` — Monitored channel handles and slugs.
 - `fetch_videos.py` — Pulls uploads via YouTube Data API v3 (`channels.list`, `playlistItems.list`, `videos.list`), parses durations and description chapters, skips Shorts (`<= 90s`), and saves `data/raw_videos.json`.
-- `daily_update.py` — Delta runner: fetches 30-day window, finds videos missing from `data/analyzed_<slug>.json`, analyzes & scores new uploads via Gemini REST API (`responseSchema` JSON), trims to the active 30-day window, and calls `build_outputs.main()`.
-- `build_outputs.py` — Portable (`Path(__file__).resolve().parent`) generator producing `data/videos.json`, `data/seen_videos.json`, `Channels/<slug>/<slug>-30-day-summary.md`, `Summaries/30-Day-Executive-Digest.md`, and `index.html` (with Top Channels ranking, AI Platforms bar `#claude` / `#chatgpt` / `#gemini` / `#antigravity` / `#grok`, Published time-window pills `All / Today / Last 48h / Last 7 Days / Last 14 Days`, Watched / Hide Watched `localStorage` toggle, score slider, verdict filter, search, and clickable chapters).
+- `daily_update.py` — Delta runner: fetches 30-day window, detects new uploads, runs Gemini native YouTube video comprehension + tightened rubric scoring, trims to the active 30-day window, and calls `build_outputs.main()`.
+- `build_outputs.py` — Portable (`Path(__file__).resolve().parent`) generator producing `data/videos.json`, `data/seen_videos.json`, `Channels/<slug>/<slug>-30-day-summary.md`, `Summaries/30-Day-Executive-Digest.md`, and `index.html` (with Bayesian confidence-weighted Top Channels ranking `m=5`, AI Platforms bar `#claude` / `#chatgpt` / `#gemini` / `#antigravity` / `#grok`, Published time-window pills `All / Today / Last 48h / Last 7 Days / Last 14 Days`, score slider, verdict filter, search, and clickable chapters).
 
 ### Tightened Usefulness Rubric (1–10)
 - **Practical Actionability (0–3)** + **Signal-to-Noise (0–3; sponsored demos capped at 2)** + **Live Proof / Demo (0–2)** + **Shelf Life / Reuse (0–2)**

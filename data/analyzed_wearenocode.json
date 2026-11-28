@@ -2,140 +2,205 @@
   "channel_slug": "wearenocode",
   "videos": [
     {
-      "video_id": "gwDGb9z_nHA",
-      "source_basis": "Title + Resource Links",
+      "video_id": "fBSI3HLoxWc",
+      "source_basis": "Gemini Video + Description",
       "tags": [
-        "ai-business",
-        "mcp-and-tools",
-        "claude-code"
+        "claude-code",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
       ],
       "rubric": {
-        "actionability": 2,
-        "signal": 2,
+        "actionability": 3,
+        "signal": 3,
         "demo_proof": 1,
         "shelf_life": 2
       },
-      "practical_summary": "Shows how to pair Semrush MCP with Claude Code to run automated AEO (Answer Engine Optimization) and SEO workflows so ChatGPT and Claude recommend your business.",
+      "practical_summary": "Learn Anthropic's 'Agent Skills' framework, which shifts from building specialized agents to creating modular instruction folders (skills) that a single general-purpose agent can execute across different tools.",
       "practical_takeaways": [
-        "Connect Semrush MCP inside Claude Code to automate keyword/entity research and AEO content optimization."
+        "Follow the 6-step workflow to build skills: define the output, provide a 'gold standard' example, pick a starting point, connect tools, build once via interview, and provide iterative feedback (5:54).",
+        "Distinguish between 'Projects' (what the AI needs to know) and 'Skills' (how the AI needs to do things) to ensure procedural consistency across different models like Claude or Grok (4:31)."
       ],
       "tools_mentioned": [
-        "Semrush MCP",
-        "Claude Code"
+        "Claude Code",
+        "Claude",
+        "Grok",
+        "Figma"
+      ]
+    },
+    {
+      "video_id": "gwDGb9z_nHA",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "automation",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "Learn a 5-step workflow to optimize your business for AI search engines like ChatGPT and Claude using the Semrush MCP and Claude. The process covers technical accessibility, brand consistency, and targeting high-intent buyer questions to increase your AI visibility score.",
+      "practical_takeaways": [
+        "Use the Semrush MCP inside Claude to run a site audit specifically for AI crawlers to identify and fix blocking issues like duplicate pages or restricted access (2:25).",
+        "Standardize your business description across all platforms and use Claude to rewrite site meta titles and FAQs to ensure AI models categorize your services accurately (5:33)."
+      ],
+      "tools_mentioned": [
+        "Semrush",
+        "Claude",
+        "Webflow",
+        "ChatGPT",
+        "Perplexity",
+        "Google",
+        "Bing"
       ]
     },
     {
       "video_id": "0A3OMo4radM",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
-        "ai-news",
-        "ai-business",
-        "claude-workspace"
+        "claude-code",
+        "automation",
+        "app-and-web-building",
+        "ai-business"
       ],
       "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 0,
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "News and business commentary on Anthropic's latest native product updates and which categories of single-feature AI wrapper startups they threaten.",
+      "practical_summary": "Learn how to turn Claude Artifacts into standalone desktop apps for Mac and Windows using a single prompt. The video explores the shift from generic SaaS to custom-tailored micro-apps for specific business workflows.",
       "practical_takeaways": [
-        "Avoid building thin single-feature AI wrappers that overlap directly with native Claude features."
+        "Convert any Claude Artifact into a desktop app by clicking \"Install as app\" to enable menu bar integration and system notifications (0:35).",
+        "Build \"target market of one\" apps that integrate personal data from Slack, Google Drive, and Calendar for hyper-specific daily briefs (2:28)."
       ],
       "tools_mentioned": [
         "Claude",
-        "Claude Code",
-        "Lovable",
-        "Base44"
+        "Anthropic",
+        "Claude Apps",
+        "Linnet",
+        "Pixelmator Pro",
+        "Sunsama",
+        "Hazel"
       ]
     },
     {
       "video_id": "_nmeHCVkgzM",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "claude-code",
-        "ai-news"
+        "mcp-and-tools",
+        "automation",
+        "skills-and-prompts"
       ],
       "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Quick 6.5-minute reaction and overview of Claude Code's new Code Mode release and its implications for no-code/AI builders.",
+      "practical_summary": "Enable Claude Code's 'Code Mode' to allow the AI to write and execute JavaScript for chaining tool calls, significantly reducing token costs and increasing accuracy for large-scale tasks.",
       "practical_takeaways": [
-        "Understand what Code Mode unlocks; for a deeper technical benchmark, pair with RoboNuggets or Nate Herk's tests."
+        "Activate the experimental feature by running 'CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude' in your terminal (requires version 2.1.323+).",
+        "Press 'Ctrl + O' during an active session to inspect the JavaScript logic Claude is generating to handle complex data filtering or batch operations."
       ],
       "tools_mentioned": [
         "Claude Code",
-        "Code Mode"
+        "MCP",
+        "Cloudflare",
+        "Datadog",
+        "Browser Use"
       ]
     },
     {
       "video_id": "ahd8i70p5Hw",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "claude-code",
-        "ai-news",
+        "ai-agents",
+        "automation",
         "app-and-web-building"
       ],
       "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 0,
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "High-level 7.5-minute breakdown of Anthropic's 'Claude Ship' release and what it changes for software development and no-code builders.",
+      "practical_summary": "Anthropic's 'Claude Ship' automates the software delivery pipeline using three specialized agents—Code Review, PR Steward, and Claude Approvals—to review, fix, and approve code changes based on team-defined policies.",
       "practical_takeaways": [
-        "Track Claude Ship as part of the shift from code generation to full deployment workflows."
+        "Trigger the automated workflow using the `/ship` command within the Claude Code CLI to monitor PRs and push fixes for up to 7 days (3:52).",
+        "Define custom approval logic in a `.claude/approvals.yml` file to specify human review requirements (seats) for different file paths, such as requiring zero human reviews for documentation (5:59)."
       ],
       "tools_mentioned": [
+        "Claude Code",
         "Claude Ship",
-        "Claude Code"
+        "GitHub",
+        "Anthropic"
       ]
     },
     {
       "video_id": "JgKbqkn-vc0",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
+        "claude-code",
+        "automation",
         "creative-media",
-        "claude-workspace"
+        "mcp-and-tools"
       ],
       "rubric": {
         "actionability": 2,
-        "signal": 2,
-        "demo_proof": 1,
+        "signal": 3,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Roundup of top Claude-powered video editing tools and workflows tested across 100+ options to speed up creator production.",
+      "practical_summary": "This video showcases 10+ open-source GitHub repositories that integrate with Claude Code to automate complex video editing tasks like 3D rendering, motion graphics, and automated cutting. Viewers learn how to leverage coding agents to perform professional-grade post-production without manual editing software.",
       "practical_takeaways": [
-        "Shortlist the top Claude video-editing integrations rather than testing dozens of ad-hoc tools."
+        "Use 'Blender MCP' to generate 3D assets and 'EffectCraft' for automated motion graphics directly via Claude Code prompts.",
+        "Automate the 'first cut' of raw footage using 'video-use' and perform high-quality background removal with 'BiRefNet'.",
+        "Generate custom, code-based sound effects with 'earshot' and reverse-engineer existing video styles using 'rea-video'."
       ],
       "tools_mentioned": [
-        "Claude"
+        "Claude Code",
+        "Blender MCP",
+        "EffectCraft",
+        "video-use",
+        "BiRefNet",
+        "Segment Anything (SAM 2)",
+        "earshot",
+        "HyperFrames"
       ]
     },
     {
       "video_id": "vOSONsETBzQ",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "model-benchmarks",
-        "chatgpt-openai",
-        "claude-workspace"
+        "app-and-web-building",
+        "claude-code",
+        "automation"
       ],
       "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "10-minute head-to-head comparison between OpenAI's newly released ChatGPT Astra 6.2 and Anthropic's Claude Fable 5.2.",
+      "practical_summary": "Christian Peverelli benchmarks OpenAI's GPT-6.2 Astra against Claude Fable 5.2 by building a website, a 3D interactive watch, and a 3D RPG. The results show that while Astra is significantly faster and cheaper, Fable 5.2 remains superior for high-end design and complex logic.",
       "practical_takeaways": [
-        "Compare Astra 6.2 vs. Fable 5.2 strengths before choosing a primary frontier model."
+        "Choose GPT-6.2 Astra for rapid prototyping and cost-sensitive builds; it is roughly 4x faster and 85% cheaper than Fable for the same tasks (7:50).",
+        "Opt for Claude Fable 5.2 when high-fidelity UI/UX and complex 3D mechanics are required, as it consistently outperforms Astra in design sophistication (9:31)."
       ],
       "tools_mentioned": [
-        "ChatGPT Astra 6.2",
-        "Claude Fable 5.2"
+        "GPT-6.2 Astra",
+        "GPT-6.2 Sol",
+        "Claude Fable 5.2",
+        "Claude Code",
+        "Codex"
       ]
     },
     {
@@ -167,10 +232,67 @@
     },
     {
       "video_id": "IjHdgHDYCvI",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
+        "claude-code",
+        "ai-agents",
         "model-benchmarks",
         "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "A side-by-side benchmark of Claude Fable 5.2's six effort levels (Low to Ultracode) by building the same 3D open-world game, comparing build time, token usage, and output quality.",
+      "practical_takeaways": [
+        "Use 'Medium' for everyday tasks and 'High' or 'Extra High' for complex builds to balance cost and quality; 'Ultracode' uses 27+ sub-agents and can cost 100x more than 'Low'.",
+        "Higher effort levels don't necessarily make the AI 'smarter' but allow it more 'thinking time' and autonomous iterations to complete end-to-end tasks without human feedback."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Code",
+        "Anthropic",
+        "Opus 5.5"
+      ]
+    },
+    {
+      "video_id": "gkuiSAR_DDw",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "This video evaluates Anthropic's Claude Fable 5.2 and Mythos 5.2 models, highlighting their 30% speed increase and ability to complete 41% of end-to-end freelance tasks. It features a side-by-side landing page build comparison and outlines three business strategies for monetizing high-competency AI agents.",
+      "practical_takeaways": [
+        "Leverage Fable 5.2 for complex engineering and multi-step agentic workflows where Opus 5.5 might hit safety blocks or complexity limits.",
+        "Transition from selling hours to selling AI-generated results or system implementations to maintain margins as AI automates entry-level roles."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Mythos 5.2",
+        "Claude Opus 5.5",
+        "Claude Code",
+        "Remote Labor Index"
+      ]
+    },
+    {
+      "video_id": "IxpB4kjK620",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "app-and-web-building",
+        "ai-business"
       ],
       "rubric": {
         "actionability": 2,
@@ -178,96 +300,72 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "16-minute build experiment asking Claude Fable 5.2 to construct the exact same application across every reasoning effort level so you can see where extra compute actually improves output.",
+      "practical_summary": "This video showcases 12 diverse, high-value use cases for Claude Code, ranging from hardware-integrated bird feeders to 3D apartment simulators and automated video editing systems. It emphasizes shifting from simple chat interactions to building functional, revenue-generating systems and provides links to open-source tools like text-to-cad.",
       "practical_takeaways": [
-        "Match Claude effort levels to app complexity instead of defaulting to max effort on every task."
+        "Leverage Claude Code to build niche hardware/software integrations, such as a $30 bird feeder camera that identifies species and posts to a web journal.",
+        "Use AI agents to automate high-ticket services like creating App Store screenshots, 3D property tours, or custom brand asset generators for recurring revenue."
       ],
       "tools_mentioned": [
-        "Claude Fable 5.2"
-      ]
-    },
-    {
-      "video_id": "gkuiSAR_DDw",
-      "source_basis": "Title + Resource Links",
-      "tags": [
-        "ai-news",
-        "model-benchmarks"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 1,
-        "demo_proof": 1,
-        "shelf_life": 0
-      },
-      "practical_summary": "9-minute announcement coverage of Claude's Fable 5.2 launch and initial impressions.",
-      "practical_takeaways": [
-        "Quick launch overview; refer to the effort-level test (IjHdgHDYCvI) for more practical detail."
-      ],
-      "tools_mentioned": [
-        "Claude Fable 5.2"
-      ]
-    },
-    {
-      "video_id": "IxpB4kjK620",
-      "source_basis": "Title + Resource Links",
-      "tags": [
-        "ai-business",
-        "claude-code"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 1,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "10.5-minute catalog of 12 practical monetization and service-business use cases built around Claude Code.",
-      "practical_takeaways": [
-        "Pick one concrete B2B deliverable from the 12 use cases to productize with Claude Code."
-      ],
-      "tools_mentioned": [
-        "Claude Code"
+        "Claude Code",
+        "Lovable",
+        "text-to-cad",
+        "Tiger Data",
+        "AgentRise",
+        "BridgeMind"
       ]
     },
     {
       "video_id": "izSnNPynvps",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "skills-and-prompts",
-        "claude-workspace"
+        "claude-code",
+        "automation",
+        "mcp-and-tools"
       ],
       "rubric": {
-        "actionability": 2,
-        "signal": 1,
-        "demo_proof": 1,
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "10-minute rapid optimization guide covering practical workflow and configuration tweaks to get dramatically better outputs from Claude.",
+      "practical_summary": "This video outlines a shift from complex, scaffolded prompting to a more conversational approach with Claude, emphasizing the use of effort levels and self-verification lists. It also introduces custom 'mods' to manage token usage and credit efficiency by monitoring context windows and chat 'warmth.'",
       "practical_takeaways": [
-        "Apply structured setup and prompting defaults rather than starting from blank chats."
+        "Simplify prompts by using plain English, minimal context, and specific 'what good looks like' examples rather than rigid role-playing templates (1:44).",
+        "Set up 'pass/fail' verification lists in your prompts to force the AI to check its own work against objective criteria before responding (5:29).",
+        "Monitor chat 'warmth' and context window fullness to decide when to hand off a conversation to a new session, preventing expensive token re-reads (8:18)."
       ],
       "tools_mentioned": [
-        "Claude"
+        "Claude",
+        "Claude Code",
+        "Anthropic"
       ]
     },
     {
       "video_id": "_MvXiFkj4l0",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "ai-news",
-        "claude-workspace"
+        "creative-media",
+        "skills-and-prompts"
       ],
       "rubric": {
         "actionability": 1,
-        "signal": 2,
-        "demo_proof": 0,
+        "signal": 1,
+        "demo_proof": 1,
         "shelf_life": 1
       },
-      "practical_summary": "11-minute overview of the 'Claude 2.0' wave of feature releases and what no-code founders should adopt first.",
+      "practical_summary": "This conceptual video envisions a major 'Claude 2.0' update, showcasing hypothetical features like native motion graphics (Claude Motion), proactive agents (Duet), and cloud-based task scheduling. It provides a high-production look at how the Anthropic ecosystem might evolve to handle complex, multi-agent workflows and automated document generation.",
       "practical_takeaways": [
-        "Broad orientation on the new Claude suite; pair with Nate Herk's 25-concept breakdown for deeper detail."
+        "Understand the potential for 'Nested Sessions' where a master chat coordinates multiple sub-agents to handle different parts of a project simultaneously.",
+        "Explore the concept of 'Proactive Agents' that monitor connected apps and reach out with drafts or reminders before being prompted."
       ],
       "tools_mentioned": [
-        "Claude"
+        "Claude",
+        "Anthropic",
+        "Claude Code",
+        "Claude Duet",
+        "Claude Motion"
       ]
     }
   ]

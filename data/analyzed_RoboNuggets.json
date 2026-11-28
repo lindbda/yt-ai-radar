@@ -223,29 +223,6 @@
       "tools_mentioned": [
         "Grok Bot"
       ]
-    },
-    {
-      "video_id": "0SFKD0xkdR8",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "creative-media",
-        "automation",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "Demonstrates 'Jev for Images' with a one-prompt setup, cost/limit breakdown, and 8 concrete visual automation use cases showing how to generate and iterate production visuals systematically.",
-      "practical_takeaways": [
-        "Use the one-prompt setup pattern and check per-run cost limits before scaling visual batches.",
-        "Apply the 8 use-case templates for marketing, thumbnails, and automated asset pipelines."
-      ],
-      "tools_mentioned": [
-        "Jev for Images"
-      ]
     }
   ]
 }

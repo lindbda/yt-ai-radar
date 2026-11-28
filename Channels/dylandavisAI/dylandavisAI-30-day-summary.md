@@ -1,188 +1,208 @@
 # @dylandavisAI (Dylan Davis) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 15 *(skipped 86 Shorts <= 90s)*
-- **Average Usefulness Score:** 7.07 / 10 | **Must-Watch (8–10):** 4
-- **Top Tags:** `#skills-and-prompts`, `#chatgpt`, `#claude`, `#claude-workspace`, `#ai-business`
+- **Average Usefulness Score:** 9.07 / 10 | **Must-Watch (8–10):** 15
+- **Top Tags:** `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation`, `#ai-business`
 
 ---
 
 ## [ChatGPT & Claude Slop Is Flooding Work. Stop Accepting It](https://www.youtube.com/watch?v=GybI_imqHqQ)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 15m 24s · **Views:** 4,968 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace`
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-26 · **Duration:** 15m 24s · **Views:** 5,461 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-business` `#automation`
 
-**Practical Summary:** Tackles generic 'AI slop' in workplace outputs using an accompanying prompt deck and the AI Slop Manifesto—showing practical standards and review prompts to raise ChatGPT and Claude work to human-grade quality.
+**Practical Summary:** Learn a 4-part framework to eliminate 'AI slop' in professional communication by implementing specific prompt structures and team protocols for accountability.
 
 **Key Takeaways:**
-- Use the linked slide deck prompts and anti-slop quality checks before sending AI-drafted deliverables.
+- Implement the 'Three Lines' header for all AI-assisted deliverables: specify what is needed from the reader, what was manually verified, and remaining uncertainties.
+- Use time-based constraints (e.g., 'write so they can read it in 2 minutes') rather than page counts to force AI to prioritize high-leverage information for specific decision-makers.
 
 ---
 
 ## [ChatGPT & Claude: 5 Ways to Check Their Work in Minutes](https://www.youtube.com/watch?v=Lop2lUe_8IA)
-**Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-25 · **Duration:** 13m 44s · **Views:** 3,101 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace`
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-25 · **Duration:** 13m 44s · **Views:** 3,215 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
-**Practical Summary:** Presents 5 fast verification checks ('how fast would I know' framework + prompt deck) to spot hallucinations, missing assumptions, and silent logic errors in ChatGPT and Claude outputs within minutes.
+**Practical Summary:** Learn a 5-part framework to eliminate the AI review bottleneck by converting complex, subjective tasks into binary, verifiable outputs. The video provides specific prompt templates for citing sources, verifying calculations, and using automated checklists to ensure model accuracy.
 
 **Key Takeaways:**
-- Apply the 5 verification prompts immediately after generation instead of trusting polished prose.
+- Apply the 'One Question' test: 'If this were wrong, how fast would I know?' to determine if a task is safe for AI or requires a structural prompt change (3:10).
+- Force AI to provide 'Receipts' by prompting it to quote exact sentences from source files and hyperlink them for instant verification (5:47).
+- Replace subjective 1-10 scoring with 4-6 binary 'Yes/No' checks to allow the AI to self-correct against objective criteria before presenting a final version (11:10).
 
 ---
 
 ## [How I Build ChatGPT & Claude Skills With Clients](https://www.youtube.com/watch?v=DHmAQisJV_Q)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 22m 13s · **Views:** 6,780 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace` `#ai-business`
+**Date:** 2026-11-23 · **Duration:** 22m 13s · **Views:** 6,885 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#gemini` `#skills-and-prompts` `#claude-workspace` `#ai-business` `#education`
 
-**Practical Summary:** 22-minute client-coaching methodology showing how Dylan builds ChatGPT and Claude Skills properly with real businesses—avoiding common bloated-instruction traps (includes full presentation + prompts).
+**Practical Summary:** Learn a 4-part framework to build reusable AI instructions by reverse-engineering finished work, documenting manual steps, or using AI-led interviews to extract expert judgment.
 
 **Key Takeaways:**
-- Design Skills around real client failure modes and concrete examples rather than generic role descriptions.
+- Use the 'Reverse Engineer' prompt to extract pixel-perfect design standards or writing 'fingerprints' from existing high-quality documents (7:05).
+- Build process-based skills by performing a task once with the AI, correcting its mistakes, and then prompting it to 'turn what we just did into a general skill' (11:45).
 
 ---
 
-## [ChatGPT Wasn't Hallucinating. The Mistake Was in Your File](https://www.youtube.com/watch?v=nshRjR6IH4A)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-21 · **Duration:** 10m 41s · **Views:** 2,830 · **Basis:** Title + Resource Links  
-**Tags:** `#chatgpt` `#skills-and-prompts`
+## [ChatGPT Can Catch the Errors Before Your Report Goes Out](https://www.youtube.com/watch?v=nshRjR6IH4A)
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-21 · **Duration:** 10m 41s · **Views:** 2,839 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
-**Practical Summary:** Diagnoses why ChatGPT appears to 'hallucinate' on uploaded documents—showing how messy, ambiguous, or poorly structured input files cause errors, and how to clean/format reference files so AI reads them accurately.
+**Practical Summary:** Learn a multi-step prompt framework to use AI as a rigorous quality control layer for reports, checking for factual inconsistencies, logical gaps, and credibility issues before sharing.
 
 **Key Takeaways:**
-- Fix source file structure (clear headers, explicit labels, clean tables) before blaming the model for hallucinations.
+- Implement the 'Pre-Send Check' prompt to audit documents for internal consistency in numbers, dates, and terminology (3:09).
+- Automate the process by instructing the AI to turn the check into a 'skill' that runs whenever a new document or spreadsheet is finalized (8:06).
 
 ---
 
 ## [New Claude Setup: The Few Parts That Do Most of the Work](https://www.youtube.com/watch?v=lRKAMBrlgPs)
-**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 19m 50s · **Views:** 117,892 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#claude-workspace` `#skills-and-prompts`
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
+**Date:** 2026-11-19 · **Duration:** 19m 50s · **Views:** 118,564 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#claude-workspace` `#ai-agents` `#automation` `#skills-and-prompts`
 
-**Practical Summary:** Breaks down Dylan's streamlined Claude setup after Claude merged Chat and Cowork—focusing strictly on the few core configuration pieces (projects, skills, context files) that drive 80%+ of everyday results.
+**Practical Summary:** This video provides a comprehensive walkthrough of the unified Claude interface, focusing on how to leverage Cowork features like local folder linking and autonomous agents. Viewers learn how to structure folders for AI efficiency, set up recurring scheduled tasks, and manage granular tool permissions for safer automation.
 
 **Key Takeaways:**
-- Simplify your Claude workspace to the minimal high-leverage building blocks rather than over-engineering.
+- Link Claude to local folders (1:42) to process up to 70+ files simultaneously and enable long-horizon tasks that run for hours.
+- Turn successful chat outputs into Scheduled Tasks (10:50) that run autonomously on a recurring timer like hourly, daily, or weekly.
 
 ---
 
 ## [ChatGPT Prompt Tips Contradict Each Other. Both Are Right](https://www.youtube.com/watch?v=E_9Sl9C7QNM)
-**Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 8m 42s · **Views:** 2,757 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts`
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-18 · **Duration:** 8m 42s · **Views:** 2,764 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
-**Practical Summary:** Reconciles seemingly contradictory prompting advice (short vs. long prompts) by explaining when minimal prompts outperform mega-prompts and when detailed context is required (with prompt slide deck).
+**Practical Summary:** Learn a 2-question framework to balance specificity and brevity in AI prompts by distinguishing between unique context and general concepts the model already understands.
 
 **Key Takeaways:**
-- Match prompt length to task ambiguity and model reasoning capability instead of blindly copying mega-prompts.
+- Use the 'Could the AI know this without me?' test to identify facts, names, and constraints that must be stated explicitly (3:24).
+- Leverage 'trigger words' like 'steelman' or 'plain English' to invoke complex methodologies without over-explaining the steps (2:02).
 
 ---
 
 ## [5 Habits That Work on People and Backfire on ChatGPT](https://www.youtube.com/watch?v=bC90Djl8Cy8)
-**Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 10m 20s · **Views:** 4,155 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts`
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-16 · **Duration:** 10m 20s · **Views:** 4,161 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business` `#education`
 
-**Practical Summary:** Identifies 5 polite/implicit communication habits that work well with human teammates (like hinting, burying the ask, or softening feedback) that actively degrade ChatGPT and Claude results.
+**Practical Summary:** Learn five common communication habits that work with humans but fail with AI, and how to replace them with high-leverage prompting techniques like 'rambling' for context and 'interviewing' the model.
 
 **Key Takeaways:**
-- Replace polite hedging and implicit expectations with direct constraints, success criteria, and explicit refusals.
+- Use voice dictation to 'ramble' context to the AI instead of typing polished, thin prompts to preserve nuance and sub-context (1:25).
+- Instead of over-explaining a file, provide the raw data and a goal, then prompt the AI to interview you with a cap of 8 questions to extract necessary context (3:21).
+- Define 'Done' conditions (e.g., 'Done means: under 200 words and every action item has an owner') to set clear stopping conditions for complex tasks (5:24).
 
 ---
 
 ## [Hide Your Finished Work From ChatGPT. It Can Do Better](https://www.youtube.com/watch?v=W26-cX8b23o)
-**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-14 · **Duration:** 10m 36s · **Views:** 2,936 · **Basis:** Title + Resource Links  
-**Tags:** `#chatgpt` `#skills-and-prompts`
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-14 · **Duration:** 10m 36s · **Views:** 2,936 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-agents` `#automation` `#ai-business`
 
-**Practical Summary:** Practical workflow trick: stop anchoring ChatGPT on your finished draft; feed it only raw inputs/goals first so it generates an unbiased solution (cutting a 6-hour task to 20 minutes in Dylan's test).
+**Practical Summary:** Learn the 'Build Open, Test Closed' framework to prevent AI from simply mimicking your existing work and instead push it to find more efficient, superior solutions.
 
 **Key Takeaways:**
-- Hide your existing draft during first-pass generation to avoid anchoring AI on suboptimal structure.
+- Use 'Open Book' training by showing the AI both inputs and your ideal outputs to establish a baseline for your specific process and expectations.
+- Perform 'Closed Book' testing with fresh inputs and no access to previous answers to verify the AI's independent reasoning and ensure it meets your quality bar.
+- Always include a prompt instruction for the AI to 'list any assumptions' it made to help you identify logic gaps or areas where the AI's process differs from your own.
 
 ---
 
 ## [I Tested Claude Fable 5.2 vs Opus 5.5 on Office Work](https://www.youtube.com/watch?v=0SsMF-kepFM)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 11m 09s · **Views:** 4,058 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#model-benchmarks` `#claude-workspace`
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-13 · **Duration:** 11m 09s · **Views:** 4,063 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#skills-and-prompts` `#model-benchmarks` `#ai-business`
 
-**Practical Summary:** Head-to-head office-work test comparing Claude Fable 5.2 against Anthropic's own guidance to use Opus 5.5 for most everyday tasks—showing where Opus wins on speed/cost vs. where Fable pulls ahead.
+**Practical Summary:** Learn a cost-effective workflow for Claude by starting with Opus 5.5 at medium effort for 90% of tasks, only escalating to Fable 5.2 for high-stakes verification or after repeated failures.
 
 **Key Takeaways:**
-- Default to Opus 5.5 for standard office work and reserve Fable 5.2 for complex synthesis.
+- Start all knowledge work with Opus 5.5 at Medium effort; only increase to High if the output falls short before switching models (4:21).
+- Use Fable 5.2 primarily as a 'checker' for high-stakes legal or financial tasks by feeding it Opus's output in a fresh chat to avoid context bias (7:30).
 
 ---
 
 ## [I Don't Write the Prompt Anymore. The AI Pulls It Out of Me](https://www.youtube.com/watch?v=EzDuzrnyuWc)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 12m 09s · **Views:** 8,848 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace`
+**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-11 · **Duration:** 12m 09s · **Views:** 8,856 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-business`
 
-**Practical Summary:** Reverse-prompting technique: instead of struggling to write a comprehensive prompt, instruct the AI to interview you one question at a time until it has everything needed to execute accurately.
+**Practical Summary:** Dylan Davis demonstrates the 'Interview Rule' prompt architecture, having the AI question you dynamically one question at a time to extract tacit knowledge and expert judgment instead of writing lengthy prompts upfront.
 
 **Key Takeaways:**
-- Use a short 'interview me before starting' meta-prompt for complex, ambiguous, or high-stakes tasks.
+- Kick off complex tasks with Goal, Context (attached files), Intent, and the Interview prompt: 'Before you do anything, interview me. Ask me one question at a time... and cap it at around [N] questions.' (3:28)
+- Size your interview based on task depth: use 1-3 questions for safety guardrails, 5-8 for repeatable operational processes, and 10-20 to encode nuanced executive judgment into a reusable skill (4:12).
 
 ---
 
 ## [50 Coaching Sessions In, I See the Same 4 AI Mistakes](https://www.youtube.com/watch?v=GkbfDDGqa2s)
-**Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 13m 44s · **Views:** 2,848 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-business`
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-09 · **Duration:** 13m 44s · **Views:** 2,850 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
-**Practical Summary:** Synthesizes patterns from 50 live AI coaching sessions into the 4 recurring mistakes teams make in their first 90 days—and how to avoid stalling after initial novelty.
+**Practical Summary:** Dylan Davis details four common AI implementation failures observed across 50 coaching sessions and provides a structured framework for process auditing, testing, and organizational rollout.
 
 **Key Takeaways:**
-- Audit your first-90-day rollout against these 4 common failure modes (especially missing feedback loops and file hygiene).
+- Audit workflows using an 'AI Interview' prompt to strip away redundant steps before applying automation (2:07).
+- Perform 'Blind Testing' by comparing manual human output against AI results to iteratively refine prompt accuracy (7:40).
+- Mitigate hallucinations by explicitly instructing the model to write 'NOT FOUND' and list missing data points instead of guessing (9:12).
 
 ---
 
 ## [ChatGPT Can Find the Work It Should Be Doing for You](https://www.youtube.com/watch?v=nOcVlG4VHsY)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-07 · **Duration:** 13m 09s · **Views:** 8,704 · **Basis:** Title + Resource Links  
-**Tags:** `#chatgpt` `#automation` `#skills-and-prompts`
+**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-07 · **Duration:** 13m 09s · **Views:** 8,704 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#automation` `#skills-and-prompts` `#ai-business`
 
-**Practical Summary:** Shows why simply asking 'what should I automate?' yields bad answers—and shares a structured discovery prompt that guides ChatGPT to pinpoint high-ROI tasks across your actual weekly calendar and workflows.
+**Practical Summary:** Learn how to systematically identify and automate high-value tasks by auditing real work data from calendars and emails, scoring tasks by complexity, and conducting an LLM interview to generate functional prompt specifications.
 
 **Key Takeaways:**
-- Feed AI concrete logs of recurring tasks/time sinks rather than asking generic automation questions.
+- Audit past calendars, sent emails, and chat histories with an extraction prompt to rank recurring tasks by frequency instead of asking AI open-ended automation questions (05:24).
+- Score identified tasks by counting three metrics—steps, input sources, and judgment calls—then use an interactive interview prompt to construct a 1-page specification for the simplest task (07:19).
 
 ---
 
 ## [I Stopped Correcting ChatGPT and Claude in the Chat](https://www.youtube.com/watch?v=fgrJVdD12PA)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-04 · **Duration:** 11m 49s · **Views:** 9,383 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace`
+**Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
+**Date:** 2026-11-04 · **Duration:** 11m 49s · **Views:** 9,390 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-agents` `#automation`
 
-**Practical Summary:** Explains how to break the cycle of correcting ChatGPT and Claude repeatedly inside chats by baking corrections directly into persistent instructions, skills, or reference templates.
+**Practical Summary:** Dylan Davis breaks down why native AI memory fails and introduces a three-tiered context architecture—Skills, Project/Folder Instructions, and an audited notes.md file—to make corrections permanent across ChatGPT and Claude sessions.
 
 **Key Takeaways:**
-- Whenever you correct AI twice for the same issue, update your system prompt/Skill file immediately.
+- Stop correcting errors only in chat drafts; explicitly command the AI to bake workflow corrections into the reusable Skill or project instruction file (3:29).
+- Maintain a lightweight 'notes.md' in your project directory with a prompt instructing the LLM to tick recurring mistakes and audit it periodically to graduate frequent issues into permanent rules (8:20).
 
 ---
 
 ## [What I'd Do If I Started Using ChatGPT Today](https://www.youtube.com/watch?v=uhiT-nv1FXA)
-**Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-02 · **Duration:** 15m 21s · **Views:** 9,619 · **Basis:** Title + Resource Links  
-**Tags:** `#chatgpt` `#skills-and-prompts`
+**Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-02 · **Duration:** 15m 21s · **Views:** 9,620 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#gemini` `#automation` `#skills-and-prompts` `#ai-agents` `#mcp-and-tools`
 
-**Practical Summary:** 15-minute clean-slate starter roadmap for getting productive with ChatGPT today—skipping hype features and focusing on core habits, memory, and workflow integration.
+**Practical Summary:** Dylan Davis outlines a 6-step framework to move beyond simple Q&A prompting into full AI workflow automation. The guide covers leveraging voice dictation, filtering repetitive tasks, saving iterative chats into reusable skills, setting up plugin permissions, and choosing appropriate model reasoning levels.
 
 **Key Takeaways:**
-- Great onboarding blueprint to share with teammates or clients starting from zero.
+- Filter weekly tasks for AI readiness by asking: Can you define what good looks like, can AI access the needed data, and what is the cost of a mistake? (2:59)
+- Configure plugin permissions and use ChatGPT Desktop local execution mode so AI can interact directly with local files and integrated tools like Gmail or CRMs (8:25)
 
 ---
 
 ## [Anthropic's Staff Don't Have Better Prompts. They Do This](https://www.youtube.com/watch?v=pEUn-a3Swks)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-10-31 · **Duration:** 14m 50s · **Views:** 30,715 · **Basis:** Title + Resource Links  
-**Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-10-31 · **Duration:** 14m 50s · **Views:** 30,727 · **Basis:** Gemini Video + Description  
+**Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#claude-workspace` `#education`
 
-**Practical Summary:** Distills Anthropic's internal research blogs (Employment & Frontier Use) into 7 concrete habits Anthropic's own staff use daily to get far better work out of Claude.
+**Practical Summary:** This video breaks down seven internal AI usage habits from Anthropic's research on its own employees, providing exact prompt templates to stop bottlenecking agents, automate repetitive tasks, and optimize AI context.
 
 **Key Takeaways:**
-- Adopt Anthropic staff habits (including pairing the linked research findings with your daily Claude workflow).
+- Ask all clarifying questions upfront before starting long tasks so the AI can run uninterrupted while you are in meetings (01:53).
+- Convert any task performed twice into a reusable skill or custom instruction prompt rather than executing it manually a third time (03:39).
+- Require long AI responses to start with a 3-line executive summary covering findings, required approvals, and uncertainties to cut reading time (04:50).
 
 ---

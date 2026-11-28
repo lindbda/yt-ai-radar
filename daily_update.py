@@ -41,12 +41,12 @@ ALLOWED_TOPICS = [
 ]
 
 PREFERRED_FLASH_MODELS = [
-    "gemini-3-flash",
     "gemini-3-flash-preview",
+    "gemini-4-hydrogen",
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-3.1-flash-lite-preview",
+    "gemini-3.8-flash",
 ]
 
 RUBRIC_PROMPT = """You are scoring and summarizing a newly uploaded AI YouTube video for a practical, zero-fluff daily radar dashboard.
@@ -142,42 +142,7 @@ def resolve_gemini_model(api_key: str) -> str:
     return "gemini-2.5-flash"
 
 
-def analyze_video_with_gemini(video: dict[str, Any], api_key: str, model: str) -> dict[str, Any]:
-    """Call Gemini REST API to score and summarize a single video."""
-    chapters = video.get("chapters") or []
-    chap_text = "; ".join(f"{c['start_time']}s:{c['title']}" for c in chapters[:25]) or "(none)"
-    snippets = video.get("transcript_snippets") or []
-    has_transcript = video.get("transcript_status") == "ok" and bool(snippets)
-    if has_transcript:
-        source_basis = "Transcript + Chapters + Description" if chapters else "Transcript + Description"
-        tr_text = " ".join(s.get("text", "") for s in snippets)[:6000]
-    elif chapters:
-        source_basis = "Chapters + Description"
-        tr_text = ""
-    else:
-        source_basis = "Title + Resource Links"
-        tr_text = ""
-
-    user_prompt = (
-        f"Channel: {video['channel_handle']} ({video['channel_name']})\n"
-        f"Title: {video['title']}\n"
-        f"Published: {video['upload_date']} | Duration: {video['duration_seconds']}s | Views: {video['view_count']}\n"
-        f"Chapters: {chap_text}\n"
-        f"Description:\n{(video.get('description') or '')[:2500]}\n"
-    )
-    if tr_text:
-        user_prompt += f"\nTranscript excerpt:\n{tr_text}\n"
-
-    payload = {
-        "systemInstruction": {"parts": [{"text": RUBRIC_PROMPT.format(topics=", ".join(ALLOWED_TOPICS))}]},
-        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-        "generationConfig": {
-            "temperature": 0.2,
-            "responseMimeType": "application/json",
-            "responseSchema": RESPONSE_SCHEMA,
-        },
-    }
-
+def _call_gemini(payload: dict[str, Any], api_key: str, model: str, timeout: int = 120) -> dict[str, Any]:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?{urllib.parse.urlencode({'key': api_key})}"
     req = urllib.request.Request(
         url,
@@ -185,36 +150,21 @@ def analyze_video_with_gemini(video: dict[str, Any], api_key: str, model: str) -
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-
     last_err: Exception | None = None
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             text = body["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(text)
-            r = parsed["rubric"]
-            rubric = {
-                "actionability": max(0, min(3, int(r["actionability"]))),
-                "signal": max(0, min(3, int(r["signal"]))),
-                "demo_proof": max(0, min(2, int(r["demo_proof"]))),
-                "shelf_life": max(0, min(2, int(r["shelf_life"]))),
-            }
-            tags = [t for t in parsed.get("tags", []) if t in ALLOWED_TOPICS] or ["ai-news"]
-            return {
-                "video_id": video["video_id"],
-                "source_basis": source_basis,
-                "tags": tags[:4],
-                "rubric": rubric,
-                "practical_summary": str(parsed["practical_summary"]).strip(),
-                "practical_takeaways": [str(x).strip() for x in parsed.get("practical_takeaways", [])[:3] if str(x).strip()],
-                "tools_mentioned": [str(x).strip() for x in parsed.get("tools_mentioned", [])[:8] if str(x).strip()],
-            }
+            return json.loads(text)
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", errors="replace")
             last_err = RuntimeError(f"HTTP {exc.code}: {err_body[:300]}")
-            if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
-                time.sleep(2 ** (attempt + 1))
+            if exc.code == 429 and attempt < 2:
+                time.sleep(20 * (attempt + 1))
+                continue
+            if exc.code in (500, 502, 503, 504) and attempt < 2:
+                time.sleep(3 * (attempt + 1))
                 continue
             raise last_err
         except Exception as exc:
@@ -226,12 +176,97 @@ def analyze_video_with_gemini(video: dict[str, Any], api_key: str, model: str) -
     raise RuntimeError(f"Gemini analysis failed: {last_err}")
 
 
+def analyze_video_with_gemini(
+    video: dict[str, Any], api_key: str, model: str, use_youtube_video: bool = True
+) -> dict[str, Any]:
+    """Call Gemini REST API (native YouTube video comprehension first, metadata fallback)."""
+    chapters = video.get("chapters") or []
+    chap_text = "; ".join(f"{c['start_time']}s:{c['title']}" for c in chapters[:25]) or "(none)"
+    snippets = video.get("transcript_snippets") or []
+    has_transcript = video.get("transcript_status") == "ok" and bool(snippets)
+
+    user_prompt = (
+        f"Channel: {video['channel_handle']} ({video['channel_name']})\n"
+        f"Title: {video['title']}\n"
+        f"Published: {video['upload_date']} | Duration: {video['duration_seconds']}s | Views: {video['view_count']}\n"
+        f"Chapters: {chap_text}\n"
+        f"Description:\n{(video.get('description') or '')[:2500]}\n"
+    )
+    if has_transcript:
+        tr_text = " ".join(s.get("text", "") for s in snippets)[:6000]
+        user_prompt += f"\nTranscript excerpt:\n{tr_text}\n"
+
+    system_inst = {"parts": [{"text": RUBRIC_PROMPT.format(topics=", ".join(ALLOWED_TOPICS))}]}
+    gen_cfg = {
+        "temperature": 0.2,
+        "responseMimeType": "application/json",
+        "responseSchema": RESPONSE_SCHEMA,
+    }
+
+    parsed: dict[str, Any] | None = None
+    source_basis = "Title + Resource Links"
+
+    # Try native YouTube video comprehension first (skip >75m videos to stay well under 1M token cap)
+    if use_youtube_video and int(video.get("duration_seconds") or 0) <= 4500:
+        video_parts = [
+            {"file_data": {"mime_type": "video/mp4", "file_uri": video["url"]}},
+            {"text": user_prompt},
+        ]
+        video_payload = {
+            "systemInstruction": system_inst,
+            "contents": [{"role": "user", "parts": video_parts}],
+            "generationConfig": gen_cfg,
+        }
+        try:
+            parsed = _call_gemini(video_payload, api_key, model, timeout=75)
+            source_basis = "Gemini Video + Chapters + Description" if chapters else "Gemini Video + Description"
+        except Exception as exc:
+            err_msg = str(exc)
+            if any(k in err_msg for k in ("HTTP 429", "HTTP 404", "HTTP 503", "timed out", "TimeoutError")):
+                raise
+            print(f"    (Video-mode fallback for {video['video_id']}: {err_msg[:120]})", flush=True)
+
+    if parsed is None:
+        if has_transcript:
+            source_basis = "Transcript + Chapters + Description" if chapters else "Transcript + Description"
+        elif chapters:
+            source_basis = "Chapters + Description"
+        else:
+            source_basis = "Title + Resource Links"
+        meta_payload = {
+            "systemInstruction": system_inst,
+            "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+            "generationConfig": gen_cfg,
+        }
+        parsed = _call_gemini(meta_payload, api_key, model, timeout=45)
+
+    r = parsed["rubric"]
+    rubric = {
+        "actionability": max(0, min(3, int(r["actionability"]))),
+        "signal": max(0, min(3, int(r["signal"]))),
+        "demo_proof": max(0, min(2, int(r["demo_proof"]))),
+        "shelf_life": max(0, min(2, int(r["shelf_life"]))),
+    }
+    tags = [t for t in parsed.get("tags", []) if t in ALLOWED_TOPICS] or ["ai-news"]
+    return {
+        "video_id": video["video_id"],
+        "source_basis": source_basis,
+        "tags": tags[:4],
+        "rubric": rubric,
+        "practical_summary": str(parsed["practical_summary"]).strip(),
+        "practical_takeaways": [str(x).strip() for x in parsed.get("practical_takeaways", [])[:3] if str(x).strip()],
+        "tools_mentioned": [str(x).strip() for x in parsed.get("tools_mentioned", [])[:8] if str(x).strip()],
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--days", type=int, default=30)
     parser.add_argument("--min-duration", type=int, default=90)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--skip-transcripts", action="store_true")
+    parser.add_argument("--reanalyze-basis", default="", help="Re-analyze existing videos matching this source_basis via Gemini Video")
+    parser.add_argument("--max-analyze", type=int, default=0, help="Optional cap on number of videos to analyze this run")
     args = parser.parse_args()
 
     fetch_videos.load_env(BASE_DIR / ".env")
@@ -265,15 +300,16 @@ def main() -> None:
     for ch in channels:
         results.append(fetch_videos.fetch_channel_uploads(ch, yt_key, cutoff_iso, args.min_duration))
 
-    # Optionally fetch transcripts only for new videos (gracefully skip if package missing or IP blocked)
     blocked = args.skip_transcripts
-    new_videos: list[tuple[str, dict[str, Any]]] = []
+    target_videos: list[tuple[str, dict[str, Any]]] = []
     for ch_entry in results:
         slug = ch_entry["channel"]["slug"]
         known = analyzed_by_slug[slug]
         for v in ch_entry["videos"]:
-            if v["video_id"] not in known:
-                if not blocked:
+            existing = known.get(v["video_id"])
+            needs_reanalyze = bool(args.reanalyze_basis and existing and existing.get("source_basis") == args.reanalyze_basis)
+            if existing is None or needs_reanalyze:
+                if existing is None and not blocked:
                     try:
                         snippets, status = fetch_videos.fetch_transcript(v["video_id"])
                         v["transcript_snippets"] = snippets
@@ -282,7 +318,10 @@ def main() -> None:
                             blocked = True
                     except Exception:
                         blocked = True
-                new_videos.append((slug, v))
+                target_videos.append((slug, v))
+
+    if args.max_analyze > 0:
+        target_videos = target_videos[: args.max_analyze]
 
     raw_payload = {
         "generated_at": dt.datetime.now().isoformat(timespec="seconds"),
@@ -292,32 +331,50 @@ def main() -> None:
     }
     raw_path.write_text(json.dumps(raw_payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    print(f"Found {len(new_videos)} new unanalyzed video(s) across {len(channels)} channels.")
+    print(f"Found {len(target_videos)} video(s) to analyze across {len(channels)} channels.")
     if args.dry_run:
-        for slug, v in new_videos:
+        for slug, v in target_videos:
             print(f"  [DRY-RUN] {slug} | {v['video_id']} | {v['upload_date']} | {v['title']}")
         return
 
-    if new_videos:
-        model = resolve_gemini_model(gemini_key)
-        print(f"Analyzing {len(new_videos)} new video(s) using Gemini model: {model}")
-        for idx, (slug, v) in enumerate(new_videos, 1):
-            print(f"  [{idx}/{len(new_videos)}] {v['channel_handle']} — {v['title'][:70]}", flush=True)
-            entry = analyze_video_with_gemini(v, gemini_key, model)
-            analyzed_by_slug[slug][v["video_id"]] = entry
-            if idx < len(new_videos):
-                time.sleep(0.5)
+    def save_analyzed_files() -> None:
+        for ch_entry in results:
+            slug = ch_entry["channel"]["slug"]
+            active_ids = [v["video_id"] for v in ch_entry["videos"]]
+            kept = [analyzed_by_slug[slug][vid] for vid in active_ids if vid in analyzed_by_slug[slug]]
+            a_path = DATA_DIR / f"analyzed_{slug}.json"
+            a_path.write_text(
+                json.dumps({"channel_slug": slug, "videos": kept}, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
 
-    # Write cleaned analyzed_<slug>.json aligned to current 30-day window
-    for ch_entry in results:
-        slug = ch_entry["channel"]["slug"]
-        active_ids = [v["video_id"] for v in ch_entry["videos"]]
-        kept = [analyzed_by_slug[slug][vid] for vid in active_ids if vid in analyzed_by_slug[slug]]
-        a_path = DATA_DIR / f"analyzed_{slug}.json"
-        a_path.write_text(
-            json.dumps({"channel_slug": slug, "videos": kept}, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+    if target_videos:
+        primary_model = resolve_gemini_model(gemini_key)
+        fallback_models = [primary_model] + [m for m in PREFERRED_FLASH_MODELS if m != primary_model]
+        model_idx = 0
+        print(f"Analyzing {len(target_videos)} video(s) using Gemini model: {fallback_models[model_idx]}")
+        for idx, (slug, v) in enumerate(target_videos, 1):
+            print(f"  [{idx}/{len(target_videos)}] {v['channel_handle']} — {v['title'][:70]}", flush=True)
+            entry = None
+            while model_idx < len(fallback_models):
+                cur_model = fallback_models[model_idx]
+                try:
+                    entry = analyze_video_with_gemini(v, gemini_key, cur_model)
+                    break
+                except Exception as exc:
+                    err_s = str(exc)
+                    if any(k in err_s for k in ("HTTP 429", "HTTP 404", "HTTP 503", "timed out", "TimeoutError")) and model_idx + 1 < len(fallback_models):
+                        model_idx += 1
+                        print(f"    Switching from {cur_model} ({err_s[:45]}) -> {fallback_models[model_idx]}", flush=True)
+                        continue
+                    raise
+            if entry is not None:
+                analyzed_by_slug[slug][v["video_id"]] = entry
+                save_analyzed_files()
+            if idx < len(target_videos):
+                time.sleep(1.5)
+    else:
+        save_analyzed_files()
 
     build_outputs.main()
 

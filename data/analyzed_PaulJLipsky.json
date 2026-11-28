@@ -155,24 +155,31 @@
     },
     {
       "video_id": "AbfheTIO2Ec",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
-        "google-gemini",
+        "ai-news",
         "model-benchmarks",
-        "ai-news"
+        "app-and-web-building"
       ],
       "rubric": {
-        "actionability": 1,
+        "actionability": 2,
         "signal": 2,
-        "demo_proof": 1,
+        "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "10-minute first-look test and capability overview of Google's newly released Gemini 4 Neon model.",
+      "practical_summary": "This video evaluates Google's newly released Gemini 4 Neon model by comparing its output speed and visual coding quality against Gemini 4 Carbon across 3D web games and multi-style animations. Gemini 4 Neon demonstrates comparable or superior visual generation capabilities while operating roughly 2.5x faster than Carbon.",
       "practical_takeaways": [
-        "Quick orientation on Gemini 4 Neon; pair with Nate Herk's comparison (NLNoZrzXrvU) for vs.-Opus benchmarks."
+        "Gemini 4 Neon delivers comparable output quality to Gemini 4 Carbon in game code generation while generating responses up to 2.5x faster (08:41).",
+        "Choose Gemini Hydrogen for routine daily prompts, Neon for high-speed coding and creative projects, and Carbon for complex long-horizon tasks (08:54)."
       ],
       "tools_mentioned": [
-        "Gemini 4 Neon"
+        "Gemini 4 Neon",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Google AI Studio",
+        "Antigravity",
+        "Godot",
+        "Blender"
       ]
     },
     {
@@ -254,24 +261,32 @@
     },
     {
       "video_id": "bm8x0hopWTU",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
-        "google-gemini",
-        "model-benchmarks"
+        "model-benchmarks",
+        "ai-news",
+        "creative-media",
+        "app-and-web-building"
       ],
       "rubric": {
-        "actionability": 2,
+        "actionability": 1,
         "signal": 2,
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "9-minute early-access test of Gemini 4 Hydrogen—covering benchmarks, pricing vs. Gemini 3.8 Flash and Gemini 4 Carbon, where to access it, and real mini-builds showing its sweet spot as a fast, low-cost daily driver.",
+      "practical_summary": "An overview of Google's Gemini 4 Hydrogen model release, breaking down its positioning as a fast daily driver alongside pricing, benchmarks, and creative testing examples.",
       "practical_takeaways": [
-        "Use Gemini 4 Hydrogen as a high-speed, low-cost workhorse when you don't need heavy frontier reasoning."
+        "Gemini 4 Hydrogen serves as a cost-effective daily driver model at $1.50/M input and $7.50/M output tokens, ideal for fast iteration and everyday admin tasks (2:45).",
+        "Demonstrated capabilities include generating lightweight 3D web browser games in 15 minutes and drafting styled animations for fast concept prototyping (3:30)."
       ],
       "tools_mentioned": [
         "Gemini 4 Hydrogen",
-        "Gemini 4 Carbon"
+        "Gemini 4 Carbon",
+        "Gemini 3.8 Flash",
+        "Claude 3.5 Sonnet",
+        "GPT-4.1 Terra",
+        "Google AI Studio",
+        "Google Antigravity"
       ]
     },
     {
@@ -321,23 +336,30 @@
     },
     {
       "video_id": "5oHVBWzSBT8",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "ai-news",
-        "model-benchmarks"
+        "model-benchmarks",
+        "sponsored-tool"
       ],
       "rubric": {
         "actionability": 1,
         "signal": 2,
         "demo_proof": 1,
-        "shelf_life": 0
+        "shelf_life": 1
       },
-      "practical_summary": "8.5-minute launch-day breakdown of Anthropic's Fable 5.2 release.",
+      "practical_summary": "An overview of Anthropic's Claude Fable 5.2 and Mythos 5.2 release, examining updated benchmark metrics across coding, knowledge work, and physical robotics control compared to legacy models.",
       "practical_takeaways": [
-        "Quick launch summary; see 18 Wild Builds (o8hqvv3Cbls) or Nate Herk's 12-test shootout for deeper evidence."
+        "Review performance benchmarks for Fable 5.2 showing cost reductions and notable gains in knowledge work and robotic control tasks (2:36).",
+        "Learn how PepoChat integrates custom website documents into an automated AI support agent with human handoff options (4:32)."
       ],
       "tools_mentioned": [
-        "Claude Fable 5.2"
+        "Claude Fable 5.2",
+        "Claude Mythos 5.2",
+        "Claude Opus 5.5",
+        "GPT-6 Astra",
+        "Gemini 4 Carbon",
+        "PepoChat"
       ]
     },
     {

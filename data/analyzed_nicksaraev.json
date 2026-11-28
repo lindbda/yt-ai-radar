@@ -92,22 +92,26 @@
     },
     {
       "video_id": "kM7lnhS_uE8",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
-        "ai-news"
+        "ai-news",
+        "ai-agents"
       ],
       "rubric": {
         "actionability": 1,
         "signal": 1,
         "demo_proof": 0,
-        "shelf_life": 0
+        "shelf_life": 1
       },
-      "practical_summary": "Short 6-minute commentary on shifting internet traffic and AI content/bot dynamics.",
+      "practical_summary": "This video provides commentary on recent major infrastructure and banking outages, examining how open-weight AI models and autonomous agents might be accelerating cybersecurity threats.",
       "practical_takeaways": [
-        "High-level trend commentary with no specific workflow steps."
+        "Reviews recent widespread outages across Microsoft 365, airlines, and major financial institutions in relation to AI-assisted cyber exploits.",
+        "Discusses potential long-term shifts toward more siloed internet security architectures to mitigate autonomous agent security risks."
       ],
       "tools_mentioned": [
-        "AI"
+        "DeepSeek V4.1 Flash",
+        "Microsoft Teams",
+        "Outlook"
       ]
     },
     {
@@ -309,23 +313,30 @@
     },
     {
       "video_id": "8c6JZ18W0Bo",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "claude-code",
+        "claude-workspace",
+        "ai-agents",
         "skills-and-prompts"
       ],
       "rubric": {
-        "actionability": 2,
+        "actionability": 3,
         "signal": 3,
-        "demo_proof": 1,
+        "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "5-minute ultra-condensed crash course on getting started with Claude Code for beginners (with free course resources).",
+      "practical_summary": "A rapid 5-minute setup guide for using the Claude desktop app and Claude Code features to build apps and automate workflows. It demonstrates folder configuration, permission modes, context memory via CLAUDE.md, custom SKILL.md creation, and parallel execution with sub-agents.",
       "practical_takeaways": [
-        "Fast 5-minute starter primer if you have never opened Claude Code."
+        "Initialize persistent project memory by running '/init' to auto-generate a CLAUDE.md file so new sessions remember context without wasting tokens (2:32).",
+        "Package successful prompt sequences into reusable skills using SKILL.md or offload side tasks to parallel sub-agents to accelerate complex builds (3:20)."
       ],
       "tools_mentioned": [
-        "Claude Code"
+        "Claude Code",
+        "Claude",
+        "Anthropic Opus 5.5",
+        "Anthropic Sonnet 5.5",
+        "Anthropic Haiku 5.5"
       ]
     },
     {

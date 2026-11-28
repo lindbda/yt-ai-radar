@@ -7,6 +7,7 @@ import html
 import json
 import pathlib
 import re
+import shutil
 from collections import Counter
 from typing import Any
 
@@ -122,8 +123,15 @@ def merge_data() -> dict[str, Any]:
         merged_channels.append({"channel": ch_meta, "videos": ch_videos})
 
     all_videos.sort(key=lambda x: (x["score"], x["published_at"]), reverse=True)
+    global_avg = sum(v["score"] for v in all_videos) / max(1, len(all_videos))
+    prior_m = 5.0
+    for ch_block in merged_channels:
+        c = ch_block["channel"]
+        v_cnt = c["video_count"]
+        c["weighted_score"] = round((v_cnt * c["avg_score"] + prior_m * global_avg) / (v_cnt + prior_m), 2)
+
     merged_channels.sort(
-        key=lambda c: (c["channel"]["avg_score"], c["channel"]["must_watch_count"], c["channel"]["video_count"]),
+        key=lambda c: (c["channel"]["weighted_score"], c["channel"]["must_watch_count"], c["channel"]["avg_score"]),
         reverse=True,
     )
 
@@ -146,6 +154,12 @@ def merge_data() -> dict[str, Any]:
 
 
 def write_channel_markdowns(data: dict[str, Any]) -> None:
+    active_slugs = {ch_block["channel"]["slug"] for ch_block in data["channels"]}
+    if CHANNELS_DIR.exists():
+        for existing in CHANNELS_DIR.iterdir():
+            if existing.is_dir() and existing.name not in active_slugs:
+                shutil.rmtree(existing)
+
     for ch_block in data["channels"]:
         ch = ch_block["channel"]
         slug = ch["slug"]
@@ -207,14 +221,14 @@ def write_executive_digest(data: dict[str, Any]) -> None:
         "",
         "## Channel Comparison",
         "",
-        "| Channel | Videos | Must-Watch (8–10) | Avg Score | Primary Focus Tags |",
-        "| :--- | :---: | :---: | :---: | :--- |",
+        "| Channel | Videos | Must-Watch (8–10) | Weighted | Avg Score | Primary Focus Tags |",
+        "| :--- | :---: | :---: | :---: | :---: | :--- |",
     ]
     for ch_block in data["channels"]:
         ch = ch_block["channel"]
         tags_str = ", ".join(f"`#{t}`" for t in ch["top_tags"][:4])
         lines.append(
-            f"| [{ch['handle']}]({ch['channel_url']}) | {ch['video_count']} | {ch['must_watch_count']} | {ch['avg_score']} | {tags_str} |"
+            f"| [{ch['handle']}]({ch['channel_url']}) | {ch['video_count']} | {ch['must_watch_count']} | {ch['weighted_score']} | {ch['avg_score']} | {tags_str} |"
         )
 
     lines.extend(["", "## Top Themes (Tag Frequency)", ""])
@@ -308,18 +322,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .channels-section-head h2 { margin: 0; font-size: 1rem; letter-spacing: 0.02em; }
     .channels-section-head span { font-size: 0.8rem; color: var(--muted); }
     .channels-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 10px;
       margin-bottom: 22px;
     }
     .ch-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
       padding: 12px 14px; cursor: pointer; transition: border-color .15s, transform .15s;
-      position: relative;
+      position: relative; min-width: 0; overflow: hidden;
     }
     .ch-card:hover { border-color: var(--accent); transform: translateY(-1px); }
     .ch-card.active { border-color: var(--accent); background: var(--surface-2); }
     .ch-card.rank-1 { border-color: rgba(251, 191, 36, 0.55); }
-    .ch-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-weight: 700; font-size: 0.95rem; }
+    .ch-head {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      font-weight: 700; font-size: 0.92rem; min-width: 0;
+    }
+    .ch-name {
+      display: flex; align-items: center; min-width: 0; flex: 1;
+    }
+    .ch-handle-text {
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
     .ch-rank {
       display: inline-flex; align-items: center; justify-content: center;
       font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
@@ -354,12 +377,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
       overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
     }
-    .card.is-watched { opacity: 0.58; }
-    .watch-btn {
-      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
-      padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; cursor: pointer; font-weight: 600;
-    }
-    .watch-btn.watched { background: rgba(52, 211, 153, 0.16); color: var(--good); border-color: rgba(52, 211, 153, 0.45); }
     .card-top { display: flex; gap: 12px; padding: 14px 16px 10px; align-items: flex-start; }
     .thumb {
       width: 126px; height: 72px; object-fit: cover; border-radius: 8px; flex-shrink: 0;
@@ -417,7 +434,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <section class="kpis" id="kpis"></section>
   <div class="channels-section-head">
     <h2>Top Channels</h2>
-    <span>Ranked highest to lowest by average usefulness rating</span>
+    <span>Ranked by confidence-weighted rating (quality × volume, Bayesian prior m=5)</span>
   </div>
   <section class="channels-grid" id="channelsGrid"></section>
 
@@ -439,10 +456,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <label class="slider-wrap">
         Min Score: <strong id="minScoreVal">1</strong>
         <input type="range" id="minScoreRange" min="1" max="10" value="1" />
-      </label>
-      <label class="slider-wrap" style="cursor:pointer;">
-        <input type="checkbox" id="hideWatchedChk" />
-        Hide Watched
       </label>
     </div>
     <div class="pill-bar" id="windowBar"></div>
@@ -468,9 +481,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <script>
 const DATA = JSON.parse(document.getElementById("ytData").textContent);
 
-const WATCHED_KEY = "yt_ai_watched_v1";
-const watchedSet = new Set(JSON.parse(localStorage.getItem(WATCHED_KEY) || "[]"));
-
 const state = {
   channel: "all",
   tags: new Set(),
@@ -478,8 +488,7 @@ const state = {
   verdict: "all",
   minScore: 1,
   sort: "score",
-  window: "all",
-  hideWatched: false
+  window: "all"
 };
 
 function ptDateStr(d) {
@@ -518,35 +527,37 @@ function renderHeader() {
 
   const mustWatch = DATA.videos.filter(v => v.score >= 8).length;
   const avg = (DATA.videos.reduce((a,b) => a + b.score, 0) / DATA.videos.length).toFixed(1);
-  const withTranscriptOrChaps = DATA.videos.filter(v => v.source_basis.includes("Chapters") || v.source_basis.includes("Transcript")).length;
+  const deepAnalyzed = DATA.videos.filter(v => v.source_basis.includes("Video") || v.source_basis.includes("Chapters") || v.source_basis.includes("Transcript")).length;
 
   document.getElementById("kpis").innerHTML = `
     <div class="kpi"><div class="kpi-label">Videos Analyzed</div><div class="kpi-val">${DATA.total_videos}</div></div>
     <div class="kpi"><div class="kpi-label">Must-Watch (8–10)</div><div class="kpi-val" style="color:var(--good)">${mustWatch}</div></div>
     <div class="kpi"><div class="kpi-label">Avg Usefulness</div><div class="kpi-val">${avg} / 10</div></div>
-    <div class="kpi"><div class="kpi-label">With Chapters / Transcript</div><div class="kpi-val">${withTranscriptOrChaps} / ${DATA.total_videos}</div></div>
+    <div class="kpi"><div class="kpi-label">Video / Chapters / Transcript</div><div class="kpi-val">${deepAnalyzed} / ${DATA.total_videos}</div></div>
   `;
 }
 
 function renderChannels() {
   const el = document.getElementById("channelsGrid");
   const ranked = [...DATA.channels].sort((a, b) =>
-    b.channel.avg_score - a.channel.avg_score ||
+    (b.channel.weighted_score ?? b.channel.avg_score) - (a.channel.weighted_score ?? a.channel.avg_score) ||
     b.channel.must_watch_count - a.channel.must_watch_count ||
-    b.channel.video_count - a.channel.video_count
+    b.channel.avg_score - a.channel.avg_score
   );
   el.innerHTML = ranked.map((block, idx) => {
     const rank = idx + 1;
     const c = block.channel;
+    const wScore = c.weighted_score ?? c.avg_score;
+    const chCls = wScore >= 7.7 ? "score-high" : (wScore >= 5.5 ? "score-mid" : "score-low");
     const active = state.channel === c.slug ? "active" : "";
     const rankCls = rank <= 3 ? `rank-${rank}` : "";
     return `
-      <div class="ch-card ${rankCls} ${active}" data-slug="${esc(c.slug)}">
+      <div class="ch-card ${rankCls} ${active}" data-slug="${esc(c.slug)}" title="${esc(c.handle)} · Weighted ${wScore.toFixed(2)} (Raw avg ${c.avg_score.toFixed(2)}/10)">
         <div class="ch-head">
-          <span><span class="ch-rank">#${rank}</span>${esc(c.handle)}</span>
-          <span class="score-badge score-high">${c.avg_score.toFixed(2)}/10</span>
+          <span class="ch-name"><span class="ch-rank">#${rank}</span><span class="ch-handle-text">${esc(c.handle)}</span></span>
+          <span class="score-badge ${chCls}">${wScore.toFixed(2)}/10</span>
         </div>
-        <div class="ch-meta">${c.video_count} videos · ${c.must_watch_count} Must-Watch</div>
+        <div class="ch-meta">${c.video_count} vids · ${c.must_watch_count} Must-Watch · avg ${c.avg_score.toFixed(2)}</div>
         <div class="ch-meta">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</div>
       </div>
     `;
@@ -629,7 +640,6 @@ function renderCards() {
   const q = state.search.trim().toLowerCase();
   let list = DATA.videos.filter(v => {
     if (!inTimeWindow(v, state.window)) return false;
-    if (state.hideWatched && watchedSet.has(v.video_id)) return false;
     if (state.channel !== "all" && v.channel_slug !== state.channel) return false;
     if (state.verdict !== "all" && v.verdict !== state.verdict) return false;
     if (v.score < state.minScore) return false;
@@ -660,9 +670,8 @@ function renderCards() {
         </div>
       </details>` : "";
 
-    const isWatched = watchedSet.has(v.video_id);
     return `
-      <article class="card ${isWatched ? "is-watched" : ""}">
+      <article class="card">
         <div class="card-top">
           <a href="${esc(v.url)}" target="_blank" rel="noopener">
             <img class="thumb" src="${esc(v.thumbnail)}" alt="" loading="lazy" />
@@ -677,7 +686,6 @@ function renderCards() {
               <span>· ${esc(v.upload_date)}</span>
               <span>· ${esc(v.duration_label)}</span>
               <span>· ${v.view_count.toLocaleString()} views</span>
-              <button class="watch-btn ${isWatched ? "watched" : ""}" data-vid="${esc(v.video_id)}">${isWatched ? "✓ Watched" : "Mark Watched"}</button>
             </div>
           </div>
         </div>
@@ -711,34 +719,23 @@ function renderCards() {
       renderCards();
     });
   });
-  grid.querySelectorAll(".watch-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const vid = btn.dataset.vid;
-      if (watchedSet.has(vid)) watchedSet.delete(vid);
-      else watchedSet.add(vid);
-      localStorage.setItem(WATCHED_KEY, JSON.stringify([...watchedSet]));
-      renderCards();
-    });
-  });
 }
 
 document.getElementById("searchInput").addEventListener("input", e => { state.search = e.target.value; renderCards(); });
 document.getElementById("verdictSelect").addEventListener("change", e => { state.verdict = e.target.value; renderCards(); });
 document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderCards(); });
-document.getElementById("hideWatchedChk").addEventListener("change", e => { state.hideWatched = e.target.checked; renderCards(); });
 document.getElementById("minScoreRange").addEventListener("input", e => {
   state.minScore = Number(e.target.value);
   document.getElementById("minScoreVal").textContent = e.target.value;
   renderCards();
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  state.channel = "all"; state.tags.clear(); state.search = ""; state.verdict = "all"; state.minScore = 1; state.sort = "score"; state.window = "all"; state.hideWatched = false;
+  state.channel = "all"; state.tags.clear(); state.search = ""; state.verdict = "all"; state.minScore = 1; state.sort = "score"; state.window = "all";
   document.getElementById("searchInput").value = "";
   document.getElementById("verdictSelect").value = "all";
   document.getElementById("sortSelect").value = "score";
   document.getElementById("minScoreRange").value = "1";
   document.getElementById("minScoreVal").textContent = "1";
-  document.getElementById("hideWatchedChk").checked = false;
   renderChannels(); renderWindowBar(); renderTags(); renderCards();
 });
 document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));

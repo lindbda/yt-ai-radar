@@ -3,33 +3,92 @@
   "videos": [
     {
       "video_id": "Li3fV7uA8Ww",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "antigravity",
-        "education",
-        "app-and-web-building"
+        "ai-agents",
+        "mcp-and-tools",
+        "education"
       ],
       "rubric": {
-        "actionability": 3,
-        "signal": 3,
+        "actionability": 1,
+        "signal": 2,
         "demo_proof": 2,
-        "shelf_life": 2
+        "shelf_life": 1
       },
-      "practical_summary": "3-minute official demo of building an on-device real-time AI language tutor ('XR Language Teacher' in Google AI Edge Gallery) with open-source GitHub code you can open directly in Google Antigravity and customize.",
+      "practical_summary": "Google engineers demonstrate how they built an offline, on-device AI language tutor (XR Language Teacher) using Google Antigravity, Figma MCP, and Gemma Nano for phone and smart glasses integration.",
       "practical_takeaways": [
-        "Clone the open-source `google-ai-edge/gallery` repo and point Antigravity at it to adapt the on-device language tutor."
+        "Uploading whiteboard system flowcharts directly to agentic environments like Google Antigravity allows models to generate implementation plans and architecture specs (0:55).",
+        "Connecting design tools via Figma MCP enables AI development agents to directly map UI components into codebase structures for rapid cross-functional prototyping (1:43)."
       ],
       "tools_mentioned": [
         "Google Antigravity",
-        "Google AI Edge Gallery"
+        "Gemma Nano 4",
+        "Gemini 3.8 Flash High",
+        "ML Kit",
+        "Figma MCP"
       ]
     },
     {
       "video_id": "jYWQtG8BBSY",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "antigravity",
-        "ai-news"
+        "ai-agents",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Google Antigravity introduced a redesigned interface optimized for orchestrating multiple AI agents in parallel, featuring enhanced composer controls, live browser monitoring, and side-question threads.",
+      "practical_takeaways": [
+        "Utilize Worktrees, cloud/local execution toggles, and side questions (3:15) to run parallel background tasks without interrupting main context threads.",
+        "Manage recurring developer tasks with plain-English scheduled automations (3:40) and monitor live browser interactions with instant manual override (2:36)."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Gemini 4 Argon"
+      ]
+    },
+    {
+      "video_id": "3tacaSEZM9M",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "mcp-and-tools",
+        "antigravity"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "Demonstrates a dual-agent open-source maintenance workflow using Google Antigravity, where specialized Gemini models automatically triage GitHub issues and execute pull requests.",
+      "practical_takeaways": [
+        "Delegate issue triage to lightweight models like Gemini 4 Hydrogen to search codebases and ask clarifying questions on incoming GitHub tickets (0:25).",
+        "Automate pull request generation and UI refactoring by routing high-complexity codebase changes to coding agents powered by Carbon and Hydrogen models (0:57)."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "video_id": "9Y-bOQkXh-I",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "antigravity",
+        "ai-agents",
+        "mcp-and-tools",
+        "app-and-web-building"
       ],
       "rubric": {
         "actionability": 2,
@@ -37,43 +96,24 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "4.5-minute official walkthrough introducing the redesigned Google Antigravity interface—bringing together agent orchestration, editors, terminals, and built-in browser verification.",
+      "practical_summary": "Google Antigravity introduces Voice Mode powered by Gemini Live, enabling developers to prompt code changes, approve terminal execution permissions, and steer development hands-free using voice.",
       "practical_takeaways": [
-        "Quick visual orientation on the redesigned Antigravity UI; pair with @jamesnocode's 20-minute deep walkthrough (KUtFranDRaw) for full setup."
-      ],
-      "tools_mentioned": [
-        "Google Antigravity"
-      ]
-    },
-    {
-      "video_id": "3tacaSEZM9M",
-      "source_basis": "Title + Resource Links",
-      "tags": [
-        "antigravity",
-        "model-benchmarks",
-        "automation"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "Focused 2-minute workflow demo showing how to pair fast Gemini 4 Hydrogen with deep Gemini 4 Carbon inside Google Antigravity for automated bug triage.",
-      "practical_takeaways": [
-        "Route fast triage/filtering to Gemini 4 Hydrogen and complex root-cause fixes to Gemini 4 Carbon inside Antigravity."
+        "Voice Mode lets you choose custom voice profiles, steer UI updates, and approve code execution permissions verbally without typing (1:34).",
+        "Supports real-time interruptions, multi-language dialogue including Bangla, variable speech playback speed up to 2x, and image/PDF file attachments during active voice sessions (1:58)."
       ],
       "tools_mentioned": [
         "Google Antigravity",
-        "Gemini 4 Hydrogen",
-        "Gemini 4 Carbon"
+        "Gemini Live",
+        "Gemini 4 Argon Medium"
       ]
     },
     {
-      "video_id": "9Y-bOQkXh-I",
-      "source_basis": "Title + Resource Links",
+      "video_id": "afQqqcmLUWw",
+      "source_basis": "Gemini Video + Description",
       "tags": [
+        "ai-agents",
         "antigravity",
+        "mcp-and-tools",
         "skills-and-prompts"
       ],
       "rubric": {
@@ -82,44 +122,28 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "3-minute demo of Antigravity's Gemini Live Voice Mode—letting you speak out loud to plan features, steer code changes, interrupt mid-stream, and approve permissions hands-free across languages.",
+      "practical_summary": "Google DeepMind researchers demonstrate new cheminformatics skills for Google Antigravity that enable AI agents to automate literature mining, matched molecular pair analysis, predictive potency modeling, and de novo drug candidate design.",
       "practical_takeaways": [
-        "Use Voice Mode in Antigravity for conversational planning and interrupting long agent runs without typing."
+        "Enable Google Antigravity's Science plugin (0:45) to let AI agents extract structured 2D/3D molecular data from patents and literature grounded in databases like ChEMBL and PubChem.",
+        "Automate complex medicinal chemistry design loops (3:18) by prompting agents to execute matched molecular pair analysis, train QSAR computational models, and generate novel macrocyclic analogs with predicted binding affinity."
       ],
       "tools_mentioned": [
         "Google Antigravity",
-        "Gemini Live"
-      ]
-    },
-    {
-      "video_id": "afQqqcmLUWw",
-      "source_basis": "Title + Resource Links",
-      "tags": [
-        "antigravity",
-        "mcp-and-tools",
-        "ai-agents"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "4.5-minute DeepMind researcher walkthrough showing how the Science plugin in Google Antigravity connects agents to domain tools and databases for cheminformatics, patent curation, and predictive modeling.",
-      "practical_takeaways": [
-        "Install domain plugins (such as Science) from the Antigravity Marketplace to give agents native tool fluency."
-      ],
-      "tools_mentioned": [
-        "Google Antigravity",
-        "Antigravity Science Plugin"
+        "RDKit",
+        "ChEMBL",
+        "PubChem",
+        "AlphaFold",
+        "Gemini 3.8 Flash High"
       ]
     },
     {
       "video_id": "UO2mTQMlB-8",
-      "source_basis": "Title + Resource Links",
+      "source_basis": "Gemini Video + Description",
       "tags": [
         "antigravity",
-        "ai-news"
+        "ai-agents",
+        "mcp-and-tools",
+        "automation"
       ],
       "rubric": {
         "actionability": 2,
@@ -127,12 +151,18 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "5-minute Episode 9 changelog roundup highlighting 3D simulations, website localization, Fortran translation, and vanilla JS animation builds in Google Antigravity.",
+      "practical_summary": "Google Antigravity Episode 9 highlights major platform updates powered by Gemini 4 Argon, including direct sub-agent messaging, CLI auto-approval modes, an expanded MCP marketplace, and SDK auto-policy controls.",
       "practical_takeaways": [
-        "Follow the linked changelog and example repos to see recent Antigravity capabilities in action."
+        "Toggle Auto Mode in the Antigravity CLI using shift+tab to automatically approve safe file edits, and run /compact on demand to clear context window bloat (02:35).",
+        "Configure policy.auto in the Antigravity Python SDK to execute safe read-only operations while intercepting high-risk system commands for human approval (03:10)."
       ],
       "tools_mentioned": [
-        "Google Antigravity"
+        "Google Antigravity",
+        "Gemini 4 Argon",
+        "Antigravity CLI",
+        "Antigravity SDK",
+        "Blender",
+        "Jupyter Notebook"
       ]
     }
   ]
