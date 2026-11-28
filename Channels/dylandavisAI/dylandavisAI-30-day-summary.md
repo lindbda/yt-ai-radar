@@ -1,7 +1,7 @@
 # @dylandavisAI (Dylan Davis) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-28 to 2026-11-27 (30 days)
-- **Videos Analyzed:** 15 *(skipped 85 Shorts <= 90s)*
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Videos Analyzed:** 15 *(skipped 86 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.07 / 10 | **Must-Watch (8–10):** 4
 - **Top Tags:** `#skills-and-prompts`, `#chatgpt`, `#claude`, `#claude-workspace`, `#ai-business`
 
@@ -9,7 +9,7 @@
 
 ## [ChatGPT & Claude Slop Is Flooding Work. Stop Accepting It](https://www.youtube.com/watch?v=GybI_imqHqQ)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 15m 24s · **Views:** 4,703 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-26 · **Duration:** 15m 24s · **Views:** 4,968 · **Basis:** Title + Resource Links  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** Tackles generic 'AI slop' in workplace outputs using an accompanying prompt deck and the AI Slop Manifesto—showing practical standards and review prompts to raise ChatGPT and Claude work to human-grade quality.
@@ -33,7 +33,7 @@
 
 ## [How I Build ChatGPT & Claude Skills With Clients](https://www.youtube.com/watch?v=DHmAQisJV_Q)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 22m 13s · **Views:** 6,765 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-23 · **Duration:** 22m 13s · **Views:** 6,780 · **Basis:** Title + Resource Links  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace` `#ai-business`
 
 **Practical Summary:** 22-minute client-coaching methodology showing how Dylan builds ChatGPT and Claude Skills properly with real businesses—avoiding common bloated-instruction traps (includes full presentation + prompts).
@@ -45,7 +45,7 @@
 
 ## [ChatGPT Wasn't Hallucinating. The Mistake Was in Your File](https://www.youtube.com/watch?v=nshRjR6IH4A)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-21 · **Duration:** 10m 41s · **Views:** 2,829 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-21 · **Duration:** 10m 41s · **Views:** 2,830 · **Basis:** Title + Resource Links  
 **Tags:** `#chatgpt` `#skills-and-prompts`
 
 **Practical Summary:** Diagnoses why ChatGPT appears to 'hallucinate' on uploaded documents—showing how messy, ambiguous, or poorly structured input files cause errors, and how to clean/format reference files so AI reads them accurately.
@@ -57,7 +57,7 @@
 
 ## [New Claude Setup: The Few Parts That Do Most of the Work](https://www.youtube.com/watch?v=lRKAMBrlgPs)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 19m 50s · **Views:** 117,668 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-19 · **Duration:** 19m 50s · **Views:** 117,892 · **Basis:** Title + Resource Links  
 **Tags:** `#claude` `#claude-workspace` `#skills-and-prompts`
 
 **Practical Summary:** Breaks down Dylan's streamlined Claude setup after Claude merged Chat and Cowork—focusing strictly on the few core configuration pieces (projects, skills, context files) that drive 80%+ of everyday results.
@@ -69,7 +69,7 @@
 
 ## [ChatGPT Prompt Tips Contradict Each Other. Both Are Right](https://www.youtube.com/watch?v=E_9Sl9C7QNM)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 8m 42s · **Views:** 2,754 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-18 · **Duration:** 8m 42s · **Views:** 2,757 · **Basis:** Title + Resource Links  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts`
 
 **Practical Summary:** Reconciles seemingly contradictory prompting advice (short vs. long prompts) by explaining when minimal prompts outperform mega-prompts and when detailed context is required (with prompt slide deck).
@@ -93,7 +93,7 @@
 
 ## [Hide Your Finished Work From ChatGPT. It Can Do Better](https://www.youtube.com/watch?v=W26-cX8b23o)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-14 · **Duration:** 10m 36s · **Views:** 2,935 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-14 · **Duration:** 10m 36s · **Views:** 2,936 · **Basis:** Title + Resource Links  
 **Tags:** `#chatgpt` `#skills-and-prompts`
 
 **Practical Summary:** Practical workflow trick: stop anchoring ChatGPT on your finished draft; feed it only raw inputs/goals first so it generates an unbiased solution (cutting a 6-hour task to 20 minutes in Dylan's test).
@@ -117,7 +117,7 @@
 
 ## [I Don't Write the Prompt Anymore. The AI Pulls It Out of Me](https://www.youtube.com/watch?v=EzDuzrnyuWc)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 12m 09s · **Views:** 8,846 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-11 · **Duration:** 12m 09s · **Views:** 8,848 · **Basis:** Title + Resource Links  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** Reverse-prompting technique: instead of struggling to write a comprehensive prompt, instruct the AI to interview you one question at a time until it has everything needed to execute accurately.
@@ -165,7 +165,7 @@
 
 ## [What I'd Do If I Started Using ChatGPT Today](https://www.youtube.com/watch?v=uhiT-nv1FXA)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-02 · **Duration:** 15m 21s · **Views:** 9,617 · **Basis:** Title + Resource Links  
+**Date:** 2026-11-02 · **Duration:** 15m 21s · **Views:** 9,619 · **Basis:** Title + Resource Links  
 **Tags:** `#chatgpt` `#skills-and-prompts`
 
 **Practical Summary:** 15-minute clean-slate starter roadmap for getting productive with ChatGPT today—skipping hype features and focusing on core habits, memory, and workflow integration.
@@ -177,7 +177,7 @@
 
 ## [Anthropic's Staff Don't Have Better Prompts. They Do This](https://www.youtube.com/watch?v=pEUn-a3Swks)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-10-31 · **Duration:** 14m 50s · **Views:** 30,714 · **Basis:** Title + Resource Links  
+**Date:** 2026-10-31 · **Duration:** 14m 50s · **Views:** 30,715 · **Basis:** Title + Resource Links  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** Distills Anthropic's internal research blogs (Employment & Frontier Use) into 7 concrete habits Anthropic's own staff use daily to get far better work out of Claude.

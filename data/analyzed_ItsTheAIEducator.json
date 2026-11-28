@@ -4,30 +4,59 @@
     {
       "video_id": "RcDJVxFpQmg",
       "source_basis": "Title + Resource Links",
-      "tags": ["education", "sponsored-tool"],
-      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 0},
+      "tags": [
+        "education",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 1,
+        "demo_proof": 0,
+        "shelf_life": 0
+      },
       "practical_summary": "93-second promotional recap announcing the Benchpoint AI-in-schools assessment launch and Founding 50 cohort.",
       "practical_takeaways": [
         "Promo clip for Benchpoint; skip unless evaluating school-level AI readiness audits."
       ],
-      "tools_mentioned": ["Benchpoint"]
+      "tools_mentioned": [
+        "Benchpoint"
+      ]
     },
     {
       "video_id": "CnFsv_qXxJI",
       "source_basis": "Title + Resource Links",
-      "tags": ["education", "ai-business", "sponsored-tool"],
-      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 1, "shelf_life": 1},
+      "tags": [
+        "education",
+        "ai-business",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
       "practical_summary": "59-minute launch webinar introducing Benchpoint and the Ready AI Index—an evidence-based benchmarking framework for school leaders covering AI strategy, safeguarding, equity, and moving beyond one-off prompt lists.",
       "practical_takeaways": [
         "Useful framework reference if advising school leadership on AI readiness, safeguarding, and policy metrics."
       ],
-      "tools_mentioned": ["Benchpoint", "Ready AI Index"]
+      "tools_mentioned": [
+        "Benchpoint",
+        "Ready AI Index"
+      ]
     },
     {
       "video_id": "AW9clWRKjcw",
       "source_basis": "Title + Resource Links",
-      "tags": ["education"],
-      "rubric": {"actionability": 0, "signal": 1, "demo_proof": 0, "shelf_life": 0},
+      "tags": [
+        "education"
+      ],
+      "rubric": {
+        "actionability": 0,
+        "signal": 1,
+        "demo_proof": 0,
+        "shelf_life": 0
+      },
       "practical_summary": "2-minute speaker showreel for Dan Fitzpatrick (The AI Educator).",
       "practical_takeaways": [
         "Speaker promo reel; no practical AI workflow."
@@ -37,19 +66,36 @@
     {
       "video_id": "UmsQ5is93IU",
       "source_basis": "Title + Resource Links",
-      "tags": ["education", "sponsored-tool"],
-      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 0},
+      "tags": [
+        "education",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 1,
+        "demo_proof": 0,
+        "shelf_life": 0
+      },
       "practical_summary": "3-minute teaser explaining what Benchpoint AI is prior to the full launch webinar.",
       "practical_takeaways": [
         "Superseded by the full webinar (CnFsv_qXxJI)."
       ],
-      "tools_mentioned": ["Benchpoint"]
+      "tools_mentioned": [
+        "Benchpoint"
+      ]
     },
     {
       "video_id": "0wxlVxruSDQ",
       "source_basis": "Title + Resource Links",
-      "tags": ["education"],
-      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 0},
+      "tags": [
+        "education"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 1,
+        "demo_proof": 0,
+        "shelf_life": 0
+      },
       "practical_summary": "96-second short commentary clip with minimal description context.",
       "practical_takeaways": [
         "Brief motivational clip; skip for practical workflows."

@@ -1,6 +1,6 @@
 # @princeeliot (Eliot Prince) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-28 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.12 / 10 | **Must-Watch (8–10):** 5
 - **Top Tags:** `#ai-business`, `#claude`, `#claude-workspace`, `#skills-and-prompts`, `#ai-agents`
@@ -9,7 +9,7 @@
 
 ## [Unfortunately, ChatGPT Is About to Change Forever...](https://www.youtube.com/watch?v=pIxS1JSlJLE)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 2,726 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 2,839 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#ai-business` `#mcp-and-tools`
 
 **Practical Summary:** Urgent migration playbook ahead of OpenAI's December 11 Custom GPT retirement: live test of what breaks when using OpenAI's auto-migrate button, how to preserve client share links via Chat Thing, and how Eliot replaced his own public GPT.
@@ -22,7 +22,7 @@
 
 ## [Give Me 18 Minutes and I'll Make You Better at Claude Than 99.9% of People](https://www.youtube.com/watch?v=3ly3ThfumQY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 18m 31s · **Views:** 9,423 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 18m 31s · **Views:** 9,440 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** 18-minute clean-slate Claude setup guide: configures plan, privacy, and memory settings first, frames the 4 Claude models as 4 distinct team roles, and runs a 15-minute live 'Claude Onboarding Interview' (free Notion prompt included) so Claude learns your business by asking questions.
@@ -35,7 +35,7 @@
 
 ## [26 Ways to Use Claude So Well It's Almost Unfair](https://www.youtube.com/watch?v=jdvr1k3st78)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 26,757 · **Basis:** Chapters + Description  
+**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 26,893 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#ai-business` `#claude-workspace`
 
 **Practical Summary:** 24-minute showcase of 26 real everyday and small-business jobs handed to Claude (with a free 26-prompt pack)—from auditing forgotten subscriptions and selling drawer items from photos to podcast booking outreach and convening an AI board of advisors.
@@ -75,7 +75,7 @@
 
 ## [The Most Valuable Claude Training You'll Ever Watch](https://www.youtube.com/watch?v=i84snbcqe5s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 50m 35s · **Views:** 10,415 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 50m 35s · **Views:** 10,417 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#ai-business` `#skills-and-prompts`
 
 **Practical Summary:** 50-minute deep masterclass on escaping 'sacred long chats' by understanding context/tokens, building a Company HQ Claude Project with structured Company DNA files, writing COO-level instructions, and delegating recurring work to scheduled tasks (13 jobs completed before morning).
@@ -103,7 +103,7 @@
 
 ## [If You Don't Understand Skills, You Don't Understand Claude](https://www.youtube.com/watch?v=-LptlCd1rw4)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-10-29 · **Duration:** 20m 14s · **Views:** 7,054 · **Basis:** Chapters + Description  
+**Date:** 2026-10-29 · **Duration:** 20m 14s · **Views:** 7,057 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** 20-minute visual breakdown of Claude Skills: demonstrates editing the exact same short video with vs. without a Skill, inspects the internal anatomy of a real Skill folder, and highlights the 3 biggest mistakes non-technical users make when building Skills.

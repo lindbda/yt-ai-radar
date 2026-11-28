@@ -1,6 +1,6 @@
 # @ShareMyLesson (Share My Lesson) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-28 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 8 *(skipped 6 Shorts <= 90s)*
 - **Average Usefulness Score:** 3.38 / 10 | **Must-Watch (8–10):** 0
 - **Top Tags:** `#education`, `#ai-news`, `#gemini`

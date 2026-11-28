@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T14:53:24",
-  "cutoff_date": "2026-10-28",
+  "generated_at": "2026-11-28T00:17:09",
+  "cutoff_date": "2026-10-29",
   "days": 30,
   "total_videos": 141,
   "channels": [
@@ -36,8 +36,8 @@
           "published_at": "2026-11-24T13:00:10Z",
           "duration_seconds": 906,
           "duration_label": "15m 06s",
-          "view_count": 87192,
-          "like_count": 1201,
+          "view_count": 87517,
+          "like_count": 1203,
           "thumbnail": "https://i.ytimg.com/vi/e0EGefCi7GE/maxresdefault.jpg",
           "chapters": [
             {
@@ -120,7 +120,7 @@
           "published_at": "2026-11-10T13:00:14Z",
           "duration_seconds": 1090,
           "duration_label": "18m 10s",
-          "view_count": 172124,
+          "view_count": 172206,
           "like_count": 2348,
           "thumbnail": "https://i.ytimg.com/vi/9Hwanevuhd8/maxresdefault.jpg",
           "chapters": [
@@ -218,8 +218,8 @@
           "published_at": "2026-11-26T14:55:19Z",
           "duration_seconds": 1284,
           "duration_label": "21m 24s",
-          "view_count": 3418,
-          "like_count": 46,
+          "view_count": 3559,
+          "like_count": 47,
           "thumbnail": "https://i.ytimg.com/vi/KUtFranDRaw/maxresdefault.jpg",
           "chapters": [
             {
@@ -362,7 +362,7 @@
           "published_at": "2026-11-20T15:00:34Z",
           "duration_seconds": 1366,
           "duration_label": "22m 46s",
-          "view_count": 1177,
+          "view_count": 1178,
           "like_count": 17,
           "thumbnail": "https://i.ytimg.com/vi/Pp6aTBoD0DM/maxresdefault.jpg",
           "chapters": [
@@ -505,7 +505,7 @@
           "published_at": "2026-11-17T15:54:23Z",
           "duration_seconds": 1439,
           "duration_label": "23m 59s",
-          "view_count": 1334,
+          "view_count": 1333,
           "like_count": 30,
           "thumbnail": "https://i.ytimg.com/vi/fVBpYMZzN-0/maxresdefault.jpg",
           "chapters": [
@@ -641,7 +641,7 @@
           "published_at": "2026-11-13T14:28:03Z",
           "duration_seconds": 1053,
           "duration_label": "17m 33s",
-          "view_count": 5798,
+          "view_count": 5800,
           "like_count": 45,
           "thumbnail": "https://i.ytimg.com/vi/WY5-O853Xsg/maxresdefault.jpg",
           "chapters": [
@@ -714,7 +714,7 @@
           "published_at": "2026-11-10T15:00:21Z",
           "duration_seconds": 1013,
           "duration_label": "16m 53s",
-          "view_count": 4839,
+          "view_count": 4850,
           "like_count": 42,
           "thumbnail": "https://i.ytimg.com/vi/Szq0P5vEoAs/maxresdefault.jpg",
           "chapters": [
@@ -849,7 +849,7 @@
           "published_at": "2026-11-04T17:35:27Z",
           "duration_seconds": 1099,
           "duration_label": "18m 19s",
-          "view_count": 2629,
+          "view_count": 2637,
           "like_count": 31,
           "thumbnail": "https://i.ytimg.com/vi/KlpTiPmidpk/maxresdefault.jpg",
           "chapters": [
@@ -985,7 +985,7 @@
           "published_at": "2026-11-02T15:50:12Z",
           "duration_seconds": 3070,
           "duration_label": "51m 10s",
-          "view_count": 9546,
+          "view_count": 9584,
           "like_count": 108,
           "thumbnail": "https://i.ytimg.com/vi/aLeDrIRbTC8/maxresdefault.jpg",
           "chapters": [
@@ -1080,7 +1080,7 @@
           "published_at": "2026-10-30T16:23:53Z",
           "duration_seconds": 1687,
           "duration_label": "28m 07s",
-          "view_count": 720,
+          "view_count": 721,
           "like_count": 8,
           "thumbnail": "https://i.ytimg.com/vi/Tw_5H6d4PRU/maxresdefault.jpg",
           "chapters": [
@@ -1259,8 +1259,8 @@
           "published_at": "2026-11-17T02:19:10Z",
           "duration_seconds": 266,
           "duration_label": "4m 26s",
-          "view_count": 211552,
-          "like_count": 3277,
+          "view_count": 211682,
+          "like_count": 3278,
           "thumbnail": "https://i.ytimg.com/vi/jYWQtG8BBSY/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -1295,7 +1295,7 @@
           "published_at": "2026-11-12T18:05:49Z",
           "duration_seconds": 111,
           "duration_label": "1m 51s",
-          "view_count": 30255,
+          "view_count": 30265,
           "like_count": 306,
           "thumbnail": "https://i.ytimg.com/vi/3tacaSEZM9M/maxresdefault.jpg",
           "chapters": [],
@@ -1373,8 +1373,8 @@
           "published_at": "2026-11-03T17:25:15Z",
           "duration_seconds": 280,
           "duration_label": "4m 40s",
-          "view_count": 9983,
-          "like_count": 165,
+          "view_count": 9988,
+          "like_count": 166,
           "thumbnail": "https://i.ytimg.com/vi/afQqqcmLUWw/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -1411,7 +1411,7 @@
           "published_at": "2026-11-02T22:02:02Z",
           "duration_seconds": 290,
           "duration_label": "4m 50s",
-          "view_count": 40729,
+          "view_count": 40728,
           "like_count": 750,
           "thumbnail": "https://i.ytimg.com/vi/UO2mTQMlB-8/maxresdefault.jpg",
           "chapters": [],
@@ -1470,7 +1470,7 @@
           "published_at": "2026-11-26T11:44:35Z",
           "duration_seconds": 959,
           "duration_label": "15m 59s",
-          "view_count": 2726,
+          "view_count": 2839,
           "like_count": 18,
           "thumbnail": "https://i.ytimg.com/vi/pIxS1JSlJLE/maxresdefault.jpg",
           "chapters": [],
@@ -1509,7 +1509,7 @@
           "published_at": "2026-11-24T13:35:28Z",
           "duration_seconds": 1111,
           "duration_label": "18m 31s",
-          "view_count": 9423,
+          "view_count": 9440,
           "like_count": 84,
           "thumbnail": "https://i.ytimg.com/vi/3ly3ThfumQY/maxresdefault.jpg",
           "chapters": [],
@@ -1548,8 +1548,8 @@
           "published_at": "2026-11-21T22:09:54Z",
           "duration_seconds": 1466,
           "duration_label": "24m 26s",
-          "view_count": 26757,
-          "like_count": 290,
+          "view_count": 26893,
+          "like_count": 291,
           "thumbnail": "https://i.ytimg.com/vi/jdvr1k3st78/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Chapters + Description",
@@ -1703,7 +1703,7 @@
           "published_at": "2026-11-09T18:13:16Z",
           "duration_seconds": 3035,
           "duration_label": "50m 35s",
-          "view_count": 10415,
+          "view_count": 10417,
           "like_count": 138,
           "thumbnail": "https://i.ytimg.com/vi/i84snbcqe5s/maxresdefault.jpg",
           "chapters": [
@@ -1822,7 +1822,7 @@
           "published_at": "2026-10-29T10:53:15Z",
           "duration_seconds": 1214,
           "duration_label": "20m 14s",
-          "view_count": 7054,
+          "view_count": 7057,
           "like_count": 89,
           "thumbnail": "https://i.ytimg.com/vi/-LptlCd1rw4/maxresdefault.jpg",
           "chapters": [
@@ -1908,8 +1908,8 @@
           "published_at": "2026-11-26T03:09:23Z",
           "duration_seconds": 347,
           "duration_label": "5m 47s",
-          "view_count": 64752,
-          "like_count": 917,
+          "view_count": 65793,
+          "like_count": 937,
           "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/maxresdefault.jpg",
           "chapters": [
             {
@@ -1994,8 +1994,8 @@
           "published_at": "2026-11-24T23:20:35Z",
           "duration_seconds": 710,
           "duration_label": "11m 50s",
-          "view_count": 107248,
-          "like_count": 1520,
+          "view_count": 107660,
+          "like_count": 1526,
           "thumbnail": "https://i.ytimg.com/vi/nT_oMAIZ3P4/maxresdefault.jpg",
           "chapters": [
             {
@@ -2065,8 +2065,8 @@
           "published_at": "2026-11-23T23:02:47Z",
           "duration_seconds": 994,
           "duration_label": "16m 34s",
-          "view_count": 899739,
-          "like_count": 11094,
+          "view_count": 906119,
+          "like_count": 11139,
           "thumbnail": "https://i.ytimg.com/vi/IMSYKloMFrE/maxresdefault.jpg",
           "chapters": [
             {
@@ -2156,8 +2156,8 @@
           "published_at": "2026-11-22T00:50:09Z",
           "duration_seconds": 924,
           "duration_label": "15m 24s",
-          "view_count": 865822,
-          "like_count": 8045,
+          "view_count": 868330,
+          "like_count": 8055,
           "thumbnail": "https://i.ytimg.com/vi/OMfU5iq8Eik/maxresdefault.jpg",
           "chapters": [
             {
@@ -2240,7 +2240,7 @@
           "published_at": "2026-11-20T03:10:32Z",
           "duration_seconds": 679,
           "duration_label": "11m 19s",
-          "view_count": 121199,
+          "view_count": 121252,
           "like_count": 1370,
           "thumbnail": "https://i.ytimg.com/vi/Qf0EzOEall8/maxresdefault.jpg",
           "chapters": [
@@ -2407,7 +2407,7 @@
           "published_at": "2026-11-05T19:59:15Z",
           "duration_seconds": 888,
           "duration_label": "14m 48s",
-          "view_count": 168980,
+          "view_count": 169065,
           "like_count": 1931,
           "thumbnail": "https://i.ytimg.com/vi/9RPUZLJ4v7Q/maxresdefault.jpg",
           "chapters": [
@@ -2482,8 +2482,8 @@
           "published_at": "2026-11-04T08:40:55Z",
           "duration_seconds": 1697,
           "duration_label": "28m 17s",
-          "view_count": 213892,
-          "like_count": 3377,
+          "view_count": 214137,
+          "like_count": 3379,
           "thumbnail": "https://i.ytimg.com/vi/nIgKOAe3dxs/maxresdefault.jpg",
           "chapters": [
             {
@@ -2685,7 +2685,7 @@
           "published_at": "2026-10-30T21:32:36Z",
           "duration_seconds": 704,
           "duration_label": "11m 44s",
-          "view_count": 366992,
+          "view_count": 367057,
           "like_count": 4263,
           "thumbnail": "https://i.ytimg.com/vi/P_hvEpI0twQ/maxresdefault.jpg",
           "chapters": [
@@ -2781,8 +2781,8 @@
           "published_at": "2026-10-29T01:36:46Z",
           "duration_seconds": 731,
           "duration_label": "12m 11s",
-          "view_count": 175828,
-          "like_count": 2206,
+          "view_count": 175835,
+          "like_count": 2208,
           "thumbnail": "https://i.ytimg.com/vi/0SFKD0xkdR8/maxresdefault.jpg",
           "chapters": [
             {
@@ -2902,7 +2902,7 @@
           "published_at": "2026-11-18T08:34:50Z",
           "duration_seconds": 6755,
           "duration_label": "1h 52m",
-          "view_count": 707,
+          "view_count": 708,
           "like_count": 19,
           "thumbnail": "https://i.ytimg.com/vi/0ZvYc-ztsnQ/maxresdefault.jpg",
           "chapters": [
@@ -3061,8 +3061,8 @@
           "published_at": "2026-11-19T20:03:10Z",
           "duration_seconds": 1842,
           "duration_label": "30m 42s",
-          "view_count": 147151,
-          "like_count": 2327,
+          "view_count": 147276,
+          "like_count": 2328,
           "thumbnail": "https://i.ytimg.com/vi/KGA7B_c_S4s/maxresdefault.jpg",
           "chapters": [
             {
@@ -3136,7 +3136,7 @@
           "published_at": "2026-11-10T23:11:36Z",
           "duration_seconds": 1901,
           "duration_label": "31m 41s",
-          "view_count": 252121,
+          "view_count": 252188,
           "like_count": 3833,
           "thumbnail": "https://i.ytimg.com/vi/583ThJIqQ7k/maxresdefault.jpg",
           "chapters": [
@@ -3202,7 +3202,7 @@
           "published_at": "2026-11-02T17:02:16Z",
           "duration_seconds": 1675,
           "duration_label": "27m 55s",
-          "view_count": 152499,
+          "view_count": 152517,
           "like_count": 2440,
           "thumbnail": "https://i.ytimg.com/vi/0Kw6_DTZPrY/maxresdefault.jpg",
           "chapters": [
@@ -3268,7 +3268,7 @@
         "channel_url": "https://www.youtube.com/@dylandavisAI",
         "subscriber_count": 67900,
         "video_count": 15,
-        "skipped_shorts": 85,
+        "skipped_shorts": 86,
         "avg_score": 7.07,
         "must_watch_count": 4,
         "top_tags": [
@@ -3291,8 +3291,8 @@
           "published_at": "2026-11-26T19:00:37Z",
           "duration_seconds": 924,
           "duration_label": "15m 24s",
-          "view_count": 4703,
-          "like_count": 80,
+          "view_count": 4968,
+          "like_count": 81,
           "thumbnail": "https://i.ytimg.com/vi/GybI_imqHqQ/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -3369,8 +3369,8 @@
           "published_at": "2026-11-23T19:00:30Z",
           "duration_seconds": 1333,
           "duration_label": "22m 13s",
-          "view_count": 6765,
-          "like_count": 134,
+          "view_count": 6780,
+          "like_count": 135,
           "thumbnail": "https://i.ytimg.com/vi/DHmAQisJV_Q/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -3409,7 +3409,7 @@
           "published_at": "2026-11-21T19:00:27Z",
           "duration_seconds": 641,
           "duration_label": "10m 41s",
-          "view_count": 2829,
+          "view_count": 2830,
           "like_count": 55,
           "thumbnail": "https://i.ytimg.com/vi/nshRjR6IH4A/maxresdefault.jpg",
           "chapters": [],
@@ -3445,8 +3445,8 @@
           "published_at": "2026-11-19T19:00:32Z",
           "duration_seconds": 1190,
           "duration_label": "19m 50s",
-          "view_count": 117668,
-          "like_count": 1590,
+          "view_count": 117892,
+          "like_count": 1595,
           "thumbnail": "https://i.ytimg.com/vi/lRKAMBrlgPs/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -3483,7 +3483,7 @@
           "published_at": "2026-11-18T19:00:19Z",
           "duration_seconds": 522,
           "duration_label": "8m 42s",
-          "view_count": 2754,
+          "view_count": 2757,
           "like_count": 54,
           "thumbnail": "https://i.ytimg.com/vi/E_9Sl9C7QNM/maxresdefault.jpg",
           "chapters": [],
@@ -3559,7 +3559,7 @@
           "published_at": "2026-11-14T19:00:27Z",
           "duration_seconds": 636,
           "duration_label": "10m 36s",
-          "view_count": 2935,
+          "view_count": 2936,
           "like_count": 30,
           "thumbnail": "https://i.ytimg.com/vi/W26-cX8b23o/maxresdefault.jpg",
           "chapters": [],
@@ -3633,8 +3633,8 @@
           "published_at": "2026-11-11T19:00:03Z",
           "duration_seconds": 729,
           "duration_label": "12m 09s",
-          "view_count": 8846,
-          "like_count": 205,
+          "view_count": 8848,
+          "like_count": 206,
           "thumbnail": "https://i.ytimg.com/vi/EzDuzrnyuWc/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -3787,7 +3787,7 @@
           "published_at": "2026-11-02T19:00:30Z",
           "duration_seconds": 921,
           "duration_label": "15m 21s",
-          "view_count": 9617,
+          "view_count": 9619,
           "like_count": 164,
           "thumbnail": "https://i.ytimg.com/vi/uhiT-nv1FXA/maxresdefault.jpg",
           "chapters": [],
@@ -3823,7 +3823,7 @@
           "published_at": "2026-10-31T18:00:05Z",
           "duration_seconds": 890,
           "duration_label": "14m 50s",
-          "view_count": 30714,
+          "view_count": 30715,
           "like_count": 634,
           "thumbnail": "https://i.ytimg.com/vi/pEUn-a3Swks/maxresdefault.jpg",
           "chapters": [],
@@ -3883,8 +3883,8 @@
           "published_at": "2026-11-25T18:27:23Z",
           "duration_seconds": 388,
           "duration_label": "6m 28s",
-          "view_count": 197807,
-          "like_count": 4114,
+          "view_count": 199034,
+          "like_count": 4125,
           "thumbnail": "https://i.ytimg.com/vi/F7QcpCl0Lg4/maxresdefault.jpg",
           "chapters": [
             {
@@ -3964,8 +3964,8 @@
           "published_at": "2026-11-24T22:00:43Z",
           "duration_seconds": 450,
           "duration_label": "7m 30s",
-          "view_count": 83099,
-          "like_count": 1251,
+          "view_count": 83313,
+          "like_count": 1256,
           "thumbnail": "https://i.ytimg.com/vi/pdRDp3iULGk/maxresdefault.jpg",
           "chapters": [
             {
@@ -4025,8 +4025,8 @@
           "published_at": "2026-11-20T00:41:40Z",
           "duration_seconds": 595,
           "duration_label": "9m 55s",
-          "view_count": 154603,
-          "like_count": 1921,
+          "view_count": 154654,
+          "like_count": 1922,
           "thumbnail": "https://i.ytimg.com/vi/4TnNitqm8uM/maxresdefault.jpg",
           "chapters": [
             {
@@ -4210,12 +4210,12 @@
           "channel_handle": "@nicksaraev",
           "channel_slug": "nicksaraev",
           "channel_name": "Nick Saraev",
-          "title": "Something strange is happening to the internet right now",
+          "title": "Something strange is happening to the internet",
           "upload_date": "2026-11-16",
           "published_at": "2026-11-16T22:21:02Z",
           "duration_seconds": 363,
           "duration_label": "6m 03s",
-          "view_count": 299829,
+          "view_count": 299873,
           "like_count": 5645,
           "thumbnail": "https://i.ytimg.com/vi/kM7lnhS_uE8/maxresdefault.jpg",
           "chapters": [],
@@ -4250,8 +4250,8 @@
           "published_at": "2026-11-16T16:42:43Z",
           "duration_seconds": 514,
           "duration_label": "8m 34s",
-          "view_count": 34342,
-          "like_count": 434,
+          "view_count": 34392,
+          "like_count": 436,
           "thumbnail": "https://i.ytimg.com/vi/EMysvWtyK0o/maxresdefault.jpg",
           "chapters": [
             {
@@ -4359,8 +4359,8 @@
           "published_at": "2026-11-14T18:30:45Z",
           "duration_seconds": 2304,
           "duration_label": "38m 24s",
-          "view_count": 409331,
-          "like_count": 5963,
+          "view_count": 410346,
+          "like_count": 5975,
           "thumbnail": "https://i.ytimg.com/vi/Pyl5yyT7h-g/maxresdefault.jpg",
           "chapters": [
             {
@@ -4444,7 +4444,7 @@
           "published_at": "2026-11-12T20:50:54Z",
           "duration_seconds": 406,
           "duration_label": "6m 46s",
-          "view_count": 130254,
+          "view_count": 130255,
           "like_count": 1737,
           "thumbnail": "https://i.ytimg.com/vi/PvhjesKPASs/maxresdefault.jpg",
           "chapters": [
@@ -4521,7 +4521,7 @@
           "published_at": "2026-11-11T20:35:24Z",
           "duration_seconds": 974,
           "duration_label": "16m 14s",
-          "view_count": 183654,
+          "view_count": 183683,
           "like_count": 2289,
           "thumbnail": "https://i.ytimg.com/vi/wpFw66kKixU/maxresdefault.jpg",
           "chapters": [
@@ -4628,7 +4628,7 @@
           "published_at": "2026-11-10T23:08:45Z",
           "duration_seconds": 553,
           "duration_label": "9m 13s",
-          "view_count": 328498,
+          "view_count": 328580,
           "like_count": 4001,
           "thumbnail": "https://i.ytimg.com/vi/5mA9Hab09Do/maxresdefault.jpg",
           "chapters": [
@@ -4730,7 +4730,7 @@
           "published_at": "2026-11-09T20:25:37Z",
           "duration_seconds": 510,
           "duration_label": "8m 30s",
-          "view_count": 431127,
+          "view_count": 431146,
           "like_count": 5215,
           "thumbnail": "https://i.ytimg.com/vi/foCBPrpbO68/maxresdefault.jpg",
           "chapters": [
@@ -4800,8 +4800,8 @@
           "published_at": "2026-11-09T15:22:02Z",
           "duration_seconds": 647,
           "duration_label": "10m 47s",
-          "view_count": 280918,
-          "like_count": 5185,
+          "view_count": 280988,
+          "like_count": 5186,
           "thumbnail": "https://i.ytimg.com/vi/yMKHtJpgZzc/maxresdefault.jpg",
           "chapters": [
             {
@@ -4900,8 +4900,8 @@
           "published_at": "2026-11-05T14:00:01Z",
           "duration_seconds": 323,
           "duration_label": "5m 23s",
-          "view_count": 887182,
-          "like_count": 12623,
+          "view_count": 888335,
+          "like_count": 12631,
           "thumbnail": "https://i.ytimg.com/vi/3wCkFtIz88g/maxresdefault.jpg",
           "chapters": [
             {
@@ -4979,8 +4979,8 @@
           "published_at": "2026-11-02T22:16:58Z",
           "duration_seconds": 866,
           "duration_label": "14m 26s",
-          "view_count": 1688363,
-          "like_count": 36259,
+          "view_count": 1690552,
+          "like_count": 36300,
           "thumbnail": "https://i.ytimg.com/vi/KDyPHt4lW60/maxresdefault.jpg",
           "chapters": [
             {
@@ -5151,8 +5151,8 @@
           "published_at": "2026-11-01T21:43:00Z",
           "duration_seconds": 290,
           "duration_label": "4m 50s",
-          "view_count": 565018,
-          "like_count": 13666,
+          "view_count": 565703,
+          "like_count": 13682,
           "thumbnail": "https://i.ytimg.com/vi/8c6JZ18W0Bo/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -5188,7 +5188,7 @@
           "published_at": "2026-10-31T22:34:52Z",
           "duration_seconds": 712,
           "duration_label": "11m 52s",
-          "view_count": 113587,
+          "view_count": 113600,
           "like_count": 1446,
           "thumbnail": "https://i.ytimg.com/vi/rl6QMOrwY5w/maxresdefault.jpg",
           "chapters": [
@@ -5262,7 +5262,7 @@
           "published_at": "2026-10-30T18:39:44Z",
           "duration_seconds": 786,
           "duration_label": "13m 06s",
-          "view_count": 102253,
+          "view_count": 102258,
           "like_count": 930,
           "thumbnail": "https://i.ytimg.com/vi/lPo36U3q3h0/maxresdefault.jpg",
           "chapters": [
@@ -5366,8 +5366,8 @@
           "published_at": "2026-10-30T01:13:58Z",
           "duration_seconds": 557,
           "duration_label": "9m 17s",
-          "view_count": 41766,
-          "like_count": 879,
+          "view_count": 41777,
+          "like_count": 880,
           "thumbnail": "https://i.ytimg.com/vi/U3BAkWPA2gw/maxresdefault.jpg",
           "chapters": [
             {
@@ -5441,8 +5441,8 @@
           "published_at": "2026-10-29T13:39:28Z",
           "duration_seconds": 1704,
           "duration_label": "28m 24s",
-          "view_count": 183425,
-          "like_count": 4039,
+          "view_count": 183522,
+          "like_count": 4041,
           "thumbnail": "https://i.ytimg.com/vi/25KVZUg56_s/maxresdefault.jpg",
           "chapters": [
             {
@@ -5560,8 +5560,8 @@
           "published_at": "2026-11-27T13:50:49Z",
           "duration_seconds": 822,
           "duration_label": "13m 42s",
-          "view_count": 18562,
-          "like_count": 410,
+          "view_count": 20565,
+          "like_count": 437,
           "thumbnail": "https://i.ytimg.com/vi/9gZXj1dqp40/maxresdefault.jpg",
           "chapters": [
             {
@@ -5646,8 +5646,8 @@
           "published_at": "2026-11-25T18:52:36Z",
           "duration_seconds": 716,
           "duration_label": "11m 56s",
-          "view_count": 31110,
-          "like_count": 349,
+          "view_count": 31323,
+          "like_count": 351,
           "thumbnail": "https://i.ytimg.com/vi/YHRCFtHD5yo/maxresdefault.jpg",
           "chapters": [
             {
@@ -5739,8 +5739,8 @@
           "published_at": "2026-11-25T00:23:51Z",
           "duration_seconds": 631,
           "duration_label": "10m 31s",
-          "view_count": 116859,
-          "like_count": 1538,
+          "view_count": 117244,
+          "like_count": 1546,
           "thumbnail": "https://i.ytimg.com/vi/O_-QoxNBDX0/maxresdefault.jpg",
           "chapters": [
             {
@@ -5820,8 +5820,8 @@
           "published_at": "2026-11-24T13:48:56Z",
           "duration_seconds": 425,
           "duration_label": "7m 05s",
-          "view_count": 70198,
-          "like_count": 660,
+          "view_count": 70295,
+          "like_count": 662,
           "thumbnail": "https://i.ytimg.com/vi/80fV5H-Wc_4/maxresdefault.jpg",
           "chapters": [
             {
@@ -5883,8 +5883,8 @@
           "published_at": "2026-11-23T20:14:44Z",
           "duration_seconds": 421,
           "duration_label": "7m 01s",
-          "view_count": 18478,
-          "like_count": 165,
+          "view_count": 18487,
+          "like_count": 166,
           "thumbnail": "https://i.ytimg.com/vi/RFfaZMSWG6w/maxresdefault.jpg",
           "chapters": [
             {
@@ -5951,8 +5951,8 @@
           "published_at": "2026-11-23T13:55:10Z",
           "duration_seconds": 513,
           "duration_label": "8m 33s",
-          "view_count": 37330,
-          "like_count": 382,
+          "view_count": 37455,
+          "like_count": 384,
           "thumbnail": "https://i.ytimg.com/vi/TqsT28sRag8/maxresdefault.jpg",
           "chapters": [
             {
@@ -6021,8 +6021,8 @@
           "published_at": "2026-11-23T01:52:25Z",
           "duration_seconds": 834,
           "duration_label": "13m 54s",
-          "view_count": 63559,
-          "like_count": 1076,
+          "view_count": 63859,
+          "like_count": 1086,
           "thumbnail": "https://i.ytimg.com/vi/sVrmhD99BJk/maxresdefault.jpg",
           "chapters": [
             {
@@ -6084,8 +6084,8 @@
           "published_at": "2026-11-22T15:39:28Z",
           "duration_seconds": 729,
           "duration_label": "12m 09s",
-          "view_count": 84737,
-          "like_count": 1017,
+          "view_count": 85148,
+          "like_count": 1023,
           "thumbnail": "https://i.ytimg.com/vi/0RF9ml43ups/maxresdefault.jpg",
           "chapters": [
             {
@@ -6159,8 +6159,8 @@
           "published_at": "2026-11-22T00:06:32Z",
           "duration_seconds": 554,
           "duration_label": "9m 14s",
-          "view_count": 134313,
-          "like_count": 1280,
+          "view_count": 134582,
+          "like_count": 1283,
           "thumbnail": "https://i.ytimg.com/vi/NLNoZrzXrvU/maxresdefault.jpg",
           "chapters": [
             {
@@ -6226,8 +6226,8 @@
           "published_at": "2026-11-21T14:08:25Z",
           "duration_seconds": 430,
           "duration_label": "7m 10s",
-          "view_count": 51121,
-          "like_count": 429,
+          "view_count": 51160,
+          "like_count": 430,
           "thumbnail": "https://i.ytimg.com/vi/Xt_pAY0Mg4Q/maxresdefault.jpg",
           "chapters": [
             {
@@ -6292,8 +6292,8 @@
           "published_at": "2026-11-20T17:34:00Z",
           "duration_seconds": 835,
           "duration_label": "13m 55s",
-          "view_count": 63765,
-          "like_count": 735,
+          "view_count": 63850,
+          "like_count": 737,
           "thumbnail": "https://i.ytimg.com/vi/ypvVi0oITFw/maxresdefault.jpg",
           "chapters": [
             {
@@ -6375,8 +6375,8 @@
           "published_at": "2026-11-19T19:47:17Z",
           "duration_seconds": 748,
           "duration_label": "12m 28s",
-          "view_count": 52647,
-          "like_count": 851,
+          "view_count": 52671,
+          "like_count": 852,
           "thumbnail": "https://i.ytimg.com/vi/aaTqimE1J9w/maxresdefault.jpg",
           "chapters": [
             {
@@ -6452,8 +6452,8 @@
           "published_at": "2026-11-19T13:39:42Z",
           "duration_seconds": 637,
           "duration_label": "10m 37s",
-          "view_count": 37869,
-          "like_count": 362,
+          "view_count": 37979,
+          "like_count": 363,
           "thumbnail": "https://i.ytimg.com/vi/DMdqpLr2DlQ/maxresdefault.jpg",
           "chapters": [
             {
@@ -6555,7 +6555,7 @@
           "published_at": "2026-11-19T00:56:59Z",
           "duration_seconds": 119,
           "duration_label": "1m 59s",
-          "view_count": 23215,
+          "view_count": 23241,
           "like_count": 1067,
           "thumbnail": "https://i.ytimg.com/vi/cMPisrqH1eQ/maxresdefault.jpg",
           "chapters": [],
@@ -6592,7 +6592,7 @@
           "published_at": "2026-11-18T21:11:08Z",
           "duration_seconds": 606,
           "duration_label": "10m 06s",
-          "view_count": 42178,
+          "view_count": 42194,
           "like_count": 412,
           "thumbnail": "https://i.ytimg.com/vi/BqFimJpU1g8/maxresdefault.jpg",
           "chapters": [
@@ -6761,7 +6761,7 @@
           "published_at": "2026-11-17T18:59:23Z",
           "duration_seconds": 266,
           "duration_label": "4m 26s",
-          "view_count": 42551,
+          "view_count": 42556,
           "like_count": 449,
           "thumbnail": "https://i.ytimg.com/vi/WkVxf22JLHI/maxresdefault.jpg",
           "chapters": [
@@ -6830,7 +6830,7 @@
           "published_at": "2026-11-17T13:26:00Z",
           "duration_seconds": 581,
           "duration_label": "9m 41s",
-          "view_count": 238778,
+          "view_count": 238840,
           "like_count": 2196,
           "thumbnail": "https://i.ytimg.com/vi/8Pg6G5h05hk/maxresdefault.jpg",
           "chapters": [
@@ -6898,8 +6898,8 @@
           "published_at": "2026-11-16T13:25:09Z",
           "duration_seconds": 1098,
           "duration_label": "18m 18s",
-          "view_count": 204786,
-          "like_count": 2564,
+          "view_count": 205107,
+          "like_count": 2565,
           "thumbnail": "https://i.ytimg.com/vi/XSehihyKFqw/maxresdefault.jpg",
           "chapters": [
             {
@@ -7047,7 +7047,7 @@
           "published_at": "2026-11-09T09:53:40Z",
           "duration_seconds": 679,
           "duration_label": "11m 19s",
-          "view_count": 83587,
+          "view_count": 83646,
           "like_count": 1258,
           "thumbnail": "https://i.ytimg.com/vi/mImbbszCjCI/maxresdefault.jpg",
           "chapters": [
@@ -7203,8 +7203,8 @@
           "published_at": "2026-10-30T23:25:18Z",
           "duration_seconds": 1300,
           "duration_label": "21m 40s",
-          "view_count": 368761,
-          "like_count": 5823,
+          "view_count": 369187,
+          "like_count": 5828,
           "thumbnail": "https://i.ytimg.com/vi/tcb5q_6jwvY/maxresdefault.jpg",
           "chapters": [
             {
@@ -7279,7 +7279,7 @@
           "published_at": "2026-10-30T00:45:46Z",
           "duration_seconds": 831,
           "duration_label": "13m 51s",
-          "view_count": 927799,
+          "view_count": 928610,
           "like_count": 8282,
           "thumbnail": "https://i.ytimg.com/vi/DByAR5Su1Yw/maxresdefault.jpg",
           "chapters": [
@@ -7379,8 +7379,8 @@
           "published_at": "2026-11-27T14:00:21Z",
           "duration_seconds": 1341,
           "duration_label": "22m 21s",
-          "view_count": 47034,
-          "like_count": 696,
+          "view_count": 52477,
+          "like_count": 745,
           "thumbnail": "https://i.ytimg.com/vi/U5Fnz5jaBzE/maxresdefault.jpg",
           "chapters": [
             {
@@ -7465,8 +7465,8 @@
           "published_at": "2026-11-25T14:00:09Z",
           "duration_seconds": 1126,
           "duration_label": "18m 46s",
-          "view_count": 172622,
-          "like_count": 2248,
+          "view_count": 173583,
+          "like_count": 2251,
           "thumbnail": "https://i.ytimg.com/vi/h7oIQqSuqjc/maxresdefault.jpg",
           "chapters": [
             {
@@ -7540,8 +7540,8 @@
           "published_at": "2026-11-24T14:00:37Z",
           "duration_seconds": 1362,
           "duration_label": "22m 42s",
-          "view_count": 120324,
-          "like_count": 1357,
+          "view_count": 120668,
+          "like_count": 1358,
           "thumbnail": "https://i.ytimg.com/vi/QjbubjsKqYc/maxresdefault.jpg",
           "chapters": [
             {
@@ -7619,8 +7619,8 @@
           "published_at": "2026-11-23T16:00:20Z",
           "duration_seconds": 1187,
           "duration_label": "19m 47s",
-          "view_count": 11556,
-          "like_count": 163,
+          "view_count": 11575,
+          "like_count": 164,
           "thumbnail": "https://i.ytimg.com/vi/VJOG2tis9eE/maxresdefault.jpg",
           "chapters": [
             {
@@ -7705,8 +7705,8 @@
           "published_at": "2026-11-20T14:00:15Z",
           "duration_seconds": 1584,
           "duration_label": "26m 24s",
-          "view_count": 131337,
-          "like_count": 1405,
+          "view_count": 131398,
+          "like_count": 1406,
           "thumbnail": "https://i.ytimg.com/vi/gxoKLsWRRxs/maxresdefault.jpg",
           "chapters": [
             {
@@ -7793,8 +7793,8 @@
           "published_at": "2026-11-19T14:00:15Z",
           "duration_seconds": 905,
           "duration_label": "15m 05s",
-          "view_count": 393066,
-          "like_count": 3787,
+          "view_count": 393951,
+          "like_count": 3796,
           "thumbnail": "https://i.ytimg.com/vi/ZTQ_c6Rq85o/maxresdefault.jpg",
           "chapters": [
             {
@@ -7868,7 +7868,7 @@
           "published_at": "2026-11-18T21:36:36Z",
           "duration_seconds": 581,
           "duration_label": "9m 41s",
-          "view_count": 207668,
+          "view_count": 207768,
           "like_count": 2721,
           "thumbnail": "https://i.ytimg.com/vi/AbfheTIO2Ec/maxresdefault.jpg",
           "chapters": [],
@@ -7905,8 +7905,8 @@
           "published_at": "2026-11-17T14:00:14Z",
           "duration_seconds": 924,
           "duration_label": "15m 24s",
-          "view_count": 105024,
-          "like_count": 1222,
+          "view_count": 105159,
+          "like_count": 1223,
           "thumbnail": "https://i.ytimg.com/vi/LnNX_ZsTzxw/maxresdefault.jpg",
           "chapters": [
             {
@@ -7984,7 +7984,7 @@
           "published_at": "2026-11-16T14:00:06Z",
           "duration_seconds": 478,
           "duration_label": "7m 58s",
-          "view_count": 19984,
+          "view_count": 20003,
           "like_count": 181,
           "thumbnail": "https://i.ytimg.com/vi/oBI5-NabniU/maxresdefault.jpg",
           "chapters": [
@@ -8062,7 +8062,7 @@
           "published_at": "2026-11-13T14:00:32Z",
           "duration_seconds": 1643,
           "duration_label": "27m 23s",
-          "view_count": 161320,
+          "view_count": 161340,
           "like_count": 1804,
           "thumbnail": "https://i.ytimg.com/vi/nTXUndFOTCw/maxresdefault.jpg",
           "chapters": [
@@ -8151,7 +8151,7 @@
           "published_at": "2026-11-12T18:39:24Z",
           "duration_seconds": 530,
           "duration_label": "8m 50s",
-          "view_count": 206832,
+          "view_count": 206882,
           "like_count": 2544,
           "thumbnail": "https://i.ytimg.com/vi/bm8x0hopWTU/maxresdefault.jpg",
           "chapters": [],
@@ -8188,7 +8188,7 @@
           "published_at": "2026-11-11T23:39:42Z",
           "duration_seconds": 1437,
           "duration_label": "23m 57s",
-          "view_count": 39174,
+          "view_count": 39199,
           "like_count": 489,
           "thumbnail": "https://i.ytimg.com/vi/o8hqvv3Cbls/maxresdefault.jpg",
           "chapters": [
@@ -8264,7 +8264,7 @@
           "published_at": "2026-11-10T16:04:52Z",
           "duration_seconds": 1066,
           "duration_label": "17m 46s",
-          "view_count": 216010,
+          "view_count": 216090,
           "like_count": 2573,
           "thumbnail": "https://i.ytimg.com/vi/YTA_DsiYwAc/maxresdefault.jpg",
           "chapters": [
@@ -8338,7 +8338,7 @@
           "published_at": "2026-11-09T20:08:53Z",
           "duration_seconds": 518,
           "duration_label": "8m 38s",
-          "view_count": 44633,
+          "view_count": 44632,
           "like_count": 525,
           "thumbnail": "https://i.ytimg.com/vi/5oHVBWzSBT8/maxresdefault.jpg",
           "chapters": [],
@@ -8375,8 +8375,8 @@
           "published_at": "2026-11-09T14:00:21Z",
           "duration_seconds": 1064,
           "duration_label": "17m 44s",
-          "view_count": 169430,
-          "like_count": 1872,
+          "view_count": 169522,
+          "like_count": 1873,
           "thumbnail": "https://i.ytimg.com/vi/FAhzpiTmwqw/maxresdefault.jpg",
           "chapters": [
             {
@@ -8558,8 +8558,8 @@
           "published_at": "2026-11-05T14:00:28Z",
           "duration_seconds": 1377,
           "duration_label": "22m 57s",
-          "view_count": 266945,
-          "like_count": 2717,
+          "view_count": 267245,
+          "like_count": 2719,
           "thumbnail": "https://i.ytimg.com/vi/oBaT-wo9RTY/maxresdefault.jpg",
           "chapters": [
             {
@@ -8635,7 +8635,7 @@
           "published_at": "2026-11-02T14:00:29Z",
           "duration_seconds": 1765,
           "duration_label": "29m 25s",
-          "view_count": 84343,
+          "view_count": 84463,
           "like_count": 895,
           "thumbnail": "https://i.ytimg.com/vi/J55M-rnX-hY/maxresdefault.jpg",
           "chapters": [
@@ -8820,8 +8820,8 @@
           "published_at": "2026-10-29T19:59:05Z",
           "duration_seconds": 999,
           "duration_label": "16m 39s",
-          "view_count": 4555693,
-          "like_count": 826,
+          "view_count": 4562560,
+          "like_count": 827,
           "thumbnail": "https://i.ytimg.com/vi/F3MEjYzc1OY/maxresdefault.jpg",
           "chapters": [
             {
@@ -8922,8 +8922,8 @@
           "published_at": "2026-11-27T14:00:34Z",
           "duration_seconds": 758,
           "duration_label": "12m 38s",
-          "view_count": 1797,
-          "like_count": 40,
+          "view_count": 1970,
+          "like_count": 42,
           "thumbnail": "https://i.ytimg.com/vi/gwDGb9z_nHA/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -8962,8 +8962,8 @@
           "published_at": "2026-11-26T03:52:38Z",
           "duration_seconds": 366,
           "duration_label": "6m 06s",
-          "view_count": 521136,
-          "like_count": 4904,
+          "view_count": 529181,
+          "like_count": 4967,
           "thumbnail": "https://i.ytimg.com/vi/0A3OMo4radM/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -9003,8 +9003,8 @@
           "published_at": "2026-11-25T02:12:28Z",
           "duration_seconds": 389,
           "duration_label": "6m 29s",
-          "view_count": 62100,
-          "like_count": 745,
+          "view_count": 62581,
+          "like_count": 751,
           "thumbnail": "https://i.ytimg.com/vi/_nmeHCVkgzM/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -9041,8 +9041,8 @@
           "published_at": "2026-11-24T04:34:51Z",
           "duration_seconds": 448,
           "duration_label": "7m 28s",
-          "view_count": 389211,
-          "like_count": 4597,
+          "view_count": 389464,
+          "like_count": 4599,
           "thumbnail": "https://i.ytimg.com/vi/ahd8i70p5Hw/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -9080,7 +9080,7 @@
           "published_at": "2026-11-21T19:48:22Z",
           "duration_seconds": 562,
           "duration_label": "9m 22s",
-          "view_count": 22400,
+          "view_count": 22502,
           "like_count": 481,
           "thumbnail": "https://i.ytimg.com/vi/JgKbqkn-vc0/maxresdefault.jpg",
           "chapters": [],
@@ -9117,7 +9117,7 @@
           "published_at": "2026-11-18T04:30:22Z",
           "duration_seconds": 602,
           "duration_label": "10m 02s",
-          "view_count": 17531,
+          "view_count": 17570,
           "like_count": 118,
           "thumbnail": "https://i.ytimg.com/vi/vOSONsETBzQ/maxresdefault.jpg",
           "chapters": [],
@@ -9156,7 +9156,7 @@
           "published_at": "2026-11-17T18:02:06Z",
           "duration_seconds": 684,
           "duration_label": "11m 24s",
-          "view_count": 7996,
+          "view_count": 8004,
           "like_count": 49,
           "thumbnail": "https://i.ytimg.com/vi/PoE2FEwjjbY/maxresdefault.jpg",
           "chapters": [
@@ -9247,7 +9247,7 @@
           "published_at": "2026-11-12T02:00:10Z",
           "duration_seconds": 958,
           "duration_label": "15m 58s",
-          "view_count": 205148,
+          "view_count": 205385,
           "like_count": 1975,
           "thumbnail": "https://i.ytimg.com/vi/IjHdgHDYCvI/maxresdefault.jpg",
           "chapters": [],
@@ -9321,7 +9321,7 @@
           "published_at": "2026-11-08T04:50:39Z",
           "duration_seconds": 628,
           "duration_label": "10m 28s",
-          "view_count": 28986,
+          "view_count": 29045,
           "like_count": 280,
           "thumbnail": "https://i.ytimg.com/vi/IxpB4kjK620/maxresdefault.jpg",
           "chapters": [],
@@ -9358,8 +9358,8 @@
           "published_at": "2026-11-06T01:48:03Z",
           "duration_seconds": 577,
           "duration_label": "9m 37s",
-          "view_count": 441276,
-          "like_count": 5420,
+          "view_count": 441612,
+          "like_count": 5421,
           "thumbnail": "https://i.ytimg.com/vi/izSnNPynvps/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Title + Resource Links",
@@ -9947,8 +9947,8 @@
       "published_at": "2026-11-26T14:55:19Z",
       "duration_seconds": 1284,
       "duration_label": "21m 24s",
-      "view_count": 3418,
-      "like_count": 46,
+      "view_count": 3559,
+      "like_count": 47,
       "thumbnail": "https://i.ytimg.com/vi/KUtFranDRaw/maxresdefault.jpg",
       "chapters": [
         {
@@ -10091,8 +10091,8 @@
       "published_at": "2026-11-26T03:09:23Z",
       "duration_seconds": 347,
       "duration_label": "5m 47s",
-      "view_count": 64752,
-      "like_count": 917,
+      "view_count": 65793,
+      "like_count": 937,
       "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/maxresdefault.jpg",
       "chapters": [
         {
@@ -10177,8 +10177,8 @@
       "published_at": "2026-11-24T13:00:10Z",
       "duration_seconds": 906,
       "duration_label": "15m 06s",
-      "view_count": 87192,
-      "like_count": 1201,
+      "view_count": 87517,
+      "like_count": 1203,
       "thumbnail": "https://i.ytimg.com/vi/e0EGefCi7GE/maxresdefault.jpg",
       "chapters": [
         {
@@ -10261,8 +10261,8 @@
       "published_at": "2026-11-23T23:02:47Z",
       "duration_seconds": 994,
       "duration_label": "16m 34s",
-      "view_count": 899739,
-      "like_count": 11094,
+      "view_count": 906119,
+      "like_count": 11139,
       "thumbnail": "https://i.ytimg.com/vi/IMSYKloMFrE/maxresdefault.jpg",
       "chapters": [
         {
@@ -10352,7 +10352,7 @@
       "published_at": "2026-11-20T15:00:34Z",
       "duration_seconds": 1366,
       "duration_label": "22m 46s",
-      "view_count": 1177,
+      "view_count": 1178,
       "like_count": 17,
       "thumbnail": "https://i.ytimg.com/vi/Pp6aTBoD0DM/maxresdefault.jpg",
       "chapters": [
@@ -10495,8 +10495,8 @@
       "published_at": "2026-11-19T13:39:42Z",
       "duration_seconds": 637,
       "duration_label": "10m 37s",
-      "view_count": 37869,
-      "like_count": 362,
+      "view_count": 37979,
+      "like_count": 363,
       "thumbnail": "https://i.ytimg.com/vi/DMdqpLr2DlQ/maxresdefault.jpg",
       "chapters": [
         {
@@ -10637,7 +10637,7 @@
       "published_at": "2026-11-17T15:54:23Z",
       "duration_seconds": 1439,
       "duration_label": "23m 59s",
-      "view_count": 1334,
+      "view_count": 1333,
       "like_count": 30,
       "thumbnail": "https://i.ytimg.com/vi/fVBpYMZzN-0/maxresdefault.jpg",
       "chapters": [
@@ -10773,7 +10773,7 @@
       "published_at": "2026-11-10T13:00:14Z",
       "duration_seconds": 1090,
       "duration_label": "18m 10s",
-      "view_count": 172124,
+      "view_count": 172206,
       "like_count": 2348,
       "thumbnail": "https://i.ytimg.com/vi/9Hwanevuhd8/maxresdefault.jpg",
       "chapters": [
@@ -10848,7 +10848,7 @@
       "published_at": "2026-11-09T18:13:16Z",
       "duration_seconds": 3035,
       "duration_label": "50m 35s",
-      "view_count": 10415,
+      "view_count": 10417,
       "like_count": 138,
       "thumbnail": "https://i.ytimg.com/vi/i84snbcqe5s/maxresdefault.jpg",
       "chapters": [
@@ -10930,8 +10930,8 @@
       "published_at": "2026-11-09T15:22:02Z",
       "duration_seconds": 647,
       "duration_label": "10m 47s",
-      "view_count": 280918,
-      "like_count": 5185,
+      "view_count": 280988,
+      "like_count": 5186,
       "thumbnail": "https://i.ytimg.com/vi/yMKHtJpgZzc/maxresdefault.jpg",
       "chapters": [
         {
@@ -11030,7 +11030,7 @@
       "published_at": "2026-11-04T17:35:27Z",
       "duration_seconds": 1099,
       "duration_label": "18m 19s",
-      "view_count": 2629,
+      "view_count": 2637,
       "like_count": 31,
       "thumbnail": "https://i.ytimg.com/vi/KlpTiPmidpk/maxresdefault.jpg",
       "chapters": [
@@ -11166,8 +11166,8 @@
       "published_at": "2026-11-02T22:16:58Z",
       "duration_seconds": 866,
       "duration_label": "14m 26s",
-      "view_count": 1688363,
-      "like_count": 36259,
+      "view_count": 1690552,
+      "like_count": 36300,
       "thumbnail": "https://i.ytimg.com/vi/KDyPHt4lW60/maxresdefault.jpg",
       "chapters": [
         {
@@ -11338,7 +11338,7 @@
       "published_at": "2026-11-02T15:50:12Z",
       "duration_seconds": 3070,
       "duration_label": "51m 10s",
-      "view_count": 9546,
+      "view_count": 9584,
       "like_count": 108,
       "thumbnail": "https://i.ytimg.com/vi/aLeDrIRbTC8/maxresdefault.jpg",
       "chapters": [
@@ -11433,8 +11433,8 @@
       "published_at": "2026-11-25T18:52:36Z",
       "duration_seconds": 716,
       "duration_label": "11m 56s",
-      "view_count": 31110,
-      "like_count": 349,
+      "view_count": 31323,
+      "like_count": 351,
       "thumbnail": "https://i.ytimg.com/vi/YHRCFtHD5yo/maxresdefault.jpg",
       "chapters": [
         {
@@ -11526,7 +11526,7 @@
       "published_at": "2026-11-24T13:35:28Z",
       "duration_seconds": 1111,
       "duration_label": "18m 31s",
-      "view_count": 9423,
+      "view_count": 9440,
       "like_count": 84,
       "thumbnail": "https://i.ytimg.com/vi/3ly3ThfumQY/maxresdefault.jpg",
       "chapters": [],
@@ -11565,8 +11565,8 @@
       "published_at": "2026-11-23T19:00:30Z",
       "duration_seconds": 1333,
       "duration_label": "22m 13s",
-      "view_count": 6765,
-      "like_count": 134,
+      "view_count": 6780,
+      "like_count": 135,
       "thumbnail": "https://i.ytimg.com/vi/DHmAQisJV_Q/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -11605,8 +11605,8 @@
       "published_at": "2026-11-22T00:50:09Z",
       "duration_seconds": 924,
       "duration_label": "15m 24s",
-      "view_count": 865822,
-      "like_count": 8045,
+      "view_count": 868330,
+      "like_count": 8055,
       "thumbnail": "https://i.ytimg.com/vi/OMfU5iq8Eik/maxresdefault.jpg",
       "chapters": [
         {
@@ -11689,7 +11689,7 @@
       "published_at": "2026-11-20T03:10:32Z",
       "duration_seconds": 679,
       "duration_label": "11m 19s",
-      "view_count": 121199,
+      "view_count": 121252,
       "like_count": 1370,
       "thumbnail": "https://i.ytimg.com/vi/Qf0EzOEall8/maxresdefault.jpg",
       "chapters": [
@@ -11986,8 +11986,8 @@
       "published_at": "2026-11-05T14:00:28Z",
       "duration_seconds": 1377,
       "duration_label": "22m 57s",
-      "view_count": 266945,
-      "like_count": 2717,
+      "view_count": 267245,
+      "like_count": 2719,
       "thumbnail": "https://i.ytimg.com/vi/oBaT-wo9RTY/maxresdefault.jpg",
       "chapters": [
         {
@@ -12063,8 +12063,8 @@
       "published_at": "2026-11-05T14:00:01Z",
       "duration_seconds": 323,
       "duration_label": "5m 23s",
-      "view_count": 887182,
-      "like_count": 12623,
+      "view_count": 888335,
+      "like_count": 12631,
       "thumbnail": "https://i.ytimg.com/vi/3wCkFtIz88g/maxresdefault.jpg",
       "chapters": [
         {
@@ -12142,8 +12142,8 @@
       "published_at": "2026-11-03T17:25:15Z",
       "duration_seconds": 280,
       "duration_label": "4m 40s",
-      "view_count": 9983,
-      "like_count": 165,
+      "view_count": 9988,
+      "like_count": 166,
       "thumbnail": "https://i.ytimg.com/vi/afQqqcmLUWw/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -12180,8 +12180,8 @@
       "published_at": "2026-10-29T13:39:28Z",
       "duration_seconds": 1704,
       "duration_label": "28m 24s",
-      "view_count": 183425,
-      "like_count": 4039,
+      "view_count": 183522,
+      "like_count": 4041,
       "thumbnail": "https://i.ytimg.com/vi/25KVZUg56_s/maxresdefault.jpg",
       "chapters": [
         {
@@ -12276,7 +12276,7 @@
       "published_at": "2026-10-29T10:53:15Z",
       "duration_seconds": 1214,
       "duration_label": "20m 14s",
-      "view_count": 7054,
+      "view_count": 7057,
       "like_count": 89,
       "thumbnail": "https://i.ytimg.com/vi/-LptlCd1rw4/maxresdefault.jpg",
       "chapters": [
@@ -12339,8 +12339,8 @@
       "published_at": "2026-11-27T13:50:49Z",
       "duration_seconds": 822,
       "duration_label": "13m 42s",
-      "view_count": 18562,
-      "like_count": 410,
+      "view_count": 20565,
+      "like_count": 437,
       "thumbnail": "https://i.ytimg.com/vi/9gZXj1dqp40/maxresdefault.jpg",
       "chapters": [
         {
@@ -12425,7 +12425,7 @@
       "published_at": "2026-11-26T11:44:35Z",
       "duration_seconds": 959,
       "duration_label": "15m 59s",
-      "view_count": 2726,
+      "view_count": 2839,
       "like_count": 18,
       "thumbnail": "https://i.ytimg.com/vi/pIxS1JSlJLE/maxresdefault.jpg",
       "chapters": [],
@@ -12503,8 +12503,8 @@
       "published_at": "2026-11-25T18:27:23Z",
       "duration_seconds": 388,
       "duration_label": "6m 28s",
-      "view_count": 197807,
-      "like_count": 4114,
+      "view_count": 199034,
+      "like_count": 4125,
       "thumbnail": "https://i.ytimg.com/vi/F7QcpCl0Lg4/maxresdefault.jpg",
       "chapters": [
         {
@@ -12584,8 +12584,8 @@
       "published_at": "2026-11-25T14:00:09Z",
       "duration_seconds": 1126,
       "duration_label": "18m 46s",
-      "view_count": 172622,
-      "like_count": 2248,
+      "view_count": 173583,
+      "like_count": 2251,
       "thumbnail": "https://i.ytimg.com/vi/h7oIQqSuqjc/maxresdefault.jpg",
       "chapters": [
         {
@@ -12659,8 +12659,8 @@
       "published_at": "2026-11-24T14:00:37Z",
       "duration_seconds": 1362,
       "duration_label": "22m 42s",
-      "view_count": 120324,
-      "like_count": 1357,
+      "view_count": 120668,
+      "like_count": 1358,
       "thumbnail": "https://i.ytimg.com/vi/QjbubjsKqYc/maxresdefault.jpg",
       "chapters": [
         {
@@ -12738,8 +12738,8 @@
       "published_at": "2026-11-24T13:48:56Z",
       "duration_seconds": 425,
       "duration_label": "7m 05s",
-      "view_count": 70198,
-      "like_count": 660,
+      "view_count": 70295,
+      "like_count": 662,
       "thumbnail": "https://i.ytimg.com/vi/80fV5H-Wc_4/maxresdefault.jpg",
       "chapters": [
         {
@@ -12801,8 +12801,8 @@
       "published_at": "2026-11-19T20:03:10Z",
       "duration_seconds": 1842,
       "duration_label": "30m 42s",
-      "view_count": 147151,
-      "like_count": 2327,
+      "view_count": 147276,
+      "like_count": 2328,
       "thumbnail": "https://i.ytimg.com/vi/KGA7B_c_S4s/maxresdefault.jpg",
       "chapters": [
         {
@@ -12876,8 +12876,8 @@
       "published_at": "2026-11-19T19:00:32Z",
       "duration_seconds": 1190,
       "duration_label": "19m 50s",
-      "view_count": 117668,
-      "like_count": 1590,
+      "view_count": 117892,
+      "like_count": 1595,
       "thumbnail": "https://i.ytimg.com/vi/lRKAMBrlgPs/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -12914,8 +12914,8 @@
       "published_at": "2026-11-19T14:00:15Z",
       "duration_seconds": 905,
       "duration_label": "15m 05s",
-      "view_count": 393066,
-      "like_count": 3787,
+      "view_count": 393951,
+      "like_count": 3796,
       "thumbnail": "https://i.ytimg.com/vi/ZTQ_c6Rq85o/maxresdefault.jpg",
       "chapters": [
         {
@@ -12989,7 +12989,7 @@
       "published_at": "2026-11-18T08:34:50Z",
       "duration_seconds": 6755,
       "duration_label": "1h 52m",
-      "view_count": 707,
+      "view_count": 708,
       "like_count": 19,
       "thumbnail": "https://i.ytimg.com/vi/0ZvYc-ztsnQ/maxresdefault.jpg",
       "chapters": [
@@ -13204,8 +13204,8 @@
       "published_at": "2026-11-17T14:00:14Z",
       "duration_seconds": 924,
       "duration_label": "15m 24s",
-      "view_count": 105024,
-      "like_count": 1222,
+      "view_count": 105159,
+      "like_count": 1223,
       "thumbnail": "https://i.ytimg.com/vi/LnNX_ZsTzxw/maxresdefault.jpg",
       "chapters": [
         {
@@ -13283,7 +13283,7 @@
       "published_at": "2026-11-17T13:26:00Z",
       "duration_seconds": 581,
       "duration_label": "9m 41s",
-      "view_count": 238778,
+      "view_count": 238840,
       "like_count": 2196,
       "thumbnail": "https://i.ytimg.com/vi/8Pg6G5h05hk/maxresdefault.jpg",
       "chapters": [
@@ -13351,7 +13351,7 @@
       "published_at": "2026-11-14T19:00:27Z",
       "duration_seconds": 636,
       "duration_label": "10m 36s",
-      "view_count": 2935,
+      "view_count": 2936,
       "like_count": 30,
       "thumbnail": "https://i.ytimg.com/vi/W26-cX8b23o/maxresdefault.jpg",
       "chapters": [],
@@ -13387,7 +13387,7 @@
       "published_at": "2026-11-13T14:28:03Z",
       "duration_seconds": 1053,
       "duration_label": "17m 33s",
-      "view_count": 5798,
+      "view_count": 5800,
       "like_count": 45,
       "thumbnail": "https://i.ytimg.com/vi/WY5-O853Xsg/maxresdefault.jpg",
       "chapters": [
@@ -13460,7 +13460,7 @@
       "published_at": "2026-11-12T18:05:49Z",
       "duration_seconds": 111,
       "duration_label": "1m 51s",
-      "view_count": 30255,
+      "view_count": 30265,
       "like_count": 306,
       "thumbnail": "https://i.ytimg.com/vi/3tacaSEZM9M/maxresdefault.jpg",
       "chapters": [],
@@ -13500,7 +13500,7 @@
       "published_at": "2026-11-12T02:00:10Z",
       "duration_seconds": 958,
       "duration_label": "15m 58s",
-      "view_count": 205148,
+      "view_count": 205385,
       "like_count": 1975,
       "thumbnail": "https://i.ytimg.com/vi/IjHdgHDYCvI/maxresdefault.jpg",
       "chapters": [],
@@ -13537,7 +13537,7 @@
       "published_at": "2026-11-10T23:11:36Z",
       "duration_seconds": 1901,
       "duration_label": "31m 41s",
-      "view_count": 252121,
+      "view_count": 252188,
       "like_count": 3833,
       "thumbnail": "https://i.ytimg.com/vi/583ThJIqQ7k/maxresdefault.jpg",
       "chapters": [
@@ -13603,8 +13603,8 @@
       "published_at": "2026-11-09T14:00:21Z",
       "duration_seconds": 1064,
       "duration_label": "17m 44s",
-      "view_count": 169430,
-      "like_count": 1872,
+      "view_count": 169522,
+      "like_count": 1873,
       "thumbnail": "https://i.ytimg.com/vi/FAhzpiTmwqw/maxresdefault.jpg",
       "chapters": [
         {
@@ -13669,7 +13669,7 @@
       "published_at": "2026-11-09T09:53:40Z",
       "duration_seconds": 679,
       "duration_label": "11m 19s",
-      "view_count": 83587,
+      "view_count": 83646,
       "like_count": 1258,
       "thumbnail": "https://i.ytimg.com/vi/mImbbszCjCI/maxresdefault.jpg",
       "chapters": [
@@ -13749,7 +13749,7 @@
       "published_at": "2026-11-05T19:59:15Z",
       "duration_seconds": 888,
       "duration_label": "14m 48s",
-      "view_count": 168980,
+      "view_count": 169065,
       "like_count": 1931,
       "thumbnail": "https://i.ytimg.com/vi/9RPUZLJ4v7Q/maxresdefault.jpg",
       "chapters": [
@@ -13824,8 +13824,8 @@
       "published_at": "2026-11-04T08:40:55Z",
       "duration_seconds": 1697,
       "duration_label": "28m 17s",
-      "view_count": 213892,
-      "like_count": 3377,
+      "view_count": 214137,
+      "like_count": 3379,
       "thumbnail": "https://i.ytimg.com/vi/nIgKOAe3dxs/maxresdefault.jpg",
       "chapters": [
         {
@@ -14027,8 +14027,8 @@
       "published_at": "2026-11-01T21:43:00Z",
       "duration_seconds": 290,
       "duration_label": "4m 50s",
-      "view_count": 565018,
-      "like_count": 13666,
+      "view_count": 565703,
+      "like_count": 13682,
       "thumbnail": "https://i.ytimg.com/vi/8c6JZ18W0Bo/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -14064,8 +14064,8 @@
       "published_at": "2026-10-30T23:25:18Z",
       "duration_seconds": 1300,
       "duration_label": "21m 40s",
-      "view_count": 368761,
-      "like_count": 5823,
+      "view_count": 369187,
+      "like_count": 5828,
       "thumbnail": "https://i.ytimg.com/vi/tcb5q_6jwvY/maxresdefault.jpg",
       "chapters": [
         {
@@ -14140,7 +14140,7 @@
       "published_at": "2026-10-30T18:39:44Z",
       "duration_seconds": 786,
       "duration_label": "13m 06s",
-      "view_count": 102253,
+      "view_count": 102258,
       "like_count": 930,
       "thumbnail": "https://i.ytimg.com/vi/lPo36U3q3h0/maxresdefault.jpg",
       "chapters": [
@@ -14244,8 +14244,8 @@
       "published_at": "2026-11-27T14:00:34Z",
       "duration_seconds": 758,
       "duration_label": "12m 38s",
-      "view_count": 1797,
-      "like_count": 40,
+      "view_count": 1970,
+      "like_count": 42,
       "thumbnail": "https://i.ytimg.com/vi/gwDGb9z_nHA/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -14284,8 +14284,8 @@
       "published_at": "2026-11-26T19:00:37Z",
       "duration_seconds": 924,
       "duration_label": "15m 24s",
-      "view_count": 4703,
-      "like_count": 80,
+      "view_count": 4968,
+      "like_count": 81,
       "thumbnail": "https://i.ytimg.com/vi/GybI_imqHqQ/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -14323,8 +14323,8 @@
       "published_at": "2026-11-25T00:23:51Z",
       "duration_seconds": 631,
       "duration_label": "10m 31s",
-      "view_count": 116859,
-      "like_count": 1538,
+      "view_count": 117244,
+      "like_count": 1546,
       "thumbnail": "https://i.ytimg.com/vi/O_-QoxNBDX0/maxresdefault.jpg",
       "chapters": [
         {
@@ -14404,8 +14404,8 @@
       "published_at": "2026-11-24T23:20:35Z",
       "duration_seconds": 710,
       "duration_label": "11m 50s",
-      "view_count": 107248,
-      "like_count": 1520,
+      "view_count": 107660,
+      "like_count": 1526,
       "thumbnail": "https://i.ytimg.com/vi/nT_oMAIZ3P4/maxresdefault.jpg",
       "chapters": [
         {
@@ -14475,8 +14475,8 @@
       "published_at": "2026-11-23T16:00:20Z",
       "duration_seconds": 1187,
       "duration_label": "19m 47s",
-      "view_count": 11556,
-      "like_count": 163,
+      "view_count": 11575,
+      "like_count": 164,
       "thumbnail": "https://i.ytimg.com/vi/VJOG2tis9eE/maxresdefault.jpg",
       "chapters": [
         {
@@ -14561,8 +14561,8 @@
       "published_at": "2026-11-23T13:55:10Z",
       "duration_seconds": 513,
       "duration_label": "8m 33s",
-      "view_count": 37330,
-      "like_count": 382,
+      "view_count": 37455,
+      "like_count": 384,
       "thumbnail": "https://i.ytimg.com/vi/TqsT28sRag8/maxresdefault.jpg",
       "chapters": [
         {
@@ -14631,8 +14631,8 @@
       "published_at": "2026-11-23T01:52:25Z",
       "duration_seconds": 834,
       "duration_label": "13m 54s",
-      "view_count": 63559,
-      "like_count": 1076,
+      "view_count": 63859,
+      "like_count": 1086,
       "thumbnail": "https://i.ytimg.com/vi/sVrmhD99BJk/maxresdefault.jpg",
       "chapters": [
         {
@@ -14694,8 +14694,8 @@
       "published_at": "2026-11-22T15:39:28Z",
       "duration_seconds": 729,
       "duration_label": "12m 09s",
-      "view_count": 84737,
-      "like_count": 1017,
+      "view_count": 85148,
+      "like_count": 1023,
       "thumbnail": "https://i.ytimg.com/vi/0RF9ml43ups/maxresdefault.jpg",
       "chapters": [
         {
@@ -14769,8 +14769,8 @@
       "published_at": "2026-11-22T00:06:32Z",
       "duration_seconds": 554,
       "duration_label": "9m 14s",
-      "view_count": 134313,
-      "like_count": 1280,
+      "view_count": 134582,
+      "like_count": 1283,
       "thumbnail": "https://i.ytimg.com/vi/NLNoZrzXrvU/maxresdefault.jpg",
       "chapters": [
         {
@@ -14836,8 +14836,8 @@
       "published_at": "2026-11-21T22:09:54Z",
       "duration_seconds": 1466,
       "duration_label": "24m 26s",
-      "view_count": 26757,
-      "like_count": 290,
+      "view_count": 26893,
+      "like_count": 291,
       "thumbnail": "https://i.ytimg.com/vi/jdvr1k3st78/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Chapters + Description",
@@ -14875,7 +14875,7 @@
       "published_at": "2026-11-21T19:00:27Z",
       "duration_seconds": 641,
       "duration_label": "10m 41s",
-      "view_count": 2829,
+      "view_count": 2830,
       "like_count": 55,
       "thumbnail": "https://i.ytimg.com/vi/nshRjR6IH4A/maxresdefault.jpg",
       "chapters": [],
@@ -14911,8 +14911,8 @@
       "published_at": "2026-11-19T19:47:17Z",
       "duration_seconds": 748,
       "duration_label": "12m 28s",
-      "view_count": 52647,
-      "like_count": 851,
+      "view_count": 52671,
+      "like_count": 852,
       "thumbnail": "https://i.ytimg.com/vi/aaTqimE1J9w/maxresdefault.jpg",
       "chapters": [
         {
@@ -15028,7 +15028,7 @@
       "published_at": "2026-11-18T21:11:08Z",
       "duration_seconds": 606,
       "duration_label": "10m 06s",
-      "view_count": 42178,
+      "view_count": 42194,
       "like_count": 412,
       "thumbnail": "https://i.ytimg.com/vi/BqFimJpU1g8/maxresdefault.jpg",
       "chapters": [
@@ -15097,7 +15097,7 @@
       "published_at": "2026-11-17T18:02:06Z",
       "duration_seconds": 684,
       "duration_label": "11m 24s",
-      "view_count": 7996,
+      "view_count": 8004,
       "like_count": 49,
       "thumbnail": "https://i.ytimg.com/vi/PoE2FEwjjbY/maxresdefault.jpg",
       "chapters": [
@@ -15188,8 +15188,8 @@
       "published_at": "2026-11-17T02:19:10Z",
       "duration_seconds": 266,
       "duration_label": "4m 26s",
-      "view_count": 211552,
-      "like_count": 3277,
+      "view_count": 211682,
+      "like_count": 3278,
       "thumbnail": "https://i.ytimg.com/vi/jYWQtG8BBSY/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -15224,8 +15224,8 @@
       "published_at": "2026-11-14T18:30:45Z",
       "duration_seconds": 2304,
       "duration_label": "38m 24s",
-      "view_count": 409331,
-      "like_count": 5963,
+      "view_count": 410346,
+      "like_count": 5975,
       "thumbnail": "https://i.ytimg.com/vi/Pyl5yyT7h-g/maxresdefault.jpg",
       "chapters": [
         {
@@ -15347,7 +15347,7 @@
       "published_at": "2026-11-12T18:39:24Z",
       "duration_seconds": 530,
       "duration_label": "8m 50s",
-      "view_count": 206832,
+      "view_count": 206882,
       "like_count": 2544,
       "thumbnail": "https://i.ytimg.com/vi/bm8x0hopWTU/maxresdefault.jpg",
       "chapters": [],
@@ -15468,7 +15468,7 @@
       "published_at": "2026-11-11T23:39:42Z",
       "duration_seconds": 1437,
       "duration_label": "23m 57s",
-      "view_count": 39174,
+      "view_count": 39199,
       "like_count": 489,
       "thumbnail": "https://i.ytimg.com/vi/o8hqvv3Cbls/maxresdefault.jpg",
       "chapters": [
@@ -15544,7 +15544,7 @@
       "published_at": "2026-11-11T20:35:24Z",
       "duration_seconds": 974,
       "duration_label": "16m 14s",
-      "view_count": 183654,
+      "view_count": 183683,
       "like_count": 2289,
       "thumbnail": "https://i.ytimg.com/vi/wpFw66kKixU/maxresdefault.jpg",
       "chapters": [
@@ -15651,8 +15651,8 @@
       "published_at": "2026-11-11T19:00:03Z",
       "duration_seconds": 729,
       "duration_label": "12m 09s",
-      "view_count": 8846,
-      "like_count": 205,
+      "view_count": 8848,
+      "like_count": 206,
       "thumbnail": "https://i.ytimg.com/vi/EzDuzrnyuWc/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -15690,7 +15690,7 @@
       "published_at": "2026-11-10T23:08:45Z",
       "duration_seconds": 553,
       "duration_label": "9m 13s",
-      "view_count": 328498,
+      "view_count": 328580,
       "like_count": 4001,
       "thumbnail": "https://i.ytimg.com/vi/5mA9Hab09Do/maxresdefault.jpg",
       "chapters": [
@@ -15792,7 +15792,7 @@
       "published_at": "2026-11-10T16:04:52Z",
       "duration_seconds": 1066,
       "duration_label": "17m 46s",
-      "view_count": 216010,
+      "view_count": 216090,
       "like_count": 2573,
       "thumbnail": "https://i.ytimg.com/vi/YTA_DsiYwAc/maxresdefault.jpg",
       "chapters": [
@@ -15866,7 +15866,7 @@
       "published_at": "2026-11-10T15:00:21Z",
       "duration_seconds": 1013,
       "duration_label": "16m 53s",
-      "view_count": 4839,
+      "view_count": 4850,
       "like_count": 42,
       "thumbnail": "https://i.ytimg.com/vi/Szq0P5vEoAs/maxresdefault.jpg",
       "chapters": [
@@ -16001,7 +16001,7 @@
       "published_at": "2026-11-09T20:25:37Z",
       "duration_seconds": 510,
       "duration_label": "8m 30s",
-      "view_count": 431127,
+      "view_count": 431146,
       "like_count": 5215,
       "thumbnail": "https://i.ytimg.com/vi/foCBPrpbO68/maxresdefault.jpg",
       "chapters": [
@@ -16147,7 +16147,7 @@
       "published_at": "2026-11-02T22:02:02Z",
       "duration_seconds": 290,
       "duration_label": "4m 50s",
-      "view_count": 40729,
+      "view_count": 40728,
       "like_count": 750,
       "thumbnail": "https://i.ytimg.com/vi/UO2mTQMlB-8/maxresdefault.jpg",
       "chapters": [],
@@ -16183,7 +16183,7 @@
       "published_at": "2026-10-31T18:00:05Z",
       "duration_seconds": 890,
       "duration_label": "14m 50s",
-      "view_count": 30714,
+      "view_count": 30715,
       "like_count": 634,
       "thumbnail": "https://i.ytimg.com/vi/pEUn-a3Swks/maxresdefault.jpg",
       "chapters": [],
@@ -16220,7 +16220,7 @@
       "published_at": "2026-10-30T16:23:53Z",
       "duration_seconds": 1687,
       "duration_label": "28m 07s",
-      "view_count": 720,
+      "view_count": 721,
       "like_count": 8,
       "thumbnail": "https://i.ytimg.com/vi/Tw_5H6d4PRU/maxresdefault.jpg",
       "chapters": [
@@ -16337,8 +16337,8 @@
       "published_at": "2026-10-30T01:13:58Z",
       "duration_seconds": 557,
       "duration_label": "9m 17s",
-      "view_count": 41766,
-      "like_count": 879,
+      "view_count": 41777,
+      "like_count": 880,
       "thumbnail": "https://i.ytimg.com/vi/U3BAkWPA2gw/maxresdefault.jpg",
       "chapters": [
         {
@@ -16412,7 +16412,7 @@
       "published_at": "2026-10-30T00:45:46Z",
       "duration_seconds": 831,
       "duration_label": "13m 51s",
-      "view_count": 927799,
+      "view_count": 928610,
       "like_count": 8282,
       "thumbnail": "https://i.ytimg.com/vi/DByAR5Su1Yw/maxresdefault.jpg",
       "chapters": [
@@ -16489,8 +16489,8 @@
       "published_at": "2026-10-29T01:36:46Z",
       "duration_seconds": 731,
       "duration_label": "12m 11s",
-      "view_count": 175828,
-      "like_count": 2206,
+      "view_count": 175835,
+      "like_count": 2208,
       "thumbnail": "https://i.ytimg.com/vi/0SFKD0xkdR8/maxresdefault.jpg",
       "chapters": [
         {
@@ -16624,7 +16624,7 @@
       "published_at": "2026-11-21T19:48:22Z",
       "duration_seconds": 562,
       "duration_label": "9m 22s",
-      "view_count": 22400,
+      "view_count": 22502,
       "like_count": 481,
       "thumbnail": "https://i.ytimg.com/vi/JgKbqkn-vc0/maxresdefault.jpg",
       "chapters": [],
@@ -16661,8 +16661,8 @@
       "published_at": "2026-11-20T17:34:00Z",
       "duration_seconds": 835,
       "duration_label": "13m 55s",
-      "view_count": 63765,
-      "like_count": 735,
+      "view_count": 63850,
+      "like_count": 737,
       "thumbnail": "https://i.ytimg.com/vi/ypvVi0oITFw/maxresdefault.jpg",
       "chapters": [
         {
@@ -16744,8 +16744,8 @@
       "published_at": "2026-11-20T00:41:40Z",
       "duration_seconds": 595,
       "duration_label": "9m 55s",
-      "view_count": 154603,
-      "like_count": 1921,
+      "view_count": 154654,
+      "like_count": 1922,
       "thumbnail": "https://i.ytimg.com/vi/4TnNitqm8uM/maxresdefault.jpg",
       "chapters": [
         {
@@ -16855,7 +16855,7 @@
       "published_at": "2026-11-18T19:00:19Z",
       "duration_seconds": 522,
       "duration_label": "8m 42s",
-      "view_count": 2754,
+      "view_count": 2757,
       "like_count": 54,
       "thumbnail": "https://i.ytimg.com/vi/E_9Sl9C7QNM/maxresdefault.jpg",
       "chapters": [],
@@ -16969,8 +16969,8 @@
       "published_at": "2026-11-16T13:25:09Z",
       "duration_seconds": 1098,
       "duration_label": "18m 18s",
-      "view_count": 204786,
-      "like_count": 2564,
+      "view_count": 205107,
+      "like_count": 2565,
       "thumbnail": "https://i.ytimg.com/vi/XSehihyKFqw/maxresdefault.jpg",
       "chapters": [
         {
@@ -17164,7 +17164,7 @@
       "published_at": "2026-11-02T19:00:30Z",
       "duration_seconds": 921,
       "duration_label": "15m 21s",
-      "view_count": 9617,
+      "view_count": 9619,
       "like_count": 164,
       "thumbnail": "https://i.ytimg.com/vi/uhiT-nv1FXA/maxresdefault.jpg",
       "chapters": [],
@@ -17237,7 +17237,7 @@
       "published_at": "2026-11-02T17:02:16Z",
       "duration_seconds": 1675,
       "duration_label": "27m 55s",
-      "view_count": 152499,
+      "view_count": 152517,
       "like_count": 2440,
       "thumbnail": "https://i.ytimg.com/vi/0Kw6_DTZPrY/maxresdefault.jpg",
       "chapters": [
@@ -17303,7 +17303,7 @@
       "published_at": "2026-11-02T14:00:29Z",
       "duration_seconds": 1765,
       "duration_label": "29m 25s",
-      "view_count": 84343,
+      "view_count": 84463,
       "like_count": 895,
       "thumbnail": "https://i.ytimg.com/vi/J55M-rnX-hY/maxresdefault.jpg",
       "chapters": [
@@ -17387,7 +17387,7 @@
       "published_at": "2026-10-31T22:34:52Z",
       "duration_seconds": 712,
       "duration_label": "11m 52s",
-      "view_count": 113587,
+      "view_count": 113600,
       "like_count": 1446,
       "thumbnail": "https://i.ytimg.com/vi/rl6QMOrwY5w/maxresdefault.jpg",
       "chapters": [
@@ -17461,8 +17461,8 @@
       "published_at": "2026-10-29T19:59:05Z",
       "duration_seconds": 999,
       "duration_label": "16m 39s",
-      "view_count": 4555693,
-      "like_count": 826,
+      "view_count": 4562560,
+      "like_count": 827,
       "thumbnail": "https://i.ytimg.com/vi/F3MEjYzc1OY/maxresdefault.jpg",
       "chapters": [
         {
@@ -17540,8 +17540,8 @@
       "published_at": "2026-11-27T14:00:21Z",
       "duration_seconds": 1341,
       "duration_label": "22m 21s",
-      "view_count": 47034,
-      "like_count": 696,
+      "view_count": 52477,
+      "like_count": 745,
       "thumbnail": "https://i.ytimg.com/vi/U5Fnz5jaBzE/maxresdefault.jpg",
       "chapters": [
         {
@@ -17626,8 +17626,8 @@
       "published_at": "2026-11-25T02:12:28Z",
       "duration_seconds": 389,
       "duration_label": "6m 29s",
-      "view_count": 62100,
-      "like_count": 745,
+      "view_count": 62581,
+      "like_count": 751,
       "thumbnail": "https://i.ytimg.com/vi/_nmeHCVkgzM/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -17664,8 +17664,8 @@
       "published_at": "2026-11-23T20:14:44Z",
       "duration_seconds": 421,
       "duration_label": "7m 01s",
-      "view_count": 18478,
-      "like_count": 165,
+      "view_count": 18487,
+      "like_count": 166,
       "thumbnail": "https://i.ytimg.com/vi/RFfaZMSWG6w/maxresdefault.jpg",
       "chapters": [
         {
@@ -17732,8 +17732,8 @@
       "published_at": "2026-11-20T14:00:15Z",
       "duration_seconds": 1584,
       "duration_label": "26m 24s",
-      "view_count": 131337,
-      "like_count": 1405,
+      "view_count": 131398,
+      "like_count": 1406,
       "thumbnail": "https://i.ytimg.com/vi/gxoKLsWRRxs/maxresdefault.jpg",
       "chapters": [
         {
@@ -17820,7 +17820,7 @@
       "published_at": "2026-11-18T21:36:36Z",
       "duration_seconds": 581,
       "duration_label": "9m 41s",
-      "view_count": 207668,
+      "view_count": 207768,
       "like_count": 2721,
       "thumbnail": "https://i.ytimg.com/vi/AbfheTIO2Ec/maxresdefault.jpg",
       "chapters": [],
@@ -17857,7 +17857,7 @@
       "published_at": "2026-11-18T04:30:22Z",
       "duration_seconds": 602,
       "duration_label": "10m 02s",
-      "view_count": 17531,
+      "view_count": 17570,
       "like_count": 118,
       "thumbnail": "https://i.ytimg.com/vi/vOSONsETBzQ/maxresdefault.jpg",
       "chapters": [],
@@ -17896,8 +17896,8 @@
       "published_at": "2026-11-16T16:42:43Z",
       "duration_seconds": 514,
       "duration_label": "8m 34s",
-      "view_count": 34342,
-      "like_count": 434,
+      "view_count": 34392,
+      "like_count": 436,
       "thumbnail": "https://i.ytimg.com/vi/EMysvWtyK0o/maxresdefault.jpg",
       "chapters": [
         {
@@ -18005,7 +18005,7 @@
       "published_at": "2026-11-13T14:00:32Z",
       "duration_seconds": 1643,
       "duration_label": "27m 23s",
-      "view_count": 161320,
+      "view_count": 161340,
       "like_count": 1804,
       "thumbnail": "https://i.ytimg.com/vi/nTXUndFOTCw/maxresdefault.jpg",
       "chapters": [
@@ -18163,7 +18163,7 @@
       "published_at": "2026-11-08T04:50:39Z",
       "duration_seconds": 628,
       "duration_label": "10m 28s",
-      "view_count": 28986,
+      "view_count": 29045,
       "like_count": 280,
       "thumbnail": "https://i.ytimg.com/vi/IxpB4kjK620/maxresdefault.jpg",
       "chapters": [],
@@ -18317,8 +18317,8 @@
       "published_at": "2026-11-06T01:48:03Z",
       "duration_seconds": 577,
       "duration_label": "9m 37s",
-      "view_count": 441276,
-      "like_count": 5420,
+      "view_count": 441612,
+      "like_count": 5421,
       "thumbnail": "https://i.ytimg.com/vi/izSnNPynvps/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -18354,7 +18354,7 @@
       "published_at": "2026-10-30T21:32:36Z",
       "duration_seconds": 704,
       "duration_label": "11m 44s",
-      "view_count": 366992,
+      "view_count": 367057,
       "like_count": 4263,
       "thumbnail": "https://i.ytimg.com/vi/P_hvEpI0twQ/maxresdefault.jpg",
       "chapters": [
@@ -18551,8 +18551,8 @@
       "published_at": "2026-11-26T03:52:38Z",
       "duration_seconds": 366,
       "duration_label": "6m 06s",
-      "view_count": 521136,
-      "like_count": 4904,
+      "view_count": 529181,
+      "like_count": 4967,
       "thumbnail": "https://i.ytimg.com/vi/0A3OMo4radM/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -18592,8 +18592,8 @@
       "published_at": "2026-11-24T22:00:43Z",
       "duration_seconds": 450,
       "duration_label": "7m 30s",
-      "view_count": 83099,
-      "like_count": 1251,
+      "view_count": 83313,
+      "like_count": 1256,
       "thumbnail": "https://i.ytimg.com/vi/pdRDp3iULGk/maxresdefault.jpg",
       "chapters": [
         {
@@ -18653,8 +18653,8 @@
       "published_at": "2026-11-24T04:34:51Z",
       "duration_seconds": 448,
       "duration_label": "7m 28s",
-      "view_count": 389211,
-      "like_count": 4597,
+      "view_count": 389464,
+      "like_count": 4599,
       "thumbnail": "https://i.ytimg.com/vi/ahd8i70p5Hw/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Title + Resource Links",
@@ -18751,8 +18751,8 @@
       "published_at": "2026-11-21T14:08:25Z",
       "duration_seconds": 430,
       "duration_label": "7m 10s",
-      "view_count": 51121,
-      "like_count": 429,
+      "view_count": 51160,
+      "like_count": 430,
       "thumbnail": "https://i.ytimg.com/vi/Xt_pAY0Mg4Q/maxresdefault.jpg",
       "chapters": [
         {
@@ -18817,7 +18817,7 @@
       "published_at": "2026-11-17T18:59:23Z",
       "duration_seconds": 266,
       "duration_label": "4m 26s",
-      "view_count": 42551,
+      "view_count": 42556,
       "like_count": 449,
       "thumbnail": "https://i.ytimg.com/vi/WkVxf22JLHI/maxresdefault.jpg",
       "chapters": [
@@ -18886,7 +18886,7 @@
       "published_at": "2026-11-16T14:00:06Z",
       "duration_seconds": 478,
       "duration_label": "7m 58s",
-      "view_count": 19984,
+      "view_count": 20003,
       "like_count": 181,
       "thumbnail": "https://i.ytimg.com/vi/oBI5-NabniU/maxresdefault.jpg",
       "chapters": [
@@ -18964,7 +18964,7 @@
       "published_at": "2026-11-09T20:08:53Z",
       "duration_seconds": 518,
       "duration_label": "8m 38s",
-      "view_count": 44633,
+      "view_count": 44632,
       "like_count": 525,
       "thumbnail": "https://i.ytimg.com/vi/5oHVBWzSBT8/maxresdefault.jpg",
       "chapters": [],
@@ -19038,7 +19038,7 @@
       "published_at": "2026-11-19T00:56:59Z",
       "duration_seconds": 119,
       "duration_label": "1m 59s",
-      "view_count": 23215,
+      "view_count": 23241,
       "like_count": 1067,
       "thumbnail": "https://i.ytimg.com/vi/cMPisrqH1eQ/maxresdefault.jpg",
       "chapters": [],
@@ -19108,7 +19108,7 @@
       "published_at": "2026-11-12T20:50:54Z",
       "duration_seconds": 406,
       "duration_label": "6m 46s",
-      "view_count": 130254,
+      "view_count": 130255,
       "like_count": 1737,
       "thumbnail": "https://i.ytimg.com/vi/PvhjesKPASs/maxresdefault.jpg",
       "chapters": [
@@ -19418,12 +19418,12 @@
       "channel_handle": "@nicksaraev",
       "channel_slug": "nicksaraev",
       "channel_name": "Nick Saraev",
-      "title": "Something strange is happening to the internet right now",
+      "title": "Something strange is happening to the internet",
       "upload_date": "2026-11-16",
       "published_at": "2026-11-16T22:21:02Z",
       "duration_seconds": 363,
       "duration_label": "6m 03s",
-      "view_count": 299829,
+      "view_count": 299873,
       "like_count": 5645,
       "thumbnail": "https://i.ytimg.com/vi/kM7lnhS_uE8/maxresdefault.jpg",
       "chapters": [],

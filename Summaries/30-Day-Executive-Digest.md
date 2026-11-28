@@ -1,7 +1,7 @@
 # YT-AI 30-Day Executive Digest
 
-- **Generated:** 2026-11-27 14:53
-- **Coverage:** 2026-10-28 to 2026-11-27 across 14 channels
+- **Generated:** 2026-11-28 00:17
+- **Coverage:** 2026-10-29 to 2026-11-28 across 14 channels
 - **Total Full-Length Videos:** 141 | **Must-Watch (8–10):** 53
 
 ## Channel Comparison
