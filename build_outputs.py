@@ -256,411 +256,522 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YT-AI Radar — Practical AI Video Intelligence</title>
+  <title>The Daily Cut — Plain-English AI Video Guide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #000a06;
-      --surface: #0a1a14;
-      --surface-2: #10241c;
-      --surface-3: #161818;
-      --border: #183328;
-      --border-strong: #275240;
-      --text: #ffffff;
-      --text-soft: #d9d9d9;
-      --muted: #828282;
-      --accent: #7affb4;
-      --accent-dim: rgba(122, 255, 180, 0.13);
-      --accent-border: rgba(122, 255, 180, 0.36);
-      --accent-ink: #001a10;
-      --coral: #ff6363;
-      --coral-dim: rgba(255, 99, 99, 0.13);
-      --coral-border: rgba(255, 99, 99, 0.38);
-      --amber: #fbbf24;
-      --amber-dim: rgba(251, 191, 36, 0.14);
-      --amber-border: rgba(251, 191, 36, 0.38);
-      --slate: #94a3b8;
-      --slate-dim: rgba(148, 163, 184, 0.14);
-      --slate-border: rgba(148, 163, 184, 0.32);
-      --dock-bg: rgba(10, 26, 20, 0.84);
-      --keycap-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.45);
-      --card-shadow: 0 0 0 1px rgba(122, 255, 180, 0.05) inset, 0 14px 34px rgba(0, 0, 0, 0.48);
-      --bloom: radial-gradient(ellipse 80% 420px at 50% -40px, rgba(16, 94, 66, 0.42) 0%, rgba(10, 58, 43, 0.18) 45%, rgba(0, 10, 6, 0) 78%);
-    }
-    body.light {
-      --bg: #f4f5f4;
-      --surface: #ffffff;
-      --surface-2: #edf2ef;
-      --surface-3: #e4ece7;
-      --border: #d8e2dc;
-      --border-strong: #9cc4b0;
-      --text: #18181b;
-      --text-soft: #3f3f46;
-      --muted: #52525b;
-      --accent: #059669;
-      --accent-dim: rgba(5, 150, 105, 0.11);
-      --accent-border: rgba(5, 150, 105, 0.35);
+      --bg: #faf8f5;
+      --paper: #ffffff;
+      --tint: #f3efe8;
+      --tint-hover: #eae3d8;
+      --ink: #1c1917;
+      --ink-soft: #44403c;
+      --muted: #57534e;
+      --line: #e5dfd5;
+      --line-strong: #d0c7b8;
+      --accent: #c2410c;
+      --accent-hover: #9a3412;
       --accent-ink: #ffffff;
-      --coral: #dc2626;
-      --coral-dim: rgba(220, 38, 38, 0.09);
-      --coral-border: rgba(220, 38, 38, 0.3);
-      --amber: #d97706;
-      --amber-dim: rgba(217, 119, 6, 0.11);
-      --amber-border: rgba(217, 119, 6, 0.32);
-      --slate: #64748b;
-      --slate-dim: rgba(100, 116, 139, 0.1);
-      --slate-border: rgba(100, 116, 139, 0.28);
-      --dock-bg: rgba(255, 255, 255, 0.88);
-      --keycap-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 0 0 1px rgba(24, 24, 27, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
-      --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 10px 24px rgba(15, 23, 42, 0.05);
-      --bloom: radial-gradient(ellipse 80% 340px at 50% -40px, rgba(16, 185, 129, 0.12) 0%, rgba(236, 253, 245, 0) 75%);
+      --accent-soft: #fff7ed;
+      --accent-line: #fdba74;
+      --ok-bg: #ecfdf5;
+      --ok-fg: #047857;
+      --ok-line: #a7f3d0;
+      --low-bg: #f5f5f4;
+      --low-fg: #57534e;
+      --low-line: #d6d3d1;
+      --sp-bg: #fef2f2;
+      --sp-fg: #b91c1c;
+      --sp-line: #fecaca;
+      --shadow: 0 1px 3px rgba(28, 25, 23, 0.04), 0 12px 30px rgba(28, 25, 23, 0.05);
+      --serif: 'Newsreader', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    body.dark {
+      --bg: #111318;
+      --paper: #191c24;
+      --tint: #212530;
+      --tint-hover: #292e3c;
+      --ink: #f5f5f4;
+      --ink-soft: #d6d3d1;
+      --muted: #9ca3af;
+      --line: #2c313e;
+      --line-strong: #3e4556;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --accent-ink: #111318;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --accent-line: rgba(245, 158, 11, 0.38);
+      --ok-bg: rgba(16, 185, 129, 0.14);
+      --ok-fg: #34d399;
+      --ok-line: rgba(16, 185, 129, 0.34);
+      --low-bg: rgba(148, 163, 184, 0.14);
+      --low-fg: #94a3b8;
+      --low-line: rgba(148, 163, 184, 0.28);
+      --sp-bg: rgba(239, 68, 68, 0.14);
+      --sp-fg: #f87171;
+      --sp-line: rgba(239, 68, 68, 0.32);
+      --shadow: 0 2px 6px rgba(0, 0, 0, 0.28), 0 16px 36px rgba(0, 0, 0, 0.35);
     }
 
     * { box-sizing: border-box; }
-    html, body { max-width: 100%; overflow-x: hidden; }
+    html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      background-image: var(--bloom);
-      background-repeat: no-repeat;
-      color: var(--text);
-      line-height: 1.5;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
-    .mono {
-      font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-variant-numeric: tabular-nums;
-    }
+    .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    .serif { font-family: var(--serif); }
 
-    .container { max-width: 1360px; margin: 0 auto; padding: 28px 20px 64px; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 22px 72px; }
 
-    /* Hero Command Header */
-    header {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;
-      margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    /* Masthead */
+    .masthead {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+      padding: 20px 0 18px; border-bottom: 1px solid var(--line);
     }
+    .brand-group { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .brand {
+      font-family: var(--serif); font-size: 1.65rem; font-weight: 600;
+      letter-spacing: -0.02em; color: var(--ink); text-decoration: none;
+    }
+    .brand-dot { color: var(--accent); }
+    .update-stamp {
+      font-size: 0.78rem; color: var(--muted);
+      background: var(--tint); border: 1px solid var(--line);
+      padding: 3px 10px; border-radius: 999px;
+    }
+    .nav-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--paper); color: var(--ink); border: 1px solid var(--line);
+      padding: 8px 14px; border-radius: 999px; cursor: pointer;
+      font-family: inherit; font-size: 0.84rem; font-weight: 600;
+      text-decoration: none; transition: all .15s;
+    }
+    .btn:hover { border-color: var(--line-strong); background: var(--tint); }
+    .btn-primary {
+      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+    }
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+    .btn-subtle { background: var(--tint); }
+
+    /* Hero Editorial Lead + Spotlight */
+    .hero {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center;
+      padding: 36px 0 30px; border-bottom: 1px solid var(--line);
+    }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; gap: 24px; padding: 26px 0; } }
     .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.09em;
-      color: var(--accent); margin-bottom: 8px;
-    }
-    .radar-dot {
-      width: 8px; height: 8px; border-radius: 999px; background: var(--accent);
-      box-shadow: 0 0 0 0 var(--accent-border);
-      animation: radarPulse 2.4s infinite;
-    }
-    @keyframes radarPulse {
-      0% { box-shadow: 0 0 0 0 rgba(122, 255, 180, 0.55); }
-      70% { box-shadow: 0 0 0 8px rgba(122, 255, 180, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(122, 255, 180, 0); }
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 10px;
     }
     h1 {
-      margin: 0; font-size: clamp(1.65rem, 2.8vw, 2.25rem); font-weight: 600;
-      letter-spacing: -0.035em; line-height: 1.1;
+      font-family: var(--serif); font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      font-weight: 500; line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 14px;
     }
-    .subtitle { color: var(--muted); font-size: 0.88rem; margin-top: 8px; }
-    .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .hero-sub {
+      font-size: 1.02rem; color: var(--muted); max-width: 52ch; margin: 0 0 22px; line-height: 1.62;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
-    /* Raycast Tactile Keycap Buttons */
-    .btn {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      padding: 8px 13px; border-radius: 8px; cursor: pointer;
-      font-family: inherit; font-size: 0.82rem; font-weight: 500;
-      box-shadow: var(--keycap-shadow); transition: border-color .15s, transform .12s, color .15s;
+    /* Spotlight Card */
+    .spotlight {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+      overflow: hidden; box-shadow: var(--shadow);
     }
-    .btn:hover { border-color: var(--accent-border); transform: translateY(-1px); }
-    .btn-coral:hover { border-color: var(--coral-border); color: var(--coral); }
-    .btn-mint {
-      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
-      font-weight: 600;
+    .spotlight-media {
+      position: relative; display: block; width: 100%; aspect-ratio: 16 / 9;
+      background: var(--tint); cursor: pointer; overflow: hidden; border: 0; padding: 0;
     }
-    .btn-mint:hover { opacity: 0.92; border-color: var(--accent); }
+    .spotlight-media img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform .25s ease;
+    }
+    .spotlight-media:hover img { transform: scale(1.02); }
+    .play-chip {
+      position: absolute; left: 14px; bottom: 14px;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(28, 25, 23, 0.88); color: #ffffff;
+      padding: 7px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
+      backdrop-filter: blur(8px);
+    }
+    .dur-pill {
+      position: absolute; right: 12px; bottom: 14px;
+      background: rgba(28, 25, 23, 0.84); color: #ffffff;
+      padding: 3px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 500;
+    }
+    .spotlight-body { padding: 16px 18px 18px; }
+    .spotlight-kicker {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 0.76rem; color: var(--muted); margin-bottom: 6px;
+    }
+    .spotlight-title {
+      font-family: var(--serif); font-size: 1.24rem; font-weight: 500; line-height: 1.25;
+      margin: 0 0 8px; cursor: pointer;
+    }
+    .spotlight-title:hover { color: var(--accent); }
+    .spotlight-summary { font-size: 0.88rem; color: var(--ink-soft); margin: 0; }
 
-    /* Telemetry KPI Strip */
-    .kpis {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px;
-      margin-bottom: 26px;
+    /* Dedicated Dynamic Stats Strip */
+    .stats-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+      padding: 20px 0; border-bottom: 1px solid var(--line);
     }
-    .kpi {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-      padding: 15px 17px; box-shadow: var(--card-shadow); position: relative; overflow: hidden;
+    @media (max-width: 720px) { .stats-strip { grid-template-columns: repeat(2, 1fr); } }
+    .stat-box {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+      padding: 14px 16px;
     }
-    .kpi-label {
-      color: var(--muted); font-size: 0.7rem; text-transform: uppercase;
-      letter-spacing: 0.08em; font-weight: 500;
+    .stat-label { font-size: 0.76rem; color: var(--muted); font-weight: 600; }
+    .stat-val {
+      font-family: var(--serif); font-size: 1.85rem; font-weight: 500;
+      line-height: 1.15; margin-top: 4px; color: var(--ink);
     }
-    .kpi-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 6px; }
-    .kpi-val { font-size: 1.65rem; font-weight: 600; letter-spacing: -0.02em; }
-    .kpi-sub { font-size: 0.75rem; color: var(--muted); }
-    .kpi-bar {
-      height: 3px; width: 100%; background: var(--surface-2); border-radius: 999px;
-      margin-top: 10px; overflow: hidden;
-    }
-    .kpi-bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+    .stat-sub { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
 
-    /* Top Channels Leaderboard */
+    /* Creators Carousel */
+    .section-block { padding: 26px 0 8px; }
     .section-head {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
-      gap: 8px; margin-bottom: 12px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+      gap: 10px; margin-bottom: 14px;
     }
     .section-head h2 {
-      margin: 0; font-size: 0.96rem; font-weight: 600; letter-spacing: -0.01em;
-      display: flex; align-items: center; gap: 8px;
+      font-family: var(--serif); font-size: 1.5rem; font-weight: 500; margin: 0; letter-spacing: -0.015em;
     }
-    .section-head span { font-size: 0.78rem; color: var(--muted); }
-    .channels-wrap { position: relative; margin-bottom: 18px; }
+    .section-hint { font-size: 0.84rem; color: var(--muted); }
+    .ch-nav-btns { display: inline-flex; gap: 6px; align-items: center; }
+    .ch-arrow {
+      width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center;
+      background: var(--paper); border: 1px solid var(--line); color: var(--ink);
+      cursor: pointer; font-size: 1rem; transition: all .15s;
+    }
+    .ch-arrow:hover { border-color: var(--accent); color: var(--accent); }
     .channels-grid {
-      display: flex; gap: 10px; overflow-x: auto; scroll-behavior: smooth;
-      scroll-snap-type: x mandatory; padding: 2px;
-      scrollbar-width: none;
+      display: flex; gap: 12px; overflow-x: auto; scroll-behavior: smooth;
+      scroll-snap-type: x mandatory; padding: 2px 2px 6px; scrollbar-width: none;
     }
     .channels-grid::-webkit-scrollbar { display: none; }
     .ch-card {
-      flex: 0 0 260px; scroll-snap-align: start;
-      background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
-      padding: 10px 12px 12px; cursor: pointer; position: relative; overflow: hidden; min-width: 0;
-      box-shadow: var(--card-shadow);
-      transition: border-color .15s, transform .15s;
+      flex: 0 0 245px; scroll-snap-align: start; min-width: 0;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+      padding: 13px 15px; cursor: pointer; transition: border-color .15s, transform .15s, background .15s;
     }
-    .ch-nav-btns { display: inline-flex; gap: 6px; align-items: center; }
-    .ch-arrow {
-      width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center;
-      background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
-      cursor: pointer; font-size: 0.9rem; box-shadow: var(--keycap-shadow);
-    }
-    .ch-arrow:hover { border-color: var(--accent-border); color: var(--accent); }
-    .ch-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .ch-card:hover { border-color: var(--line-strong); transform: translateY(-2px); }
     .ch-card.active {
-      border-color: var(--accent); background: var(--surface-2);
-      box-shadow: 0 0 0 1px var(--accent-border), 0 12px 26px rgba(0, 0, 0, 0.35);
+      border-color: var(--accent); background: var(--accent-soft);
     }
-    .ch-card.rank-1 { border-color: var(--amber-border); }
-    .ch-head {
-      display: flex; justify-content: space-between; align-items: center; gap: 8px;
-      font-weight: 600; font-size: 0.9rem; min-width: 0;
+    .ch-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .ch-handle {
+      font-weight: 700; font-size: 0.92rem; color: var(--ink);
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
     }
-    .ch-name { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; }
-    .ch-handle-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .ch-rank {
-      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-      font-size: 0.68rem; font-weight: 600; padding: 2px 6px; border-radius: 6px;
-      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+    .ch-pick-pill {
+      font-size: 0.7rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; flex-shrink: 0;
+      background: var(--tint); color: var(--muted); border: 1px solid var(--line);
     }
-    .rank-1 .ch-rank { background: var(--amber-dim); color: var(--amber); border-color: var(--amber-border); }
-    .rank-2 .ch-rank { background: var(--accent-dim); color: var(--accent); border-color: var(--accent-border); }
-    .rank-3 .ch-rank { background: var(--slate-dim); color: var(--text-soft); border-color: var(--slate-border); }
-    .ch-meta { color: var(--muted); font-size: 0.72rem; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .ch-tags { color: var(--text-soft); opacity: 0.8; font-size: 0.72rem; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .ch-meter {
-      position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--surface-2);
+    .ch-card.top-creator .ch-pick-pill {
+      background: var(--accent-soft); color: var(--accent); border-color: var(--accent-line);
     }
-    .ch-meter > span { display: block; height: 100%; background: var(--accent); opacity: 0.75; }
+    .ch-meta { font-size: 0.78rem; color: var(--muted); margin-top: 6px; }
+    .ch-topics {
+      font-size: 0.75rem; color: var(--ink-soft); margin-top: 4px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
 
-    /* Frosted Glass Command Dock */
+    /* Filter & Discovery Controls */
     .controls {
-      background: var(--dock-bg);
-      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--border); border-radius: 16px;
-      padding: 16px; margin-bottom: 18px;
-      display: flex; flex-direction: column; gap: 12px;
-      box-shadow: var(--card-shadow);
+      background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+      padding: 18px; margin: 18px 0; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 13px;
     }
-    .controls-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-    .search-wrap {
-      position: relative; flex: 1; min-width: 220px; display: flex; align-items: center;
+    .controls-top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .tier-tabs {
+      display: inline-flex; flex-wrap: wrap; gap: 6px;
+      background: var(--tint); padding: 4px; border-radius: 999px; border: 1px solid var(--line);
     }
-    .search-wrap input[type="search"] {
-      width: 100%; padding-right: 42px;
+    .tier-btn {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 6px 13px; border-radius: 999px; font-family: inherit;
+      font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all .15s;
     }
-    .kbd-hint {
-      position: absolute; right: 10px; pointer-events: none;
-      font-size: 0.7rem; padding: 1px 6px; border-radius: 5px;
-      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
-      box-shadow: var(--keycap-shadow);
+    .tier-btn:hover { color: var(--ink); }
+    .tier-btn.active {
+      background: var(--paper); color: var(--ink);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
     }
+    .tier-btn.tier-top.active { background: var(--accent); color: var(--accent-ink); }
+
+    .search-wrap { position: relative; flex: 1; min-width: 220px; display: flex; align-items: center; }
     input[type="search"], select {
-      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 9px 12px; font-family: inherit; font-size: 0.86rem; outline: none;
-      box-shadow: var(--keycap-shadow);
+      background: var(--bg); color: var(--ink); border: 1px solid var(--line);
+      border-radius: 999px; padding: 8px 14px; font-family: inherit; font-size: 0.86rem; outline: none;
     }
-    input[type="search"]:focus, select:focus { border-color: var(--accent-border); }
-    .slider-wrap {
-      display: inline-flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--muted);
-      background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
-      padding: 7px 11px; box-shadow: var(--keycap-shadow);
+    .search-wrap input[type="search"] { width: 100%; padding-right: 38px; }
+    input[type="search"]:focus, select:focus { border-color: var(--accent); }
+    .kbd-hint {
+      position: absolute; right: 12px; pointer-events: none;
+      font-size: 0.72rem; padding: 1px 6px; border-radius: 5px;
+      background: var(--tint); color: var(--muted); border: 1px solid var(--line);
     }
-    .slider-wrap input[type="range"] { accent-color: var(--accent); cursor: pointer; }
 
     .pill-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .bar-label {
-      font-size: 0.7rem; color: var(--muted); font-weight: 500;
-      text-transform: uppercase; letter-spacing: 0.08em; margin-right: 4px;
+      font-size: 0.73rem; color: var(--muted); font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.06em; margin-right: 4px; min-width: 70px;
     }
     .pill {
-      background: var(--surface-2); color: var(--text-soft); border: 1px solid var(--border);
-      padding: 4px 10px; border-radius: 999px; font-family: inherit; font-size: 0.75rem;
-      cursor: pointer; font-weight: 500; transition: all .12s;
+      background: var(--tint); color: var(--ink-soft); border: 1px solid var(--line);
+      padding: 4px 11px; border-radius: 999px; font-family: inherit; font-size: 0.78rem;
+      font-weight: 500; cursor: pointer; transition: all .12s;
     }
-    .pill:hover { border-color: var(--border-strong); color: var(--text); }
+    .pill:hover { border-color: var(--line-strong); background: var(--tint-hover); }
     .pill.active {
-      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
-      font-weight: 600;
+      background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600;
     }
-    .pill.pill-coral.active { background: var(--coral); color: #fff; border-color: var(--coral); }
+    .pill.pill-sponsored.active { background: var(--sp-fg); color: #fff; border-color: var(--sp-fg); }
 
     .results-info {
-      color: var(--muted); font-size: 0.82rem; margin-bottom: 14px;
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      color: var(--muted); font-size: 0.84rem; margin: 14px 0;
     }
 
-    /* Video Signal Cards */
-    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(410px, 1fr)); gap: 16px; }
-    @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
+    /* Editorial Video Cards */
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    @media (max-width: 820px) { .cards { grid-template-columns: 1fr; } }
+
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--card-shadow);
+      background: var(--paper); border: 1px solid var(--line); border-radius: 16px;
+      overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
       transition: border-color .15s, transform .15s;
     }
-    .card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
-    .card-top { display: flex; gap: 13px; padding: 15px 16px 12px; align-items: flex-start; }
-    .thumb-wrap { position: relative; flex-shrink: 0; display: block; border-radius: 9px; overflow: hidden; }
-    .thumb {
-      display: block; width: 132px; height: 74px; object-fit: cover;
-      border: 1px solid var(--border); background: var(--surface-2); border-radius: 9px;
+    .card:hover { border-color: var(--line-strong); transform: translateY(-2px); }
+
+    .card-top { display: flex; gap: 14px; padding: 16px 18px 12px; align-items: flex-start; }
+    @media (max-width: 480px) { .card-top { flex-direction: column; } }
+    .thumb-btn {
+      position: relative; flex-shrink: 0; border-radius: 10px; overflow: hidden;
+      border: 1px solid var(--line); background: var(--tint); padding: 0; cursor: pointer;
+      width: 152px; height: 86px; display: block;
     }
-    .dur-pill {
-      position: absolute; right: 5px; bottom: 5px;
-      background: rgba(0, 10, 6, 0.84); color: #ffffff;
-      padding: 1px 6px; border-radius: 5px; font-size: 0.67rem; font-weight: 500;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+    @media (max-width: 480px) { .thumb-btn { width: 100%; height: auto; aspect-ratio: 16 / 9; } }
+    .thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-play {
+      position: absolute; left: 6px; top: 6px;
+      background: rgba(28, 25, 23, 0.8); color: #fff;
+      font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;
     }
-    .card-title { margin: 0; font-size: 0.98rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em; }
-    .card-title a { color: var(--text); text-decoration: none; }
-    .card-title a:hover { color: var(--accent); }
+    .thumb-dur {
+      position: absolute; right: 6px; bottom: 6px;
+      background: rgba(28, 25, 23, 0.85); color: #fff;
+      padding: 2px 6px; border-radius: 5px; font-size: 0.68rem;
+    }
+
+    .card-head-right { flex: 1; min-width: 0; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+    .tier-badge {
+      font-size: 0.72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .tier-top { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-line); }
+    .tier-worth { background: var(--ok-bg); color: var(--ok-fg); border: 1px solid var(--ok-line); }
+    .tier-light { background: var(--low-bg); color: var(--low-fg); border: 1px solid var(--low-line); }
+    .tier-sponsored { background: var(--sp-bg); color: var(--sp-fg); border: 1px solid var(--sp-line); }
+
+    .card-title {
+      margin: 0; font-family: var(--serif); font-size: 1.14rem; font-weight: 500;
+      line-height: 1.26; letter-spacing: -0.01em;
+    }
+    .card-title button {
+      background: none; border: 0; padding: 0; text-align: left; color: var(--ink);
+      font: inherit; cursor: pointer;
+    }
+    .card-title button:hover { color: var(--accent); }
+
     .card-meta {
-      color: var(--muted); font-size: 0.73rem; margin-top: 6px;
+      color: var(--muted); font-size: 0.78rem; margin-top: 6px;
       display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
     }
-    .card-meta strong { color: var(--text-soft); font-weight: 500; }
+    .card-meta strong { color: var(--ink-soft); font-weight: 600; }
 
-    .score-badge {
-      padding: 3px 8px; border-radius: 6px; font-weight: 600; font-size: 0.74rem;
-      display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0;
-    }
-    .score-apex { background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); }
-    .score-high { background: var(--accent-dim); color: var(--accent); border: 1px solid var(--accent-border); }
-    .score-mid { background: var(--amber-dim); color: var(--amber); border: 1px solid var(--amber-border); }
-    .score-low { background: var(--slate-dim); color: var(--slate); border: 1px solid var(--slate-border); }
-
-    .card-body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 11px; flex: 1; }
-
-    /* Visual 4-part Rubric Telemetry Strip */
-    .rubric-bar {
-      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
-      font-size: 0.7rem; color: var(--muted);
-      background: var(--surface-2); border: 1px solid var(--border);
-      padding: 7px 10px; border-radius: 8px;
-    }
-    .rubric-metric { display: inline-flex; align-items: center; gap: 5px; }
-    .pips { display: inline-flex; gap: 2px; }
-    .pip { width: 6px; height: 6px; border-radius: 2px; background: var(--border-strong); }
-    .pip.on { background: var(--accent); }
-    .basis-tag {
-      margin-left: auto; font-weight: 500; color: var(--accent);
-      font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em;
-    }
-    .basis-meta { color: var(--muted); }
-
-    .summary { font-size: 0.87rem; margin: 0; color: var(--text-soft); line-height: 1.52; }
-    .takeaways { margin: 0; padding-left: 17px; font-size: 0.81rem; color: var(--muted); }
+    .card-body { padding: 0 18px 16px; display: flex; flex-direction: column; gap: 11px; flex: 1; }
+    .summary { font-size: 0.9rem; margin: 0; color: var(--ink-soft); line-height: 1.56; }
+    .takeaways { margin: 0; padding-left: 18px; font-size: 0.84rem; color: var(--muted); }
     .takeaways li { margin-bottom: 4px; }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+
+    .tag-row { display: flex; flex-wrap: wrap; gap: 5px; }
     .tag {
-      font-size: 0.71rem; background: var(--surface-2); border: 1px solid var(--border);
-      color: var(--text-soft); padding: 2px 8px; border-radius: 999px; cursor: pointer;
-      transition: border-color .12s, color .12s;
+      font-size: 0.74rem; background: var(--tint); border: 1px solid var(--line);
+      color: var(--ink-soft); padding: 2px 9px; border-radius: 999px; cursor: pointer;
     }
-    .tag:hover { border-color: var(--accent-border); color: var(--accent); }
-    .tag.tag-sponsored {
-      background: var(--coral-dim); border-color: var(--coral-border); color: var(--coral);
+    .tag:hover { border-color: var(--accent-line); color: var(--accent); }
+    .tag.tag-sponsored { background: var(--sp-bg); border-color: var(--sp-line); color: var(--sp-fg); }
+
+    .card-actions {
+      margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .card-action-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+    .watch-inline-btn {
+      background: var(--tint); color: var(--ink); border: 1px solid var(--line);
+      padding: 6px 12px; border-radius: 999px; font-family: inherit; font-size: 0.79rem;
+      font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .watch-inline-btn:hover { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .yt-ext-link { font-size: 0.79rem; color: var(--muted); text-decoration: none; font-weight: 500; }
+    .yt-ext-link:hover { color: var(--accent); text-decoration: underline; }
+
+    .chap-preview { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chap-btn {
+      font-size: 0.74rem; color: var(--ink-soft); background: var(--bg);
+      border: 1px solid var(--line); padding: 4px 9px; border-radius: 7px;
+      cursor: pointer; text-align: left; max-width: 100%; overflow: hidden;
+      text-overflow: ellipsis; white-space: nowrap; font-family: inherit;
+    }
+    .chap-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .chap-time { font-family: var(--mono); font-size: 0.7rem; color: var(--accent); margin-right: 4px; }
+
+    /* Inline Video & Chapter Player Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 1000;
+      background: rgba(17, 19, 24, 0.72); backdrop-filter: blur(5px);
+      display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-sheet {
+      width: 100%; max-width: 960px; max-height: 92vh; overflow-y: auto;
+      background: var(--paper); color: var(--ink); border: 1px solid var(--line);
+      border-radius: 20px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      display: flex; flex-direction: column;
+    }
+    .modal-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 14px 20px; border-bottom: 1px solid var(--line); position: sticky; top: 0;
+      background: var(--paper); z-index: 2;
+    }
+    .modal-header-left { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 0.84rem; color: var(--muted); }
+    .modal-header-right { display: flex; align-items: center; gap: 8px; }
+    .modal-close {
+      width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--tint); color: var(--ink); font-size: 1.15rem; cursor: pointer;
+      display: grid; place-items: center;
+    }
+    .modal-close:hover { border-color: var(--accent); color: var(--accent); }
+
+    .player-stage { background: #000000; aspect-ratio: 16 / 9; width: 100%; }
+    .player-stage iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .player-note {
+      padding: 8px 20px; background: var(--tint); border-bottom: 1px solid var(--line);
+      font-size: 0.77rem; color: var(--muted); display: flex; flex-wrap: wrap;
+      justify-content: space-between; gap: 8px; align-items: center;
     }
 
-    .chapters { border-top: 1px solid var(--border); padding-top: 9px; }
-    .chapters summary { cursor: pointer; font-size: 0.76rem; color: var(--muted); font-weight: 500; }
-    .chapters summary:hover { color: var(--accent); }
-    .chap-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .chap-link {
-      font-size: 0.72rem; text-decoration: none; color: var(--text-soft);
-      background: var(--surface-2); border: 1px solid var(--border); padding: 3px 8px; border-radius: 6px;
+    .modal-body { padding: 20px 22px 24px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; }
+    @media (max-width: 760px) { .modal-body { grid-template-columns: 1fr; } }
+    .modal-title { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; line-height: 1.2; margin: 0 0 10px; }
+    .modal-summary { font-size: 0.94rem; color: var(--ink-soft); margin: 0 0 14px; }
+    .modal-subhead {
+      font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--muted); margin: 0 0 8px;
     }
-    .chap-link:hover { border-color: var(--accent-border); color: var(--accent); }
 
-    .rubric-legend {
-      margin-top: 28px; padding: 15px 18px; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 14px; font-size: 0.82rem; color: var(--muted);
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    .chapter-rail { display: flex; flex-direction: column; gap: 6px; max-height: 300px; overflow-y: auto; }
+    .chapter-item {
+      display: flex; align-items: center; gap: 10px; width: 100%; text-align: left;
+      background: var(--tint); border: 1px solid var(--line); color: var(--ink);
+      padding: 8px 11px; border-radius: 10px; cursor: pointer; font-family: inherit; font-size: 0.83rem;
     }
-    .rubric-legend strong { color: var(--text-soft); }
-    .design-stamp { font-size: 0.72rem; color: var(--muted); opacity: 0.85; }
+    .chapter-item:hover { border-color: var(--accent-line); }
+    .chapter-item.active {
+      background: var(--accent-soft); border-color: var(--accent); font-weight: 600;
+    }
+    .chapter-ts { font-family: var(--mono); font-size: 0.76rem; color: var(--accent); flex-shrink: 0; }
+
+    /* Footer */
+    .editorial-footer {
+      margin-top: 38px; padding: 20px 22px; background: var(--paper); border: 1px solid var(--line);
+      border-radius: 16px; display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 12px; font-size: 0.84rem; color: var(--muted);
+    }
+    .empty-state {
+      grid-column: 1 / -1; text-align: center; padding: 48px 20px;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 16px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
 <div class="container">
-  <header>
-    <div>
-      <div class="eyebrow mono" id="eyebrowLine"><span class="radar-dot"></span><span>SIGNAL STREAM // LOADING</span></div>
-      <h1>YT-AI Practical Video Radar</h1>
-      <div class="subtitle" id="metaLine"></div>
+  <header class="masthead">
+    <div class="brand-group">
+      <a class="brand" href="#top">The Daily Cut<span class="brand-dot">.</span></a>
+      <span class="update-stamp" id="updateStamp">Updated daily at 5:00 PM PT</span>
     </div>
-    <div class="header-actions">
-      <a class="btn" href="./landing-v1.html" style="text-decoration:none;">Landing Concepts</a>
-      <button class="btn btn-coral" id="resetBtn">Reset Filters</button>
-      <button class="btn" id="themeBtn">Light / Dark</button>
+    <div class="nav-actions">
+      <button class="btn btn-subtle" id="themeBtn" type="button">Charcoal Dark</button>
+      <button class="btn btn-subtle" id="resetBtn" type="button">Reset Filters</button>
+      <button class="btn btn-primary" id="heroWatchBtn" type="button">▶ Watch Today's Pick</button>
     </div>
   </header>
 
-  <section class="kpis" id="kpis"></section>
-
-  <div class="section-head">
-    <h2>Top Channels <span class="mono" style="font-size:0.72rem;color:var(--accent);font-weight:500;">BAYESIAN M=5</span></h2>
-    <div style="display:flex;align-items:center;gap:10px;">
-      <span>Scroll or click a creator to filter</span>
-      <div class="ch-nav-btns">
-        <button class="ch-arrow" id="chPrev" aria-label="Scroll channels left">‹</button>
-        <button class="ch-arrow" id="chNext" aria-label="Scroll channels right">›</button>
+  <section class="hero" id="top">
+    <div>
+      <div class="eyebrow">Your Daily AI Briefing</div>
+      <h1>Skip the hype. Watch the AI guides worth your time.</h1>
+      <p class="hero-sub">
+        Every day we review new videos from trusted AI builders and educators, pull out plain-English takeaways, and highlight the step-by-step tutorials that actually teach something useful.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#controlsSection">Browse the Picks</a>
+        <button class="btn" id="openSpotlightBtn" type="button">Try Chapter Player</button>
       </div>
     </div>
-  </div>
-  <div class="channels-wrap">
-    <section class="channels-grid" id="channelsGrid"></section>
-  </div>
+    <aside class="spotlight" id="spotlightCard"></aside>
+  </section>
 
-  <section class="controls">
-    <div class="controls-row">
+  <section class="stats-strip" id="statsStrip" aria-label="Live Library Statistics"></section>
+
+  <section class="section-block">
+    <div class="section-head">
+      <div>
+        <h2>Creators We Follow</h2>
+        <div class="section-hint">Click any creator card to focus on their videos</div>
+      </div>
+      <div class="ch-nav-btns">
+        <button class="ch-arrow" id="chPrev" aria-label="Scroll creators left" type="button">‹</button>
+        <button class="ch-arrow" id="chNext" aria-label="Scroll creators right" type="button">›</button>
+      </div>
+    </div>
+    <div class="channels-grid" id="channelsGrid"></div>
+  </section>
+
+  <section class="controls" id="controlsSection">
+    <div class="controls-top">
+      <div class="tier-tabs" id="tierTabs" role="tablist" aria-label="Filter by editorial tier">
+        <button class="tier-btn active" data-tier="all" type="button">All Videos</button>
+        <button class="tier-btn tier-top" data-tier="top" type="button">★ Top Picks</button>
+        <button class="tier-btn" data-tier="worth" type="button">Worth a Look</button>
+        <button class="tier-btn" data-tier="light" type="button">Light / Skip</button>
+      </div>
       <div class="search-wrap">
-        <input type="search" id="searchInput" placeholder="Search titles, summaries, tools, prompts..." />
+        <input type="search" id="searchInput" placeholder="Search topics, AI tools, or tutorials..." />
         <kbd class="kbd-hint mono">/</kbd>
       </div>
-      <select id="verdictSelect">
-        <option value="all">All Verdicts</option>
-        <option value="Must-Watch">Must-Watch (8–10)</option>
-        <option value="Useful Skim">Useful Skim (5–7)</option>
-        <option value="Skip / Light">Skip / Light (1–4)</option>
-      </select>
-      <select id="sortSelect">
-        <option value="score">Sort: Highest Score</option>
+      <select id="sortSelect" aria-label="Sort videos">
+        <option value="picks">Sort: Top Picks First</option>
         <option value="newest">Sort: Newest First</option>
-        <option value="views">Sort: Most Views</option>
-        <option value="shortest">Sort: Shortest Duration</option>
+        <option value="views">Sort: Most Popular</option>
+        <option value="shortest">Sort: Quickest Watch</option>
       </select>
-      <label class="slider-wrap mono">
-        MIN <strong id="minScoreVal" style="color:var(--accent);">1</strong>
-        <input type="range" id="minScoreRange" min="1" max="10" value="1" />
-      </label>
     </div>
     <div class="pill-bar" id="windowBar"></div>
     <div class="pill-bar" id="platformBar"></div>
@@ -668,20 +779,53 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   </section>
 
   <div class="results-info">
-    <span class="mono" id="resultsCount"></span>
-    <span>Click any channel card or #tag pill to filter</span>
+    <span id="resultsCount"></span>
+    <span>Click a video thumbnail or chapter timestamp to watch right inside this page</span>
   </div>
 
   <section class="cards" id="cardsGrid"></section>
 
-  <section class="rubric-legend">
+  <footer class="editorial-footer">
     <div>
-      <strong>Tightened Rubric (1–10):</strong>
-      Actionability (0–3) + Signal (0–3; sponsored capped at 2) + Live Proof (0–2) + Shelf Life (0–2).
-      <strong>8–10 Must-Watch</strong> · <strong>5–7 Useful Skim</strong> · <strong>1–4 Skip / Light</strong>.
+      <strong>How videos are grouped:</strong>
+      <strong>Top Picks</strong> are clear, practical walkthroughs you can follow today ·
+      <strong>Worth a Look</strong> are solid demos and model breakdowns ·
+      <strong>Light / Skip</strong> are brief news clips or teasers.
     </div>
-    <div class="design-stamp mono">Bioluminescent Command Radar · Geist + Metaview + Raycast</div>
-  </section>
+    <div class="mono" id="coverageStamp"></div>
+  </footer>
+</div>
+
+<!-- Inline Video & Chapter Player Modal -->
+<div class="modal-backdrop" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-sheet">
+    <div class="modal-header">
+      <div class="modal-header-left" id="modalMeta"></div>
+      <div class="modal-header-right">
+        <a class="btn btn-subtle" id="modalYtLink" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+        <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close video player">×</button>
+      </div>
+    </div>
+    <div class="player-stage">
+      <iframe id="playerFrame" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="player-note">
+      <span>Playing right inside The Daily Cut. Click any chapter below to jump straight to that moment.</span>
+      <span>Blocked from embedding by the creator? Use <strong>Watch on YouTube ↗</strong> above.</span>
+    </div>
+    <div class="modal-body">
+      <div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="modal-subhead">Key Takeaways</div>
+        <ul class="takeaways" id="modalTakeaways"></ul>
+      </div>
+      <div>
+        <div class="modal-subhead" id="modalChaptersHeading">Chapters</div>
+        <div class="chapter-rail" id="modalChapters"></div>
+      </div>
+    </div>
+  </div>
 </div>
 
 <script id="ytData" type="application/json">__DATA_JSON__</script>
@@ -692,11 +836,13 @@ const state = {
   channel: "all",
   tags: new Set(),
   search: "",
-  verdict: "all",
-  minScore: 1,
-  sort: "score",
+  tier: "all",
+  sort: "picks",
   window: "all"
 };
+
+let activeModalVideo = null;
+let spotlightVideo = null;
 
 function ptDateStr(d) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(d);
@@ -717,6 +863,12 @@ function inTimeWindow(v, win) {
   return true;
 }
 
+function tierFor(v) {
+  if (v.score >= 9) return { key: "top", label: "★ Top Pick", cls: "tier-top" };
+  if (v.score >= 6) return { key: "worth", label: "Worth a Look", cls: "tier-worth" };
+  return { key: "light", label: "Light / Skip", cls: "tier-light" };
+}
+
 function fmtTime(sec) {
   const h = Math.floor(sec / 3600);
   const m = Math.floor((sec % 3600) / 60);
@@ -730,78 +882,187 @@ function fmtViews(n) {
   return String(n);
 }
 
+function prettyTag(t) {
+  const map = {
+    "claude": "Claude",
+    "chatgpt": "ChatGPT",
+    "gemini": "Gemini",
+    "antigravity": "Antigravity",
+    "grok": "Grok",
+    "sponsored-tool": "Sponsored",
+    "app-and-web-building": "App Building",
+    "ai-agents": "AI Agents",
+    "skills-and-prompts": "Prompts & Skills",
+    "mcp-and-tools": "Tools & Plugins",
+    "model-benchmarks": "Model Tests",
+    "ai-news": "AI News",
+    "automation": "Automation",
+    "tutorials": "Tutorials"
+  };
+  if (map[t]) return map[t];
+  return t.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+}
+
 function esc(str) {
   return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
-function pipsHtml(val, max) {
-  let out = '<span class="pips">';
-  for (let i = 1; i <= max; i++) out += `<span class="pip ${i <= val ? 'on' : ''}"></span>`;
-  return out + '</span>';
+function videoById(id) {
+  return DATA.videos.find(v => v.video_id === id);
 }
 
-function renderHeader() {
-  document.getElementById("eyebrowLine").innerHTML =
-    `<span class="radar-dot"></span><span>SIGNAL STREAM // ${DATA.channels.length} CHANNELS · ${DATA.total_videos} VIDEOS · ${DATA.days}D WINDOW</span>`;
-  document.getElementById("metaLine").textContent =
-    `Coverage ${DATA.cutoff_date} → ${DATA.generated_at.slice(0,10)} · Daily 5:00 PM PT automated cloud sync`;
+function openPlayer(videoId, startSec = 0) {
+  const v = videoById(videoId);
+  if (!v) return;
+  activeModalVideo = v;
+  const tier = tierFor(v);
+  const isSponsored = v.tags.includes("sponsored-tool");
 
-  const mustWatch = DATA.videos.filter(v => v.score >= 8).length;
-  const mwPct = Math.round((mustWatch / Math.max(1, DATA.total_videos)) * 100);
-  const avg = (DATA.videos.reduce((a,b) => a + b.score, 0) / Math.max(1, DATA.total_videos)).toFixed(1);
-  const deepAnalyzed = DATA.videos.filter(v => v.source_basis.includes("Video") || v.source_basis.includes("Chapters") || v.source_basis.includes("Transcript")).length;
-  const deepPct = Math.round((deepAnalyzed / Math.max(1, DATA.total_videos)) * 100);
+  document.getElementById("modalMeta").innerHTML = `
+    <span class="tier-badge ${tier.cls}">${tier.label}</span>
+    ${isSponsored ? '<span class="tier-badge tier-sponsored">Sponsored</span>' : ''}
+    <strong>${esc(v.channel_handle)}</strong>
+    <span>· ${esc(v.upload_date)}</span>
+    <span>· ${fmtViews(v.view_count)} views</span>
+  `;
+  document.getElementById("modalTitle").textContent = v.title;
+  document.getElementById("modalSummary").textContent = v.practical_summary;
+  document.getElementById("modalTakeaways").innerHTML =
+    v.practical_takeaways.map(t => `<li>${esc(t)}</li>`).join("");
 
-  document.getElementById("kpis").innerHTML = `
-    <div class="kpi">
-      <div class="kpi-label mono">Videos Analyzed</div>
-      <div class="kpi-row"><div class="kpi-val mono">${DATA.total_videos}</div><span class="kpi-sub mono">${DATA.channels.length} channels</span></div>
-      <div class="kpi-bar"><span style="width:100%"></span></div>
+  setPlayerStart(startSec);
+
+  const chaps = v.chapters || [];
+  const chapBox = document.getElementById("modalChapters");
+  const chapHeading = document.getElementById("modalChaptersHeading");
+  if (chaps.length > 0) {
+    chapHeading.textContent = `Jump to a Chapter (${chaps.length})`;
+    chapBox.innerHTML = chaps.map((c, idx) => `
+      <button class="chapter-item ${c.start_time === startSec || (startSec === 0 && idx === 0) ? 'active' : ''}" data-start="${c.start_time}" type="button">
+        <span class="chapter-ts">${fmtTime(c.start_time)}</span>
+        <span>${esc(c.title)}</span>
+      </button>
+    `).join("");
+    chapBox.querySelectorAll(".chapter-item").forEach(btn => {
+      btn.addEventListener("click", () => {
+        chapBox.querySelectorAll(".chapter-item").forEach(x => x.classList.remove("active"));
+        btn.classList.add("active");
+        setPlayerStart(Number(btn.dataset.start));
+      });
+    });
+  } else {
+    chapHeading.textContent = "Chapters";
+    chapBox.innerHTML = `<div style="font-size:0.84rem;color:var(--muted);padding:10px 12px;background:var(--tint);border-radius:10px;border:1px solid var(--line);">This creator did not add YouTube chapters, so the full video plays from the start.</div>`;
+  }
+
+  document.getElementById("playerModal").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+
+function setPlayerStart(sec) {
+  if (!activeModalVideo) return;
+  const start = Math.max(0, Math.floor(sec || 0));
+  const frame = document.getElementById("playerFrame");
+  frame.src = `https://www.youtube.com/embed/${encodeURIComponent(activeModalVideo.video_id)}?start=${start}&autoplay=1&rel=0`;
+  const ytUrl = start > 0 ? `${activeModalVideo.url}&t=${start}s` : activeModalVideo.url;
+  document.getElementById("modalYtLink").href = ytUrl;
+}
+
+function closePlayer() {
+  document.getElementById("playerModal").classList.remove("open");
+  document.getElementById("playerFrame").src = "";
+  document.body.style.overflow = "";
+  activeModalVideo = null;
+}
+
+function renderHeroAndStats() {
+  const topPicks = DATA.videos
+    .filter(v => v.score >= 9)
+    .sort((a, b) => (b.published_at || b.upload_date).localeCompare(a.published_at || a.upload_date) || b.score - a.score);
+  const preferChaptered = topPicks.find(v => v.chapters && v.chapters.length >= 2) || topPicks[0] || DATA.videos[0];
+  spotlightVideo = preferChaptered;
+
+  document.getElementById("updateStamp").textContent = `Updated ${DATA.generated_at.slice(0, 10)} · Daily 5:00 PM PT`;
+  document.getElementById("coverageStamp").textContent = `Window: ${DATA.cutoff_date} → ${DATA.generated_at.slice(0, 10)}`;
+
+  if (spotlightVideo) {
+    const chapsCount = (spotlightVideo.chapters || []).length;
+    document.getElementById("spotlightCard").innerHTML = `
+      <button class="spotlight-media" id="spotlightPlayTrigger" type="button" aria-label="Watch spotlight video">
+        <img src="${esc(spotlightVideo.thumbnail)}" alt="${esc(spotlightVideo.title)}" />
+        <span class="play-chip">▶ Watch Here${chapsCount ? ` · ${chapsCount} Chapters` : ''}</span>
+        <span class="dur-pill mono">${fmtTime(spotlightVideo.duration_seconds)}</span>
+      </button>
+      <div class="spotlight-body">
+        <div class="spotlight-kicker">
+          <span class="tier-badge tier-top">★ Today's Spotlight</span>
+          <span>${esc(spotlightVideo.channel_handle)} · ${esc(spotlightVideo.upload_date)}</span>
+        </div>
+        <h3 class="spotlight-title" id="spotlightTitleBtn">${esc(spotlightVideo.title)}</h3>
+        <p class="spotlight-summary">${esc(spotlightVideo.practical_summary)}</p>
+      </div>
+    `;
+    document.getElementById("spotlightPlayTrigger").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
+    document.getElementById("spotlightTitleBtn").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
+  }
+
+  const topCount = DATA.videos.filter(v => v.score >= 9).length;
+  const fullWatched = DATA.videos.filter(v =>
+    v.source_basis.includes("Video") || v.source_basis.includes("Chapters") || v.source_basis.includes("Transcript")
+  ).length;
+  const fullPct = Math.round((fullWatched / Math.max(1, DATA.total_videos)) * 100);
+
+  document.getElementById("statsStrip").innerHTML = `
+    <div class="stat-box">
+      <div class="stat-label">Videos Reviewed</div>
+      <div class="stat-val">${DATA.total_videos}</div>
+      <div class="stat-sub">Last ${DATA.days} days</div>
     </div>
-    <div class="kpi">
-      <div class="kpi-label mono">Must-Watch (8–10)</div>
-      <div class="kpi-row"><div class="kpi-val mono" style="color:var(--accent)">${mustWatch}</div><span class="kpi-sub mono">${mwPct}% of stream</span></div>
-      <div class="kpi-bar"><span style="width:${mwPct}%"></span></div>
+    <div class="stat-box">
+      <div class="stat-label">Top Picks</div>
+      <div class="stat-val" style="color:var(--accent);">${topCount}</div>
+      <div class="stat-sub">Practical, hands-on guides</div>
     </div>
-    <div class="kpi">
-      <div class="kpi-label mono">Avg Usefulness</div>
-      <div class="kpi-row"><div class="kpi-val mono">${avg}</div><span class="kpi-sub mono">/ 10.0 rubric</span></div>
-      <div class="kpi-bar"><span style="width:${Math.round(Number(avg) * 10)}%"></span></div>
+    <div class="stat-box">
+      <div class="stat-label">Creators Tracked</div>
+      <div class="stat-val">${DATA.channels.length}</div>
+      <div class="stat-sub">Educators & builders</div>
     </div>
-    <div class="kpi">
-      <div class="kpi-label mono">Deep Video / Chapters</div>
-      <div class="kpi-row"><div class="kpi-val mono">${deepAnalyzed}</div><span class="kpi-sub mono">${deepPct}% verified</span></div>
-      <div class="kpi-bar"><span style="width:${deepPct}%"></span></div>
+    <div class="stat-box">
+      <div class="stat-label">Watched in Full</div>
+      <div class="stat-val">${fullPct}%</div>
+      <div class="stat-sub">${fullWatched} of ${DATA.total_videos} videos</div>
     </div>
   `;
 }
 
 function renderChannels() {
   const el = document.getElementById("channelsGrid");
+  const topPickBySlug = {};
+  DATA.videos.forEach(v => {
+    if (v.score >= 9) topPickBySlug[v.channel_slug] = (topPickBySlug[v.channel_slug] || 0) + 1;
+  });
+
   const ranked = [...DATA.channels].sort((a, b) =>
     (b.channel.weighted_score ?? b.channel.avg_score) - (a.channel.weighted_score ?? a.channel.avg_score) ||
-    b.channel.must_watch_count - a.channel.must_watch_count ||
-    b.channel.avg_score - a.channel.avg_score
+    (topPickBySlug[b.channel.slug] || 0) - (topPickBySlug[a.channel.slug] || 0)
   );
-  el.innerHTML = ranked.map((block, idx) => {
-    const rank = idx + 1;
-    const rankPad = String(rank).padStart(2, "0");
+
+  el.innerHTML = ranked.map(block => {
     const c = block.channel;
-    const wScore = c.weighted_score ?? c.avg_score;
-    const chCls = wScore >= 7.7 ? "score-high" : (wScore >= 5.5 ? "score-mid" : "score-low");
+    const picks = topPickBySlug[c.slug] || 0;
     const active = state.channel === c.slug ? "active" : "";
-    const rankCls = rank <= 3 ? `rank-${rank}` : "";
-    const vidWord = c.video_count === 1 ? "vid" : "vids";
-    const mwRatio = Math.round((c.must_watch_count / Math.max(1, c.video_count)) * 100);
+    const topCls = picks >= 3 ? "top-creator" : "";
+    const vidWord = c.video_count === 1 ? "video" : "videos";
+    const pickText = picks === 1 ? "1 Top Pick" : `${picks} Top Picks`;
     return `
-      <div class="ch-card ${rankCls} ${active}" data-slug="${esc(c.slug)}" title="${esc(c.handle)} · Weighted ${wScore.toFixed(2)} (Raw avg ${c.avg_score.toFixed(2)}/10)">
+      <div class="ch-card ${topCls} ${active}" data-slug="${esc(c.slug)}">
         <div class="ch-head">
-          <span class="ch-name"><span class="ch-rank mono">${rankPad}</span><span class="ch-handle-text">${esc(c.handle)}</span></span>
-          <span class="score-badge mono ${chCls}">${wScore.toFixed(2)}</span>
+          <span class="ch-handle">${esc(c.handle)}</span>
+          <span class="ch-pick-pill">${pickText}</span>
         </div>
-        <div class="ch-meta mono">${c.video_count} ${vidWord} · ${c.must_watch_count} Must-Watch · avg ${c.avg_score.toFixed(2)}</div>
-        <div class="ch-tags mono">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</div>
-        <div class="ch-meter"><span style="width:${mwRatio}%"></span></div>
+        <div class="ch-meta">${c.video_count} recent ${vidWord}</div>
+        <div class="ch-topics">${c.top_tags.slice(0, 3).map(prettyTag).join(" · ")}</div>
       </div>
     `;
   }).join("");
@@ -822,17 +1083,17 @@ const WINDOWS = [
   ["all", "All (30d)"],
   ["today", "Today"],
   ["48h", "Last 48h"],
-  ["7d", "Last 7 Days"],
-  ["14d", "Last 14 Days"]
+  ["7d", "This Week"],
+  ["14d", "Last 2 Weeks"]
 ];
 
 function renderWindowBar() {
   const bar = document.getElementById("windowBar");
-  bar.innerHTML = `<span class="bar-label mono">Published</span>` +
+  bar.innerHTML = `<span class="bar-label">Published</span>` +
     WINDOWS.map(([key, label]) => {
       const cnt = DATA.videos.filter(v => inTimeWindow(v, key)).length;
       const active = state.window === key ? "active" : "";
-      return `<button class="pill mono ${active}" data-win="${key}">${label} (${cnt})</button>`;
+      return `<button class="pill ${active}" data-win="${key}" type="button">${label} (${cnt})</button>`;
     }).join("");
 
   bar.querySelectorAll(".pill").forEach(btn => {
@@ -849,22 +1110,22 @@ function renderTags() {
   DATA.videos.forEach(v => v.tags.forEach(t => counts[t] = (counts[t] || 0) + 1));
 
   const pBar = document.getElementById("platformBar");
-  pBar.innerHTML = `<span class="bar-label mono">Platforms</span>` +
+  pBar.innerHTML = `<span class="bar-label">AI Tools</span>` +
     PLATFORM_TAGS.filter(t => counts[t]).map(tag => {
       const active = state.tags.has(tag) ? "active" : "";
-      return `<button class="pill mono ${active}" data-tag="${esc(tag)}">#${esc(tag)} (${counts[tag]})</button>`;
+      return `<button class="pill ${active}" data-tag="${esc(tag)}" type="button">${esc(prettyTag(tag))} (${counts[tag]})</button>`;
     }).join("");
 
   const topicSorted = Object.entries(counts)
     .filter(([t]) => !PLATFORM_TAGS.includes(t))
-    .sort((a,b) => b[1] - a[1]);
+    .sort((a, b) => b[1] - a[1]);
 
   const bar = document.getElementById("tagBar");
-  bar.innerHTML = `<span class="bar-label mono">Topics</span>` +
+  bar.innerHTML = `<span class="bar-label">Topics</span>` +
     topicSorted.map(([tag, cnt]) => {
       const active = state.tags.has(tag) ? "active" : "";
-      const coralCls = tag === "sponsored-tool" ? "pill-coral" : "";
-      return `<button class="pill mono ${coralCls} ${active}" data-tag="${esc(tag)}">#${esc(tag)} (${cnt})</button>`;
+      const spCls = tag === "sponsored-tool" ? "pill-sponsored" : "";
+      return `<button class="pill ${spCls} ${active}" data-tag="${esc(tag)}" type="button">${esc(prettyTag(tag))} (${cnt})</button>`;
     }).join("");
 
   [pBar, bar].forEach(container => {
@@ -885,8 +1146,7 @@ function renderCards() {
   let list = DATA.videos.filter(v => {
     if (!inTimeWindow(v, state.window)) return false;
     if (state.channel !== "all" && v.channel_slug !== state.channel) return false;
-    if (state.verdict !== "all" && v.verdict !== state.verdict) return false;
-    if (v.score < state.minScore) return false;
+    if (state.tier !== "all" && tierFor(v).key !== state.tier) return false;
     if (state.tags.size > 0 && ![...state.tags].every(t => v.tags.includes(t))) return false;
     if (q) {
       const hay = [v.title, v.channel_handle, v.practical_summary, ...v.practical_takeaways, ...v.tools_mentioned, ...v.tags].join(" ").toLowerCase();
@@ -895,39 +1155,48 @@ function renderCards() {
     return true;
   });
 
-  if (state.sort === "score") list.sort((a,b) => b.score - a.score || b.published_at.localeCompare(a.published_at));
-  else if (state.sort === "newest") list.sort((a,b) => b.published_at.localeCompare(a.published_at));
-  else if (state.sort === "views") list.sort((a,b) => b.view_count - a.view_count);
-  else if (state.sort === "shortest") list.sort((a,b) => a.duration_seconds - b.duration_seconds);
+  if (state.sort === "picks") list.sort((a, b) => b.score - a.score || b.published_at.localeCompare(a.published_at));
+  else if (state.sort === "newest") list.sort((a, b) => b.published_at.localeCompare(a.published_at));
+  else if (state.sort === "views") list.sort((a, b) => b.view_count - a.view_count);
+  else if (state.sort === "shortest") list.sort((a, b) => a.duration_seconds - b.duration_seconds);
 
-  document.getElementById("resultsCount").textContent = `SHOWING ${list.length} OF ${DATA.total_videos} SIGNALS`;
+  document.getElementById("resultsCount").textContent = `Showing ${list.length} of ${DATA.total_videos} videos`;
 
   const grid = document.getElementById("cardsGrid");
+  if (list.length === 0) {
+    grid.innerHTML = `<div class="empty-state">No videos match these filters yet. Try clearing a topic or changing the timeframe.</div>`;
+    return;
+  }
+
   grid.innerHTML = list.map(v => {
-    const scoreCls = v.score === 10 ? "score-apex" : (v.score >= 8 ? "score-high" : (v.score >= 5 ? "score-mid" : "score-low"));
-    const r = v.rubric;
-    const isMetaOnly = v.source_basis === "Title + Resource Links";
-    const chaptersHtml = v.chapters && v.chapters.length ? `
-      <details class="chapters">
-        <summary class="mono">Chapters (${v.chapters.length})</summary>
-        <div class="chap-list">
-          ${v.chapters.map(c => `<a class="chap-link mono" href="${esc(v.url)}&t=${c.start_time}s" target="_blank" rel="noopener">${fmtTime(c.start_time)} · ${esc(c.title)}</a>`).join("")}
-        </div>
-      </details>` : "";
+    const tier = tierFor(v);
+    const isSponsored = v.tags.includes("sponsored-tool");
+    const chaps = v.chapters || [];
+    const previewChaps = chaps.slice(0, 3);
+    const chapsHtml = previewChaps.length ? `
+      <div class="chap-preview">
+        ${previewChaps.map(c => `
+          <button class="chap-btn" data-vid="${esc(v.video_id)}" data-start="${c.start_time}" type="button" title="Jump to ${fmtTime(c.start_time)} · ${esc(c.title)}">
+            <span class="chap-time">${fmtTime(c.start_time)}</span>${esc(c.title)}
+          </button>
+        `).join("")}
+      </div>` : "";
 
     return `
       <article class="card">
         <div class="card-top">
-          <a class="thumb-wrap" href="${esc(v.url)}" target="_blank" rel="noopener">
+          <button class="thumb-btn" data-vid="${esc(v.video_id)}" data-start="0" type="button" aria-label="Play ${esc(v.title)}">
             <img class="thumb" src="${esc(v.thumbnail)}" alt="" loading="lazy" />
-            <span class="dur-pill mono">${fmtTime(v.duration_seconds)}</span>
-          </a>
-          <div style="flex:1;min-width:0;">
-            <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
-              <h3 class="card-title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
-              <span class="score-badge mono ${scoreCls}">${v.score}/10</span>
+            <span class="thumb-play">▶ Play</span>
+            <span class="thumb-dur mono">${fmtTime(v.duration_seconds)}</span>
+          </button>
+          <div class="card-head-right">
+            <div class="badge-row">
+              <span class="tier-badge ${tier.cls}">${tier.label}</span>
+              ${isSponsored ? '<span class="tier-badge tier-sponsored">Sponsored</span>' : ''}
             </div>
-            <div class="card-meta mono">
+            <h3 class="card-title"><button data-vid="${esc(v.video_id)}" data-start="0" type="button">${esc(v.title)}</button></h3>
+            <div class="card-meta">
               <strong>${esc(v.channel_handle)}</strong>
               <span>· ${esc(v.upload_date)}</span>
               <span>· ${fmtViews(v.view_count)} views</span>
@@ -935,25 +1204,32 @@ function renderCards() {
           </div>
         </div>
         <div class="card-body">
-          <div class="rubric-bar mono">
-            <span class="rubric-metric">ACT ${pipsHtml(r.actionability, 3)} ${r.actionability}/3</span>
-            <span class="rubric-metric">SIG ${pipsHtml(r.signal, 3)} ${r.signal}/3</span>
-            <span class="rubric-metric">DEMO ${pipsHtml(r.demo_proof, 2)} ${r.demo_proof}/2</span>
-            <span class="rubric-metric">SHELF ${pipsHtml(r.shelf_life, 2)} ${r.shelf_life}/2</span>
-            <span class="basis-tag ${isMetaOnly ? 'basis-meta' : ''}">${esc(v.source_basis)}</span>
-          </div>
           <p class="summary">${esc(v.practical_summary)}</p>
           <ul class="takeaways">
             ${v.practical_takeaways.map(t => `<li>${esc(t)}</li>`).join("")}
           </ul>
           <div class="tag-row">
-            ${v.tags.map(t => `<span class="tag mono ${t === 'sponsored-tool' ? 'tag-sponsored' : ''}" data-tag="${esc(t)}">#${esc(t)}</span>`).join("")}
+            ${v.tags.filter(t => t !== "sponsored-tool").map(t => `<span class="tag" data-tag="${esc(t)}">${esc(prettyTag(t))}</span>`).join("")}
           </div>
-          ${chaptersHtml}
+          <div class="card-actions">
+            <div class="card-action-row">
+              <button class="watch-inline-btn" data-vid="${esc(v.video_id)}" data-start="0" type="button">
+                ▶ Watch Here${chaps.length ? ` (${chaps.length} chapters)` : ''}
+              </button>
+              <a class="yt-ext-link" href="${esc(v.url)}" target="_blank" rel="noopener">Open on YouTube ↗</a>
+            </div>
+            ${chapsHtml}
+          </div>
         </div>
       </article>
     `;
   }).join("");
+
+  grid.querySelectorAll("[data-vid]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      openPlayer(btn.dataset.vid, Number(btn.dataset.start || 0));
+    });
+  });
 
   grid.querySelectorAll(".tag").forEach(el => {
     el.addEventListener("click", () => {
@@ -966,42 +1242,87 @@ function renderCards() {
   });
 }
 
+// Tier tabs
+document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    state.tier = btn.dataset.tier;
+    document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderCards();
+  });
+});
+
+// Controls
 const searchEl = document.getElementById("searchInput");
 searchEl.addEventListener("input", e => { state.search = e.target.value; renderCards(); });
-document.getElementById("verdictSelect").addEventListener("change", e => { state.verdict = e.target.value; renderCards(); });
 document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderCards(); });
-document.getElementById("minScoreRange").addEventListener("input", e => {
-  state.minScore = Number(e.target.value);
-  document.getElementById("minScoreVal").textContent = e.target.value;
-  renderCards();
-});
 document.getElementById("resetBtn").addEventListener("click", () => {
-  state.channel = "all"; state.tags.clear(); state.search = ""; state.verdict = "all"; state.minScore = 1; state.sort = "score"; state.window = "all";
+  state.channel = "all"; state.tags.clear(); state.search = ""; state.tier = "all"; state.sort = "picks"; state.window = "all";
   searchEl.value = "";
-  document.getElementById("verdictSelect").value = "all";
-  document.getElementById("sortSelect").value = "score";
-  document.getElementById("minScoreRange").value = "1";
-  document.getElementById("minScoreVal").textContent = "1";
+  document.getElementById("sortSelect").value = "picks";
+  document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.tier === "all");
+  });
   renderChannels(); renderWindowBar(); renderTags(); renderCards();
 });
-document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));
+
+// Theme toggle (Warm Paper Editorial vs Charcoal & Gold)
+const themeBtn = document.getElementById("themeBtn");
+function applyTheme(isDark) {
+  document.body.classList.toggle("dark", isDark);
+  themeBtn.textContent = isDark ? "Warm Paper" : "Charcoal Dark";
+}
+const savedTheme = localStorage.getItem("dailycut-theme") === "dark";
+applyTheme(savedTheme);
+themeBtn.addEventListener("click", () => {
+  const nextDark = !document.body.classList.contains("dark");
+  localStorage.setItem("dailycut-theme", nextDark ? "dark" : "light");
+  applyTheme(nextDark);
+});
+
+// Creators carousel arrows
 document.getElementById("chPrev").addEventListener("click", () => {
-  document.getElementById("channelsGrid").scrollBy({ left: -480, behavior: "smooth" });
+  document.getElementById("channelsGrid").scrollBy({ left: -500, behavior: "smooth" });
 });
 document.getElementById("chNext").addEventListener("click", () => {
-  document.getElementById("channelsGrid").scrollBy({ left: 480, behavior: "smooth" });
+  document.getElementById("channelsGrid").scrollBy({ left: 500, behavior: "smooth" });
 });
-document.addEventListener("keydown", e => {
-  if (e.key === "/" && document.activeElement !== searchEl && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
-    e.preventDefault();
-    searchEl.focus();
-  } else if (e.key === "Escape" && document.activeElement === searchEl) {
-    if (searchEl.value) { searchEl.value = ""; state.search = ""; renderCards(); }
-    searchEl.blur();
+
+// Spotlight / CTA player hooks
+document.getElementById("heroWatchBtn").addEventListener("click", () => {
+  if (spotlightVideo) openPlayer(spotlightVideo.video_id, 0);
+});
+document.getElementById("openSpotlightBtn").addEventListener("click", () => {
+  if (spotlightVideo) {
+    const startSec = spotlightVideo.chapters && spotlightVideo.chapters.length > 1
+      ? spotlightVideo.chapters[1].start_time : 0;
+    openPlayer(spotlightVideo.video_id, startSec);
   }
 });
 
-renderHeader();
+// Modal close events
+document.getElementById("modalCloseBtn").addEventListener("click", closePlayer);
+document.getElementById("playerModal").addEventListener("click", e => {
+  if (e.target.id === "playerModal") closePlayer();
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") {
+    if (document.getElementById("playerModal").classList.contains("open")) {
+      closePlayer();
+      return;
+    }
+    if (document.activeElement === searchEl) {
+      if (searchEl.value) { searchEl.value = ""; state.search = ""; renderCards(); }
+      searchEl.blur();
+    }
+  } else if (e.key === "/" && document.activeElement !== searchEl && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
+    e.preventDefault();
+    searchEl.focus();
+  }
+});
+
+renderHeroAndStats();
 renderChannels();
 renderWindowBar();
 renderTags();
