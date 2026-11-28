@@ -192,9 +192,9 @@
     .pulse-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--accent); animation: radarPulse 2.2s infinite; }
 
     .hero h1 {
-      margin: 22px auto 18px; max-width: 920px;
-      font-size: clamp(2.4rem, 5.4vw, 4.35rem); font-weight: 600;
-      line-height: 1.04; letter-spacing: -0.04em;
+      margin: 22px auto 18px; max-width: 1020px;
+      font-size: clamp(2.25rem, 4.7vw, 3.85rem); font-weight: 600;
+      line-height: 1.06; letter-spacing: -0.04em;
       background: linear-gradient(180deg, var(--text) 40%, rgba(255, 255, 255, 0.62) 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
     }
@@ -220,7 +220,7 @@
 
     /* 3D Perspective Showcase Frame + Floating Glass Layers (21st.dev @themeocean) */
     .stage {
-      position: relative; margin: 54px auto 0; max-width: 980px;
+      position: relative; margin: 78px auto 34px; max-width: 980px;
       perspective: 1200px;
     }
     .stage-3d {
@@ -271,9 +271,10 @@
       background: var(--dock-bg); backdrop-filter: blur(16px);
       border: 1px solid var(--accent-border); box-shadow: var(--card-shadow);
       text-align: left; animation: floatCard 4.2s ease-in-out infinite;
+      pointer-events: none;
     }
-    .float-tr { right: -18px; top: -22px; max-width: 245px; }
-    .float-bl { left: -18px; bottom: -20px; max-width: 240px; animation-delay: 1.6s; }
+    .float-tr { right: -10px; top: -68px; max-width: 245px; }
+    .float-bl { left: -10px; bottom: -64px; max-width: 250px; animation-delay: 1.6s; }
     @media (max-width: 960px) { .float-layer { display: none; } }
 
     /* Source Channel Ticker Strip (Basedash) */
