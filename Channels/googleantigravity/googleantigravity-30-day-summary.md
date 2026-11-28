@@ -1,6 +1,6 @@
 # @googleantigravity (Google Antigravity) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 6 *(skipped 3 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.5 / 10 | **Must-Watch (8–10):** 3
 - **Top Tags:** `#gemini`, `#antigravity`, `#ai-agents`, `#mcp-and-tools`, `#automation`
@@ -22,7 +22,7 @@
 
 ## [Google Antigravity, Redesigned](https://www.youtube.com/watch?v=jYWQtG8BBSY)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 212,089 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 212,120 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Google Antigravity introduced a redesigned interface optimized for orchestrating multiple AI agents in parallel, featuring enhanced composer controls, live browser monitoring, and side-question threads.
@@ -35,7 +35,7 @@
 
 ## [Bug Triage with Gemini 4 Hydrogen and Gemini 4 Carbon](https://www.youtube.com/watch?v=3tacaSEZM9M)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 1m 51s · **Views:** 30,299 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 1m 51s · **Views:** 30,279 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Demonstrates a dual-agent open-source maintenance workflow using Google Antigravity, where specialized Gemini models automatically triage GitHub issues and execute pull requests.
@@ -48,7 +48,7 @@
 
 ## [Voice mode in Google Antigravity](https://www.youtube.com/watch?v=9Y-bOQkXh-I)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-06 · **Duration:** 3m 11s · **Views:** 24,443 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-06 · **Duration:** 3m 11s · **Views:** 24,449 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** Google Antigravity introduces Voice Mode powered by Gemini Live, enabling developers to prompt code changes, approve terminal execution permissions, and steer development hands-free using voice.
@@ -74,7 +74,7 @@
 
 ## [New Updates in Google Antigravity | Episode 9](https://www.youtube.com/watch?v=UO2mTQMlB-8)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-02 · **Duration:** 4m 50s · **Views:** 40,739 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-02 · **Duration:** 4m 50s · **Views:** 40,740 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#automation`
 
 **Practical Summary:** Google Antigravity Episode 9 highlights major platform updates powered by Gemini 4 Argon, including direct sub-agent messaging, CLI auto-approval modes, an expanded MCP marketplace, and SDK auto-policy controls.

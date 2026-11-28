@@ -1,6 +1,6 @@
 # @nicksaraev (Nick Saraev) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 19 *(skipped 1 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.05 / 10 | **Must-Watch (8–10):** 8
 - **Top Tags:** `#claude`, `#app-and-web-building`, `#automation`, `#ai-news`, `#ai-business`
@@ -9,7 +9,7 @@
 
 ## [This NEW Claude Update Literally Changed Everything](https://www.youtube.com/watch?v=F7QcpCl0Lg4)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 6m 28s · **Views:** 202,339 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 6m 28s · **Views:** 202,604 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building` `#automation`
 
 **Practical Summary:** Walks through Claude Artifacts becoming installable desktop apps, demonstrating Linnet image editor, Sift folder automation, a 3D office planner, permission levels, and what native AI desktop apps mean for lightweight SaaS.
@@ -24,7 +24,7 @@
 
 ## [The CIA Hack Was a Test Run.. You're Next.](https://www.youtube.com/watch?v=pdRDp3iULGk)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 7m 30s · **Views:** 83,716 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 7m 30s · **Views:** 83,747 · **Basis:** Chapters + Description  
 **Tags:** `#ai-news` `#ai-agents`
 
 **Practical Summary:** Analysis of recent high-profile AI-assisted security breaches and what shrinking open-internet trust means for agent permissions and personal/business opsec.
@@ -93,7 +93,7 @@
 
 ## [The Highest-Paying Careers for The Next 2+ Years](https://www.youtube.com/watch?v=Pyl5yyT7h-g)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-14 · **Duration:** 38m 24s · **Views:** 413,455 · **Basis:** Chapters + Description  
+**Date:** 2026-11-14 · **Duration:** 38m 24s · **Views:** 413,698 · **Basis:** Chapters + Description  
 **Tags:** `#ai-business` `#skills-and-prompts`
 
 **Practical Summary:** 38-minute breakdown of 6 high-leverage AI-era career paths (starting with Forward Deployed Engineer) built around four economic shifts as agents run longer autonomously.
@@ -121,7 +121,7 @@
 
 ## [I Threw $1000 at Fable 5.2 to Build The Coolest Demos Possible](https://www.youtube.com/watch?v=wpFw66kKixU)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-11 · **Duration:** 16m 14s · **Views:** 183,735 · **Basis:** Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 16m 14s · **Views:** 183,796 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#creative-media` `#model-benchmarks`
 
 **Practical Summary:** 16-minute showcase spending $1,000 in Claude Fable 5.2 across 15 interactive 3D/game/lighting demos (pinball, soft baked lighting, shooters), sharing the prompt patterns and real API costs.
@@ -149,7 +149,7 @@
 
 ## [Anthropic has just DROPPED A NUKE! (Fable 5.2)](https://www.youtube.com/watch?v=foCBPrpbO68)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 8m 30s · **Views:** 431,163 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 8m 30s · **Views:** 431,180 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 8.5-minute launch-day test of Claude Fable 5.2 covering benchmark gains, live websites, particle simulations, nested virtual computers, and knowledge-work suitability.
@@ -163,7 +163,7 @@
 
 ## [13 AI Hacks That Will Actually Improve Your Life](https://www.youtube.com/watch?v=yMKHtJpgZzc)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 10m 47s · **Views:** 281,537 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 10m 47s · **Views:** 281,580 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** 11-minute rapid-fire walkthrough of 13 practical personal workflows using Claude Code and voice/calling agents—such as calling your ISP to negotiate bills, diagnosing/speeding up your PC, and automating data-broker opt-outs.
@@ -177,7 +177,7 @@
 
 ## [How The #1 AI Engineer in The World Actually Uses AI](https://www.youtube.com/watch?v=3wCkFtIz88g)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-05 · **Duration:** 5m 23s · **Views:** 891,686 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 5m 23s · **Views:** 891,959 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-code`
 
 **Practical Summary:** 5-minute distillation of Andrej Karpathy's real daily AI habits: short plain-English prompts, screenshots over long text explanations, custom personal model tests, cheap filters before Sonnet subagents, and sharing raw data rather than rigid apps.
@@ -191,7 +191,7 @@
 
 ## [33 Life-Changing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-02 · **Duration:** 14m 26s · **Views:** 1,697,920 · **Basis:** Chapters + Description  
+**Date:** 2026-11-02 · **Duration:** 14m 26s · **Views:** 1,698,430 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#app-and-web-building`
 
 **Practical Summary:** 14.5-minute showcase of 33 concrete Claude Code & Claude projects across home hardware, personal finance, and creative utilities—removing smart-TV ads, fixing routers, repurposing old iPads, canceling subscriptions, and translating kids' games (free prompt pack).
@@ -205,7 +205,7 @@
 
 ## [THE world's shortest Claude Code course (5 mins)](https://www.youtube.com/watch?v=8c6JZ18W0Bo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-01 · **Duration:** 4m 50s · **Views:** 567,978 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-01 · **Duration:** 4m 50s · **Views:** 568,140 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#claude-workspace` `#ai-agents` `#skills-and-prompts`
 
 **Practical Summary:** A rapid 5-minute setup guide for using the Claude desktop app and Claude Code features to build apps and automate workflows. It demonstrates folder configuration, permission modes, context memory via CLAUDE.md, custom SKILL.md creation, and parallel execution with sub-agents.
@@ -260,7 +260,7 @@
 
 ## [How I'd Make $12,373/Mo as an AI Consultant in 2027 (Course)](https://www.youtube.com/watch?v=25KVZUg56_s)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-10-29 · **Duration:** 28m 24s · **Views:** 183,805 · **Basis:** Chapters + Description  
+**Date:** 2026-10-29 · **Duration:** 28m 24s · **Views:** 183,836 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** 28-minute complete AI consulting blueprint covering Nick's 6-step delivery method: bottleneck discovery, the RACE framework, goal factoring, building and deploying routines, iterating with evals, and weekly team syncs.

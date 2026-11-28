@@ -1,6 +1,6 @@
 # @wearenocode (Christian Peverelli) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 13 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.92 / 10 | **Must-Watch (8–10):** 11
 - **Top Tags:** `#claude`, `#claude-code`, `#automation`, `#ai-agents`, `#app-and-web-building`
@@ -9,7 +9,7 @@
 
 ## [Anthropic Just Killed AI Agents - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=fBSI3HLoxWc)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-28 · **Duration:** 7m 39s · **Views:** 6,408 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-28 · **Duration:** 7m 39s · **Views:** 7,801 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#grok` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn Anthropic's 'Agent Skills' framework, which shifts from building specialized agents to creating modular instruction folders (skills) that a single general-purpose agent can execute across different tools.
@@ -22,7 +22,7 @@
 
 ## [Make ChatGPT & Claude Promote YOU for FREE (AEO + SEO)](https://www.youtube.com/watch?v=gwDGb9z_nHA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-27 · **Duration:** 12m 38s · **Views:** 2,412 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-27 · **Duration:** 12m 38s · **Views:** 2,442 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#claude-code` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn a 5-step workflow to optimize your business for AI search engines like ChatGPT and Claude using the Semrush MCP and Claude. The process covers technical accessibility, brand consistency, and targeting high-intent buyer questions to increase your AI visibility score.
@@ -35,7 +35,7 @@
 
 ## [Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=0A3OMo4radM)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-26 · **Duration:** 6m 06s · **Views:** 556,359 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-26 · **Duration:** 6m 06s · **Views:** 558,831 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#app-and-web-building` `#ai-business`
 
 **Practical Summary:** Learn how to turn Claude Artifacts into standalone desktop apps for Mac and Windows using a single prompt. The video explores the shift from generic SaaS to custom-tailored micro-apps for specific business workflows.
@@ -48,7 +48,7 @@
 
 ## [Claude Code Just Dropped Code Mode (HOLY SH*T)](https://www.youtube.com/watch?v=_nmeHCVkgzM)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 6m 29s · **Views:** 64,116 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-25 · **Duration:** 6m 29s · **Views:** 64,240 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** Enable Claude Code's 'Code Mode' to allow the AI to write and execute JavaScript for chaining tool calls, significantly reducing token costs and increasing accuracy for large-scale tasks.
@@ -61,7 +61,7 @@
 
 ## [Claude Ship JUST Dropped - Is this the END for Programmers?](https://www.youtube.com/watch?v=ahd8i70p5Hw)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 7m 28s · **Views:** 390,312 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-24 · **Duration:** 7m 28s · **Views:** 390,371 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Anthropic's 'Claude Ship' automates the software delivery pipeline using three specialized agents—Code Review, PR Steward, and Claude Approvals—to review, fix, and approve code changes based on team-defined policies.
@@ -116,7 +116,7 @@
 
 ## [I Asked Fable 5.2 to Build the Same App at Every Effort Level](https://www.youtube.com/watch?v=IjHdgHDYCvI)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 15m 58s · **Views:** 206,136 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 15m 58s · **Views:** 206,188 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** A side-by-side benchmark of Claude Fable 5.2's six effort levels (Low to Ultracode) by building the same 3D open-world game, comparing build time, token usage, and output quality.
@@ -129,7 +129,7 @@
 
 ## [Claude Just Dropped The World’s Most Powerful AI](https://www.youtube.com/watch?v=gkuiSAR_DDw)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 8m 56s · **Views:** 129,438 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-10 · **Duration:** 8m 56s · **Views:** 129,454 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** This video evaluates Anthropic's Claude Fable 5.2 and Mythos 5.2 models, highlighting their 30% speed increase and ability to complete 41% of end-to-end freelance tasks. It features a side-by-side landing page build comparison and outlines three business strategies for monetizing high-competency AI agents.
@@ -155,7 +155,7 @@
 
 ## [Give Me 10 Minutes and I'll Make Your Claude 100X Better](https://www.youtube.com/watch?v=izSnNPynvps)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-06 · **Duration:** 9m 37s · **Views:** 442,494 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-06 · **Duration:** 9m 37s · **Views:** 442,595 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-code` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** This video outlines a shift from complex, scaffolded prompting to a more conversational approach with Claude, emphasizing the use of effort levels and self-verification lists. It also introduces custom 'mods' to manage token usage and credit efficiency by monitoring context windows and chat 'warmth.'

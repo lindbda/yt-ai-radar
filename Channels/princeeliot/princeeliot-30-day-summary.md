@@ -1,6 +1,6 @@
 # @princeeliot (Eliot Prince) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.12 / 10 | **Must-Watch (8–10):** 5
 - **Top Tags:** `#ai-business`, `#claude`, `#claude-workspace`, `#skills-and-prompts`, `#ai-agents`
@@ -9,7 +9,7 @@
 
 ## [Unfortunately, ChatGPT Is About to Change Forever...](https://www.youtube.com/watch?v=pIxS1JSlJLE)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 3,072 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 3,095 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#ai-business` `#mcp-and-tools`
 
 **Practical Summary:** Urgent migration playbook ahead of OpenAI's December 11 Custom GPT retirement: live test of what breaks when using OpenAI's auto-migrate button, how to preserve client share links via Chat Thing, and how Eliot replaced his own public GPT.
@@ -35,7 +35,7 @@
 
 ## [26 Ways to Use Claude So Well It's Almost Unfair](https://www.youtube.com/watch?v=jdvr1k3st78)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 27,237 · **Basis:** Chapters + Description  
+**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 27,265 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#ai-business` `#claude-workspace`
 
 **Practical Summary:** 24-minute showcase of 26 real everyday and small-business jobs handed to Claude (with a free 26-prompt pack)—from auditing forgotten subscriptions and selling drawer items from photos to podcast booking outreach and convening an AI board of advisors.

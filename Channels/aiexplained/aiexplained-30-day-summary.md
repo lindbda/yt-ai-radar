@@ -1,6 +1,6 @@
 # @aiexplained-official (AI Explained) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 3 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.33 / 10 | **Must-Watch (8–10):** 2
 - **Top Tags:** `#claude`, `#gemini`, `#model-benchmarks`, `#chatgpt`, `#ai-news`
@@ -23,7 +23,7 @@
 
 ## [Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)](https://www.youtube.com/watch?v=583ThJIqQ7k)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 252,430 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 31m 41s · **Views:** 252,444 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 32-minute deep dive reading the 264-page Fable 5.2 system card and 30-page METR RSI report alongside hundreds of custom tests on Fable 5.2 and Gemini 4 Carbon—covering SimpleBench saturation, common-sense blind spots, and eval awareness.

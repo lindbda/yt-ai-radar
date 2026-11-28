@@ -1,6 +1,6 @@
 # @RoboNuggets (Jay E | RoboNuggets) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-27 (30 days)
+- **Window:** 2026-10-29 to 2026-11-28 (30 days)
 - **Videos Analyzed:** 9 *(skipped 12 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.11 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#claude`, `#claude-code`, `#ai-agents`, `#skills-and-prompts`, `#claude-workspace`
@@ -9,7 +9,7 @@
 
 ## [Build your FIRST AI Agent with Claude (in 5 mins)](https://www.youtube.com/watch?v=7cX9Jqgi7_I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 69,096 · **Basis:** Transcript + Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 69,344 · **Basis:** Transcript + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Step-by-step non-technical walkthrough for turning Claude Desktop's Code tab into a persistent to-do agent: create a dedicated home folder, pick Opus 5.5 at medium effort with Auto mode, build a CLAUDE.md memory file by voice-interviewing Claude (Ctrl+D), connect task apps or build an installable Artifact to-do app, enable Remote Control from your phone, schedule routine runs, and convert repeated sessions into reusable Skills.
@@ -25,7 +25,7 @@
 
 ## [Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins)](https://www.youtube.com/watch?v=nT_oMAIZ3P4)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 108,542 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 108,601 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts`
 
 **Practical Summary:** Distills Anthropic's updated Claude Code best practices (from Lydia Hallie's engineering talk) into five operational habits: steering the model, knowing when to auto-approve vs. deny risky actions, verifying outputs systematically, and structuring fresh sessions.
@@ -40,7 +40,7 @@
 
 ## [Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://www.youtube.com/watch?v=IMSYKloMFrE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 922,118 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 923,190 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#ai-agents`
 
 **Practical Summary:** Explains why Anthropic's internal engineers shifted from building brittle custom agent harnesses to modular Claude Skills, walking through a 7-level maturity ladder (Level 0 manual skills, Skill Creator, Skillify, screen-recording-to-skill, higher-order skills, borrowed skills, and smarter-model adaptation).
@@ -55,7 +55,7 @@
 
 ## [Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins)](https://www.youtube.com/watch?v=OMfU5iq8Eik)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 876,586 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 877,225 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** Hands-on walkthrough of 7 new Claude workspace capabilities—Meets, Whiteboards, Sheets, Data, Interactive Connectors, Themes, and Advisor—showing practical prompts to run spreadsheets, visual strategy boards, and connected workflows directly inside Claude.
@@ -70,7 +70,7 @@
 
 ## [Anthropic Just Shipped Claude's BIGGEST Harness Change Yet (Code Mode)](https://www.youtube.com/watch?v=Qf0EzOEall8)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 121,380 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 121,390 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#model-benchmarks`
 
 **Practical Summary:** Breaks down Claude Code's new 'Code Mode' harness (where the model writes compact code to batch tool calls instead of invoking tools one-by-one), compares it to Cloudflare's Code Mode, shows how to toggle it on, and shares A/B test results alongside Anthropic, Datadog, and Browser Use findings.
@@ -100,7 +100,7 @@
 
 ## [Anthropic Just Launched Claude DASHBOARDS (Master it in 14 mins)](https://www.youtube.com/watch?v=9RPUZLJ4v7Q)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-05 · **Duration:** 14m 48s · **Views:** 169,244 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 14m 48s · **Views:** 169,259 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building`
 
 **Practical Summary:** 14-minute practical guide to Claude Dashboards organized around 5 core pillars for turning business files, metrics, and workflows into live interactive dashboards inside Claude.
@@ -115,7 +115,7 @@
 
 ## [The ONLY Grok Bot Tutorial You'll Ever Need (ALL 38 Features Explained Simply)](https://www.youtube.com/watch?v=nIgKOAe3dxs)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-04 · **Duration:** 28m 17s · **Views:** 215,162 · **Basis:** Chapters + Description  
+**Date:** 2026-11-04 · **Duration:** 28m 17s · **Views:** 215,247 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#grok` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Comprehensive 28-minute reference covering 38 practical Grok Bot features—memory import, sub-bot hiring, inbox-first workflows, voice memo replies, reusable skills, event triggers, passive routines, PC/1Password/X/phone-call integrations, Claude Code bridge, and backlog management.
