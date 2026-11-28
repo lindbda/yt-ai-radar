@@ -33,7 +33,7 @@ PLATFORM_RULES = [
 
 
 def normalize_tags(raw_tags: list[str], title: str, summary: str, tools: list[str]) -> list[str]:
-    """Attach clean AI platform tags (#claude, #chatgpt, #gemini, #grok) and normalized topic tags."""
+    """Attach clean AI platform tags (#claude, #chatgpt, #gemini, #antigravity, #grok) and normalized topic tags."""
     haystack = " ".join([title, summary, " ".join(tools), " ".join(raw_tags)])
     platforms = [name for name, pat in PLATFORM_RULES if pat.search(haystack)]
     remap = {"chatgpt-openai": "chatgpt", "google-gemini": "gemini"}
@@ -256,191 +256,375 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YT-AI Radar — 30-Day Practical AI Video Dashboard</title>
+  <title>YT-AI Radar — Practical AI Video Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b0f17;
-      --surface: #121826;
-      --surface-2: #192235;
-      --border: #25314a;
-      --text: #e8eefc;
-      --muted: #98a6c4;
-      --accent: #60a5fa;
-      --accent-2: #a78bfa;
-      --good: #34d399;
-      --mid: #fbbf24;
-      --low: #94a3b8;
-      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      --bg: #000a06;
+      --surface: #0a1a14;
+      --surface-2: #10241c;
+      --surface-3: #161818;
+      --border: #183328;
+      --border-strong: #275240;
+      --text: #ffffff;
+      --text-soft: #d9d9d9;
+      --muted: #828282;
+      --accent: #7affb4;
+      --accent-dim: rgba(122, 255, 180, 0.13);
+      --accent-border: rgba(122, 255, 180, 0.36);
+      --accent-ink: #001a10;
+      --coral: #ff6363;
+      --coral-dim: rgba(255, 99, 99, 0.13);
+      --coral-border: rgba(255, 99, 99, 0.38);
+      --amber: #fbbf24;
+      --amber-dim: rgba(251, 191, 36, 0.14);
+      --amber-border: rgba(251, 191, 36, 0.38);
+      --slate: #94a3b8;
+      --slate-dim: rgba(148, 163, 184, 0.14);
+      --slate-border: rgba(148, 163, 184, 0.32);
+      --dock-bg: rgba(10, 26, 20, 0.84);
+      --keycap-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+      --card-shadow: 0 0 0 1px rgba(122, 255, 180, 0.05) inset, 0 14px 34px rgba(0, 0, 0, 0.48);
+      --bloom: radial-gradient(ellipse 80% 420px at 50% -40px, rgba(16, 94, 66, 0.42) 0%, rgba(10, 58, 43, 0.18) 45%, rgba(0, 10, 6, 0) 78%);
     }
     body.light {
-      --bg: #f4f6fb;
+      --bg: #f4f5f4;
       --surface: #ffffff;
-      --surface-2: #eef2fa;
-      --border: #d7dfef;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #2563eb;
-      --accent-2: #7c3aed;
-      --good: #059669;
-      --mid: #d97706;
-      --low: #64748b;
-      --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --surface-2: #edf2ef;
+      --surface-3: #e4ece7;
+      --border: #d8e2dc;
+      --border-strong: #9cc4b0;
+      --text: #18181b;
+      --text-soft: #3f3f46;
+      --muted: #52525b;
+      --accent: #059669;
+      --accent-dim: rgba(5, 150, 105, 0.11);
+      --accent-border: rgba(5, 150, 105, 0.35);
+      --accent-ink: #ffffff;
+      --coral: #dc2626;
+      --coral-dim: rgba(220, 38, 38, 0.09);
+      --coral-border: rgba(220, 38, 38, 0.3);
+      --amber: #d97706;
+      --amber-dim: rgba(217, 119, 6, 0.11);
+      --amber-border: rgba(217, 119, 6, 0.32);
+      --slate: #64748b;
+      --slate-dim: rgba(100, 116, 139, 0.1);
+      --slate-border: rgba(100, 116, 139, 0.28);
+      --dock-bg: rgba(255, 255, 255, 0.88);
+      --keycap-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 0 0 1px rgba(24, 24, 27, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+      --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 10px 24px rgba(15, 23, 42, 0.05);
+      --bloom: radial-gradient(ellipse 80% 340px at 50% -40px, rgba(16, 185, 129, 0.12) 0%, rgba(236, 253, 245, 0) 75%);
     }
+
     * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
     body {
       margin: 0;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bloom);
+      background-repeat: no-repeat;
       color: var(--text);
       line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 1360px; margin: 0 auto; padding: 24px 20px 60px; }
+    .mono {
+      font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container { max-width: 1360px; margin: 0 auto; padding: 28px 20px 64px; }
+
+    /* Hero Command Header */
     header {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
-      margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;
+      margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
     }
-    h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
-    .subtitle { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.09em;
+      color: var(--accent); margin-bottom: 8px;
+    }
+    .radar-dot {
+      width: 8px; height: 8px; border-radius: 999px; background: var(--accent);
+      box-shadow: 0 0 0 0 var(--accent-border);
+      animation: radarPulse 2.4s infinite;
+    }
+    @keyframes radarPulse {
+      0% { box-shadow: 0 0 0 0 rgba(122, 255, 180, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(122, 255, 180, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(122, 255, 180, 0); }
+    }
+    h1 {
+      margin: 0; font-size: clamp(1.65rem, 2.8vw, 2.25rem); font-weight: 600;
+      letter-spacing: -0.035em; line-height: 1.1;
+    }
+    .subtitle { color: var(--muted); font-size: 0.88rem; margin-top: 8px; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    /* Raycast Tactile Keycap Buttons */
     .btn {
+      display: inline-flex; align-items: center; gap: 6px;
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      padding: 8px 14px; border-radius: 10px; cursor: pointer; font-size: 0.86rem; font-weight: 600;
+      padding: 8px 13px; border-radius: 8px; cursor: pointer;
+      font-family: inherit; font-size: 0.82rem; font-weight: 500;
+      box-shadow: var(--keycap-shadow); transition: border-color .15s, transform .12s, color .15s;
     }
-    .btn:hover { border-color: var(--accent); }
+    .btn:hover { border-color: var(--accent-border); transform: translateY(-1px); }
+    .btn-coral:hover { border-color: var(--coral-border); color: var(--coral); }
+    .btn-mint {
+      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+      font-weight: 600;
+    }
+    .btn-mint:hover { opacity: 0.92; border-color: var(--accent); }
+
+    /* Telemetry KPI Strip */
     .kpis {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
-      margin-bottom: 22px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px;
+      margin-bottom: 26px;
     }
     .kpi {
       background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px 16px; box-shadow: var(--shadow);
+      padding: 15px 17px; box-shadow: var(--card-shadow); position: relative; overflow: hidden;
     }
-    .kpi-label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
-    .kpi-val { font-size: 1.55rem; font-weight: 700; margin-top: 4px; }
-    .channels-section-head {
-      display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px;
+    .kpi-label {
+      color: var(--muted); font-size: 0.7rem; text-transform: uppercase;
+      letter-spacing: 0.08em; font-weight: 500;
     }
-    .channels-section-head h2 { margin: 0; font-size: 1rem; letter-spacing: 0.02em; }
-    .channels-section-head span { font-size: 0.8rem; color: var(--muted); }
+    .kpi-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 6px; }
+    .kpi-val { font-size: 1.65rem; font-weight: 600; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 0.75rem; color: var(--muted); }
+    .kpi-bar {
+      height: 3px; width: 100%; background: var(--surface-2); border-radius: 999px;
+      margin-top: 10px; overflow: hidden;
+    }
+    .kpi-bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+
+    /* Top Channels Leaderboard */
+    .section-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+      gap: 8px; margin-bottom: 12px;
+    }
+    .section-head h2 {
+      margin: 0; font-size: 0.96rem; font-weight: 600; letter-spacing: -0.01em;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .section-head span { font-size: 0.78rem; color: var(--muted); }
     .channels-grid {
       display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 10px;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
     .ch-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-      padding: 12px 14px; cursor: pointer; transition: border-color .15s, transform .15s;
-      position: relative; min-width: 0; overflow: hidden;
+      padding: 12px 14px 14px; cursor: pointer; position: relative; overflow: hidden; min-width: 0;
+      box-shadow: var(--card-shadow);
+      transition: border-color .15s, transform .15s, background-color .15s;
     }
-    .ch-card:hover { border-color: var(--accent); transform: translateY(-1px); }
-    .ch-card.active { border-color: var(--accent); background: var(--surface-2); }
-    .ch-card.rank-1 { border-color: rgba(251, 191, 36, 0.55); }
+    .ch-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .ch-card.active {
+      border-color: var(--accent); background: var(--surface-2);
+      box-shadow: 0 0 0 1px var(--accent-border), 0 12px 26px rgba(0, 0, 0, 0.35);
+    }
+    .ch-card.rank-1 { border-color: var(--amber-border); }
     .ch-head {
       display: flex; justify-content: space-between; align-items: center; gap: 8px;
-      font-weight: 700; font-size: 0.92rem; min-width: 0;
+      font-weight: 600; font-size: 0.9rem; min-width: 0;
     }
-    .ch-name {
-      display: flex; align-items: center; min-width: 0; flex: 1;
-    }
-    .ch-handle-text {
-      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
-    }
+    .ch-name { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; }
+    .ch-handle-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .ch-rank {
-      display: inline-flex; align-items: center; justify-content: center;
-      font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+      font-size: 0.68rem; font-weight: 600; padding: 2px 6px; border-radius: 6px;
       background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
-      margin-right: 4px;
     }
-    .rank-1 .ch-rank { background: rgba(251, 191, 36, 0.2); color: #fbbf24; border-color: rgba(251, 191, 36, 0.5); }
-    .rank-2 .ch-rank { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; border-color: rgba(148, 163, 184, 0.5); }
-    .rank-3 .ch-rank { background: rgba(217, 119, 6, 0.2); color: #f59e0b; border-color: rgba(217, 119, 6, 0.5); }
-    .ch-meta { color: var(--muted); font-size: 0.8rem; margin-top: 4px; }
+    .rank-1 .ch-rank { background: var(--amber-dim); color: var(--amber); border-color: var(--amber-border); }
+    .rank-2 .ch-rank { background: var(--accent-dim); color: var(--accent); border-color: var(--accent-border); }
+    .rank-3 .ch-rank { background: var(--slate-dim); color: var(--text-soft); border-color: var(--slate-border); }
+    .ch-meta { color: var(--muted); font-size: 0.76rem; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ch-tags { color: var(--text-soft); opacity: 0.8; font-size: 0.72rem; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ch-meter {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--surface-2);
+    }
+    .ch-meter > span { display: block; height: 100%; background: var(--accent); opacity: 0.75; }
+
+    /* Frosted Glass Command Dock */
     .controls {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-      padding: 16px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 12px;
+      background: var(--dock-bg);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px; margin-bottom: 18px;
+      display: flex; flex-direction: column; gap: 12px;
+      box-shadow: var(--card-shadow);
     }
-    .controls-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .controls-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .search-wrap {
+      position: relative; flex: 1; min-width: 220px; display: flex; align-items: center;
+    }
+    .search-wrap input[type="search"] {
+      width: 100%; padding-right: 42px;
+    }
+    .kbd-hint {
+      position: absolute; right: 10px; pointer-events: none;
+      font-size: 0.7rem; padding: 1px 6px; border-radius: 5px;
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      box-shadow: var(--keycap-shadow);
+    }
     input[type="search"], select {
       background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      border-radius: 10px; padding: 9px 12px; font-size: 0.9rem; outline: none;
+      border-radius: 8px; padding: 9px 12px; font-family: inherit; font-size: 0.86rem; outline: none;
+      box-shadow: var(--keycap-shadow);
     }
-    input[type="search"] { flex: 1; min-width: 240px; }
-    .slider-wrap { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; color: var(--muted); }
-    .pill-bar { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+    input[type="search"]:focus, select:focus { border-color: var(--accent-border); }
+    .slider-wrap {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--muted);
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px;
+      padding: 7px 11px; box-shadow: var(--keycap-shadow);
+    }
+    .slider-wrap input[type="range"] { accent-color: var(--accent); cursor: pointer; }
+
+    .pill-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .bar-label {
+      font-size: 0.7rem; color: var(--muted); font-weight: 500;
+      text-transform: uppercase; letter-spacing: 0.08em; margin-right: 4px;
+    }
     .pill {
-      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
-      padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; cursor: pointer; font-weight: 600;
+      background: var(--surface-2); color: var(--text-soft); border: 1px solid var(--border);
+      padding: 4px 10px; border-radius: 999px; font-family: inherit; font-size: 0.75rem;
+      cursor: pointer; font-weight: 500; transition: all .12s;
     }
-    .pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .results-info { color: var(--muted); font-size: 0.88rem; margin-bottom: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .pill:hover { border-color: var(--border-strong); color: var(--text); }
+    .pill.active {
+      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+      font-weight: 600;
+    }
+    .pill.pill-coral.active { background: var(--coral); color: #fff; border-color: var(--coral); }
+
+    .results-info {
+      color: var(--muted); font-size: 0.82rem; margin-bottom: 14px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    }
+
+    /* Video Signal Cards */
     .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(410px, 1fr)); gap: 16px; }
     @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
     .card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
+      overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--card-shadow);
+      transition: border-color .15s, transform .15s;
     }
-    .card-top { display: flex; gap: 12px; padding: 14px 16px 10px; align-items: flex-start; }
+    .card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .card-top { display: flex; gap: 13px; padding: 15px 16px 12px; align-items: flex-start; }
+    .thumb-wrap { position: relative; flex-shrink: 0; display: block; border-radius: 9px; overflow: hidden; }
     .thumb {
-      width: 126px; height: 72px; object-fit: cover; border-radius: 8px; flex-shrink: 0;
-      border: 1px solid var(--border); background: var(--surface-2);
+      display: block; width: 132px; height: 74px; object-fit: cover;
+      border: 1px solid var(--border); background: var(--surface-2); border-radius: 9px;
     }
-    .card-title { margin: 0; font-size: 1rem; line-height: 1.32; }
+    .dur-pill {
+      position: absolute; right: 5px; bottom: 5px;
+      background: rgba(0, 10, 6, 0.84); color: #ffffff;
+      padding: 1px 6px; border-radius: 5px; font-size: 0.67rem; font-weight: 500;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .card-title { margin: 0; font-size: 0.98rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em; }
     .card-title a { color: var(--text); text-decoration: none; }
-    .card-title a:hover { color: var(--accent); text-decoration: underline; }
-    .card-meta { color: var(--muted); font-size: 0.78rem; margin-top: 5px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .card-title a:hover { color: var(--accent); }
+    .card-meta {
+      color: var(--muted); font-size: 0.73rem; margin-top: 6px;
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    }
+    .card-meta strong { color: var(--text-soft); font-weight: 500; }
+
     .score-badge {
-      padding: 3px 9px; border-radius: 999px; font-weight: 800; font-size: 0.78rem;
+      padding: 3px 8px; border-radius: 6px; font-weight: 600; font-size: 0.74rem;
       display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0;
     }
-    .score-high { background: rgba(52, 211, 153, 0.16); color: var(--good); border: 1px solid rgba(52, 211, 153, 0.4); }
-    .score-mid { background: rgba(251, 191, 36, 0.16); color: var(--mid); border: 1px solid rgba(251, 191, 36, 0.4); }
-    .score-low { background: rgba(148, 163, 184, 0.16); color: var(--low); border: 1px solid rgba(148, 163, 184, 0.35); }
-    .card-body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .score-apex { background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); }
+    .score-high { background: var(--accent-dim); color: var(--accent); border: 1px solid var(--accent-border); }
+    .score-mid { background: var(--amber-dim); color: var(--amber); border: 1px solid var(--amber-border); }
+    .score-low { background: var(--slate-dim); color: var(--slate); border: 1px solid var(--slate-border); }
+
+    .card-body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 11px; flex: 1; }
+
+    /* Visual 4-part Rubric Telemetry Strip */
     .rubric-bar {
-      display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.74rem; color: var(--muted);
-      background: var(--surface-2); padding: 6px 10px; border-radius: 8px;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      font-size: 0.7rem; color: var(--muted);
+      background: var(--surface-2); border: 1px solid var(--border);
+      padding: 7px 10px; border-radius: 8px;
     }
-    .basis-tag { margin-left: auto; font-weight: 600; color: var(--accent-2); }
-    .summary { font-size: 0.89rem; margin: 0; color: var(--text); }
-    .takeaways { margin: 0; padding-left: 18px; font-size: 0.84rem; color: var(--muted); }
-    .takeaways li { margin-bottom: 3px; }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
-    .tag { font-size: 0.74rem; background: var(--surface-2); border: 1px solid var(--border); color: var(--accent); padding: 2px 8px; border-radius: 999px; cursor: pointer; }
-    .chapters { border-top: 1px solid var(--border); padding-top: 8px; }
-    .chapters summary { cursor: pointer; font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+    .rubric-metric { display: inline-flex; align-items: center; gap: 5px; }
+    .pips { display: inline-flex; gap: 2px; }
+    .pip { width: 6px; height: 6px; border-radius: 2px; background: var(--border-strong); }
+    .pip.on { background: var(--accent); }
+    .basis-tag {
+      margin-left: auto; font-weight: 500; color: var(--accent);
+      font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .basis-meta { color: var(--muted); }
+
+    .summary { font-size: 0.87rem; margin: 0; color: var(--text-soft); line-height: 1.52; }
+    .takeaways { margin: 0; padding-left: 17px; font-size: 0.81rem; color: var(--muted); }
+    .takeaways li { margin-bottom: 4px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+    .tag {
+      font-size: 0.71rem; background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--text-soft); padding: 2px 8px; border-radius: 999px; cursor: pointer;
+      transition: border-color .12s, color .12s;
+    }
+    .tag:hover { border-color: var(--accent-border); color: var(--accent); }
+    .tag.tag-sponsored {
+      background: var(--coral-dim); border-color: var(--coral-border); color: var(--coral);
+    }
+
+    .chapters { border-top: 1px solid var(--border); padding-top: 9px; }
+    .chapters summary { cursor: pointer; font-size: 0.76rem; color: var(--muted); font-weight: 500; }
+    .chapters summary:hover { color: var(--accent); }
     .chap-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .chap-link {
-      font-size: 0.74rem; text-decoration: none; color: var(--text);
-      background: var(--surface-2); border: 1px solid var(--border); padding: 3px 8px; border-radius: 7px;
+      font-size: 0.72rem; text-decoration: none; color: var(--text-soft);
+      background: var(--surface-2); border: 1px solid var(--border); padding: 3px 8px; border-radius: 6px;
     }
-    .chap-link:hover { border-color: var(--accent); color: var(--accent); }
+    .chap-link:hover { border-color: var(--accent-border); color: var(--accent); }
+
     .rubric-legend {
-      margin-top: 26px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; font-size: 0.84rem; color: var(--muted);
+      margin-top: 28px; padding: 15px 18px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; font-size: 0.82rem; color: var(--muted);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
     }
+    .rubric-legend strong { color: var(--text-soft); }
+    .design-stamp { font-size: 0.72rem; color: var(--muted); opacity: 0.85; }
   </style>
 </head>
 <body>
 <div class="container">
   <header>
     <div>
+      <div class="eyebrow mono" id="eyebrowLine"><span class="radar-dot"></span><span>SIGNAL STREAM // LOADING</span></div>
       <h1>YT-AI Practical Video Radar</h1>
       <div class="subtitle" id="metaLine"></div>
     </div>
-    <div style="display:flex;gap:8px;align-items:center;">
-      <button class="btn" id="resetBtn">Reset Filters</button>
-      <button class="btn" id="themeBtn">Toggle Light/Dark</button>
+    <div class="header-actions">
+      <button class="btn btn-coral" id="resetBtn">Reset Filters</button>
+      <button class="btn" id="themeBtn">Light / Dark</button>
     </div>
   </header>
 
   <section class="kpis" id="kpis"></section>
-  <div class="channels-section-head">
-    <h2>Top Channels</h2>
-    <span>Ranked by confidence-weighted rating (quality × volume, Bayesian prior m=5)</span>
+
+  <div class="section-head">
+    <h2>Top Channels <span class="mono" style="font-size:0.72rem;color:var(--accent);font-weight:500;">BAYESIAN M=5</span></h2>
+    <span>Ranked by confidence-weighted rating (quality × volume)</span>
   </div>
   <section class="channels-grid" id="channelsGrid"></section>
 
   <section class="controls">
     <div class="controls-row">
-      <input type="search" id="searchInput" placeholder="Search titles, summaries, takeaways, tools (e.g. Claude Code, Grok Bot, MCP, Skills)..." />
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Search titles, summaries, tools, prompts..." />
+        <kbd class="kbd-hint mono">/</kbd>
+      </div>
       <select id="verdictSelect">
         <option value="all">All Verdicts</option>
         <option value="Must-Watch">Must-Watch (8–10)</option>
@@ -453,8 +637,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <option value="views">Sort: Most Views</option>
         <option value="shortest">Sort: Shortest Duration</option>
       </select>
-      <label class="slider-wrap">
-        Min Score: <strong id="minScoreVal">1</strong>
+      <label class="slider-wrap mono">
+        MIN <strong id="minScoreVal" style="color:var(--accent);">1</strong>
         <input type="range" id="minScoreRange" min="1" max="10" value="1" />
       </label>
     </div>
@@ -464,16 +648,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   </section>
 
   <div class="results-info">
-    <span id="resultsCount"></span>
-    <span>Click any channel card or tag pill to filter</span>
+    <span class="mono" id="resultsCount"></span>
+    <span>Click any channel card or #tag pill to filter</span>
   </div>
 
   <section class="cards" id="cardsGrid"></section>
 
   <section class="rubric-legend">
-    <strong>Usefulness Rubric (1–10, Tightened):</strong>
-    Practical Actionability (0–3: 3 = complete copyable workflow) + Signal-to-Noise (0–3: sponsored demos capped at 2) + Live Proof / Demo (0–2) + Shelf Life / Reuse (0–2).
-    <strong>8–10 Must-Watch</strong> · <strong>5–7 Useful Skim</strong> · <strong>1–4 Skip / Light</strong>.
+    <div>
+      <strong>Tightened Rubric (1–10):</strong>
+      Actionability (0–3) + Signal (0–3; sponsored capped at 2) + Live Proof (0–2) + Shelf Life (0–2).
+      <strong>8–10 Must-Watch</strong> · <strong>5–7 Useful Skim</strong> · <strong>1–4 Skip / Light</strong>.
+    </div>
+    <div class="design-stamp mono">Bioluminescent Command Radar · Geist + Metaview + Raycast</div>
   </section>
 </div>
 
@@ -517,23 +704,55 @@ function fmtTime(sec) {
   return h > 0 ? `${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}` : `${m}:${String(s).padStart(2,'0')}`;
 }
 
+function fmtViews(n) {
+  if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + "M";
+  if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + "K";
+  return String(n);
+}
+
 function esc(str) {
   return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
+function pipsHtml(val, max) {
+  let out = '<span class="pips">';
+  for (let i = 1; i <= max; i++) out += `<span class="pip ${i <= val ? 'on' : ''}"></span>`;
+  return out + '</span>';
+}
+
 function renderHeader() {
+  document.getElementById("eyebrowLine").innerHTML =
+    `<span class="radar-dot"></span><span>SIGNAL STREAM // ${DATA.channels.length} CHANNELS · ${DATA.total_videos} VIDEOS · ${DATA.days}D WINDOW</span>`;
   document.getElementById("metaLine").textContent =
-    `Window: ${DATA.cutoff_date} to ${DATA.generated_at.slice(0,10)} (${DATA.days} days) · ${DATA.total_videos} full-length videos across ${DATA.channels.length} channels`;
+    `Coverage ${DATA.cutoff_date} → ${DATA.generated_at.slice(0,10)} · Daily 5:00 PM PT automated cloud sync`;
 
   const mustWatch = DATA.videos.filter(v => v.score >= 8).length;
-  const avg = (DATA.videos.reduce((a,b) => a + b.score, 0) / DATA.videos.length).toFixed(1);
+  const mwPct = Math.round((mustWatch / Math.max(1, DATA.total_videos)) * 100);
+  const avg = (DATA.videos.reduce((a,b) => a + b.score, 0) / Math.max(1, DATA.total_videos)).toFixed(1);
   const deepAnalyzed = DATA.videos.filter(v => v.source_basis.includes("Video") || v.source_basis.includes("Chapters") || v.source_basis.includes("Transcript")).length;
+  const deepPct = Math.round((deepAnalyzed / Math.max(1, DATA.total_videos)) * 100);
 
   document.getElementById("kpis").innerHTML = `
-    <div class="kpi"><div class="kpi-label">Videos Analyzed</div><div class="kpi-val">${DATA.total_videos}</div></div>
-    <div class="kpi"><div class="kpi-label">Must-Watch (8–10)</div><div class="kpi-val" style="color:var(--good)">${mustWatch}</div></div>
-    <div class="kpi"><div class="kpi-label">Avg Usefulness</div><div class="kpi-val">${avg} / 10</div></div>
-    <div class="kpi"><div class="kpi-label">Video / Chapters / Transcript</div><div class="kpi-val">${deepAnalyzed} / ${DATA.total_videos}</div></div>
+    <div class="kpi">
+      <div class="kpi-label mono">Videos Analyzed</div>
+      <div class="kpi-row"><div class="kpi-val mono">${DATA.total_videos}</div><span class="kpi-sub mono">${DATA.channels.length} channels</span></div>
+      <div class="kpi-bar"><span style="width:100%"></span></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label mono">Must-Watch (8–10)</div>
+      <div class="kpi-row"><div class="kpi-val mono" style="color:var(--accent)">${mustWatch}</div><span class="kpi-sub mono">${mwPct}% of stream</span></div>
+      <div class="kpi-bar"><span style="width:${mwPct}%"></span></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label mono">Avg Usefulness</div>
+      <div class="kpi-row"><div class="kpi-val mono">${avg}</div><span class="kpi-sub mono">/ 10.0 rubric</span></div>
+      <div class="kpi-bar"><span style="width:${Math.round(Number(avg) * 10)}%"></span></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label mono">Deep Video / Chapters</div>
+      <div class="kpi-row"><div class="kpi-val mono">${deepAnalyzed}</div><span class="kpi-sub mono">${deepPct}% verified</span></div>
+      <div class="kpi-bar"><span style="width:${deepPct}%"></span></div>
+    </div>
   `;
 }
 
@@ -546,19 +765,23 @@ function renderChannels() {
   );
   el.innerHTML = ranked.map((block, idx) => {
     const rank = idx + 1;
+    const rankPad = String(rank).padStart(2, "0");
     const c = block.channel;
     const wScore = c.weighted_score ?? c.avg_score;
     const chCls = wScore >= 7.7 ? "score-high" : (wScore >= 5.5 ? "score-mid" : "score-low");
     const active = state.channel === c.slug ? "active" : "";
     const rankCls = rank <= 3 ? `rank-${rank}` : "";
+    const vidWord = c.video_count === 1 ? "vid" : "vids";
+    const mwRatio = Math.round((c.must_watch_count / Math.max(1, c.video_count)) * 100);
     return `
       <div class="ch-card ${rankCls} ${active}" data-slug="${esc(c.slug)}" title="${esc(c.handle)} · Weighted ${wScore.toFixed(2)} (Raw avg ${c.avg_score.toFixed(2)}/10)">
         <div class="ch-head">
-          <span class="ch-name"><span class="ch-rank">#${rank}</span><span class="ch-handle-text">${esc(c.handle)}</span></span>
-          <span class="score-badge ${chCls}">${wScore.toFixed(2)}/10</span>
+          <span class="ch-name"><span class="ch-rank mono">${rankPad}</span><span class="ch-handle-text">${esc(c.handle)}</span></span>
+          <span class="score-badge mono ${chCls}">${wScore.toFixed(2)}</span>
         </div>
-        <div class="ch-meta">${c.video_count} vids · ${c.must_watch_count} Must-Watch · avg ${c.avg_score.toFixed(2)}</div>
-        <div class="ch-meta">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</div>
+        <div class="ch-meta mono">${c.video_count} ${vidWord} · ${c.must_watch_count} Must-Watch · avg ${c.avg_score.toFixed(2)}</div>
+        <div class="ch-tags mono">${c.top_tags.slice(0,3).map(t => '#'+t).join(' ')}</div>
+        <div class="ch-meter"><span style="width:${mwRatio}%"></span></div>
       </div>
     `;
   }).join("");
@@ -585,11 +808,11 @@ const WINDOWS = [
 
 function renderWindowBar() {
   const bar = document.getElementById("windowBar");
-  bar.innerHTML = `<span style="font-size:0.8rem;color:var(--muted);font-weight:600;">Published:</span>` +
+  bar.innerHTML = `<span class="bar-label mono">Published</span>` +
     WINDOWS.map(([key, label]) => {
       const cnt = DATA.videos.filter(v => inTimeWindow(v, key)).length;
       const active = state.window === key ? "active" : "";
-      return `<button class="pill ${active}" data-win="${key}">${label} (${cnt})</button>`;
+      return `<button class="pill mono ${active}" data-win="${key}">${label} (${cnt})</button>`;
     }).join("");
 
   bar.querySelectorAll(".pill").forEach(btn => {
@@ -606,10 +829,10 @@ function renderTags() {
   DATA.videos.forEach(v => v.tags.forEach(t => counts[t] = (counts[t] || 0) + 1));
 
   const pBar = document.getElementById("platformBar");
-  pBar.innerHTML = `<span style="font-size:0.8rem;color:var(--muted);font-weight:600;">AI Platforms:</span>` +
+  pBar.innerHTML = `<span class="bar-label mono">Platforms</span>` +
     PLATFORM_TAGS.filter(t => counts[t]).map(tag => {
       const active = state.tags.has(tag) ? "active" : "";
-      return `<button class="pill ${active}" data-tag="${esc(tag)}">#${esc(tag)} (${counts[tag]})</button>`;
+      return `<button class="pill mono ${active}" data-tag="${esc(tag)}">#${esc(tag)} (${counts[tag]})</button>`;
     }).join("");
 
   const topicSorted = Object.entries(counts)
@@ -617,10 +840,11 @@ function renderTags() {
     .sort((a,b) => b[1] - a[1]);
 
   const bar = document.getElementById("tagBar");
-  bar.innerHTML = `<span style="font-size:0.8rem;color:var(--muted);font-weight:600;">Topics:</span>` +
+  bar.innerHTML = `<span class="bar-label mono">Topics</span>` +
     topicSorted.map(([tag, cnt]) => {
       const active = state.tags.has(tag) ? "active" : "";
-      return `<button class="pill ${active}" data-tag="${esc(tag)}">#${esc(tag)} (${cnt})</button>`;
+      const coralCls = tag === "sponsored-tool" ? "pill-coral" : "";
+      return `<button class="pill mono ${coralCls} ${active}" data-tag="${esc(tag)}">#${esc(tag)} (${cnt})</button>`;
     }).join("");
 
   [pBar, bar].forEach(container => {
@@ -656,53 +880,54 @@ function renderCards() {
   else if (state.sort === "views") list.sort((a,b) => b.view_count - a.view_count);
   else if (state.sort === "shortest") list.sort((a,b) => a.duration_seconds - b.duration_seconds);
 
-  document.getElementById("resultsCount").textContent = `Showing ${list.length} of ${DATA.total_videos} videos`;
+  document.getElementById("resultsCount").textContent = `SHOWING ${list.length} OF ${DATA.total_videos} SIGNALS`;
 
   const grid = document.getElementById("cardsGrid");
   grid.innerHTML = list.map(v => {
-    const scoreCls = v.score >= 8 ? "score-high" : (v.score >= 5 ? "score-mid" : "score-low");
+    const scoreCls = v.score === 10 ? "score-apex" : (v.score >= 8 ? "score-high" : (v.score >= 5 ? "score-mid" : "score-low"));
     const r = v.rubric;
+    const isMetaOnly = v.source_basis === "Title + Resource Links";
     const chaptersHtml = v.chapters && v.chapters.length ? `
       <details class="chapters">
-        <summary>Jump to Chapters (${v.chapters.length})</summary>
+        <summary class="mono">Chapters (${v.chapters.length})</summary>
         <div class="chap-list">
-          ${v.chapters.map(c => `<a class="chap-link" href="${esc(v.url)}&t=${c.start_time}s" target="_blank" rel="noopener">${fmtTime(c.start_time)} · ${esc(c.title)}</a>`).join("")}
+          ${v.chapters.map(c => `<a class="chap-link mono" href="${esc(v.url)}&t=${c.start_time}s" target="_blank" rel="noopener">${fmtTime(c.start_time)} · ${esc(c.title)}</a>`).join("")}
         </div>
       </details>` : "";
 
     return `
       <article class="card">
         <div class="card-top">
-          <a href="${esc(v.url)}" target="_blank" rel="noopener">
+          <a class="thumb-wrap" href="${esc(v.url)}" target="_blank" rel="noopener">
             <img class="thumb" src="${esc(v.thumbnail)}" alt="" loading="lazy" />
+            <span class="dur-pill mono">${fmtTime(v.duration_seconds)}</span>
           </a>
           <div style="flex:1;min-width:0;">
             <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
               <h3 class="card-title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
-              <span class="score-badge ${scoreCls}">${v.score}/10</span>
+              <span class="score-badge mono ${scoreCls}">${v.score}/10</span>
             </div>
-            <div class="card-meta">
+            <div class="card-meta mono">
               <strong>${esc(v.channel_handle)}</strong>
               <span>· ${esc(v.upload_date)}</span>
-              <span>· ${esc(v.duration_label)}</span>
-              <span>· ${v.view_count.toLocaleString()} views</span>
+              <span>· ${fmtViews(v.view_count)} views</span>
             </div>
           </div>
         </div>
         <div class="card-body">
-          <div class="rubric-bar">
-            <span>Act ${r.actionability}/3</span>
-            <span>Sig ${r.signal}/3</span>
-            <span>Demo ${r.demo_proof}/2</span>
-            <span>Shelf ${r.shelf_life}/2</span>
-            <span class="basis-tag">${esc(v.source_basis)}</span>
+          <div class="rubric-bar mono">
+            <span class="rubric-metric">ACT ${pipsHtml(r.actionability, 3)} ${r.actionability}/3</span>
+            <span class="rubric-metric">SIG ${pipsHtml(r.signal, 3)} ${r.signal}/3</span>
+            <span class="rubric-metric">DEMO ${pipsHtml(r.demo_proof, 2)} ${r.demo_proof}/2</span>
+            <span class="rubric-metric">SHELF ${pipsHtml(r.shelf_life, 2)} ${r.shelf_life}/2</span>
+            <span class="basis-tag ${isMetaOnly ? 'basis-meta' : ''}">${esc(v.source_basis)}</span>
           </div>
           <p class="summary">${esc(v.practical_summary)}</p>
           <ul class="takeaways">
             ${v.practical_takeaways.map(t => `<li>${esc(t)}</li>`).join("")}
           </ul>
           <div class="tag-row">
-            ${v.tags.map(t => `<span class="tag" data-tag="${esc(t)}">#${esc(t)}</span>`).join("")}
+            ${v.tags.map(t => `<span class="tag mono ${t === 'sponsored-tool' ? 'tag-sponsored' : ''}" data-tag="${esc(t)}">#${esc(t)}</span>`).join("")}
           </div>
           ${chaptersHtml}
         </div>
@@ -721,7 +946,8 @@ function renderCards() {
   });
 }
 
-document.getElementById("searchInput").addEventListener("input", e => { state.search = e.target.value; renderCards(); });
+const searchEl = document.getElementById("searchInput");
+searchEl.addEventListener("input", e => { state.search = e.target.value; renderCards(); });
 document.getElementById("verdictSelect").addEventListener("change", e => { state.verdict = e.target.value; renderCards(); });
 document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderCards(); });
 document.getElementById("minScoreRange").addEventListener("input", e => {
@@ -731,7 +957,7 @@ document.getElementById("minScoreRange").addEventListener("input", e => {
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
   state.channel = "all"; state.tags.clear(); state.search = ""; state.verdict = "all"; state.minScore = 1; state.sort = "score"; state.window = "all";
-  document.getElementById("searchInput").value = "";
+  searchEl.value = "";
   document.getElementById("verdictSelect").value = "all";
   document.getElementById("sortSelect").value = "score";
   document.getElementById("minScoreRange").value = "1";
@@ -739,6 +965,15 @@ document.getElementById("resetBtn").addEventListener("click", () => {
   renderChannels(); renderWindowBar(); renderTags(); renderCards();
 });
 document.getElementById("themeBtn").addEventListener("click", () => document.body.classList.toggle("light"));
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== searchEl && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
+    e.preventDefault();
+    searchEl.focus();
+  } else if (e.key === "Escape" && document.activeElement === searchEl) {
+    if (searchEl.value) { searchEl.value = ""; state.search = ""; renderCards(); }
+    searchEl.blur();
+  }
+});
 
 renderHeader();
 renderChannels();
