@@ -1,9 +1,1154 @@
 {
-  "generated_at": "2026-11-28T06:53:44",
+  "generated_at": "2026-11-27T23:07:58",
   "cutoff_date": "2026-10-29",
   "days": 30,
-  "total_videos": 128,
+  "total_videos": 142,
   "channels": [
+    {
+      "channel": {
+        "handle": "@BenAI92",
+        "slug": "BenAI92",
+        "channel_id": "UC3KK7ENB_ierAXvrxVNnbZQ",
+        "channel_name": "Ben AI",
+        "channel_url": "https://www.youtube.com/@BenAI92",
+        "subscriber_count": 295000,
+        "video_count": 14,
+        "skipped_shorts": 1,
+        "avg_score": 9.21,
+        "must_watch_count": 13,
+        "top_tags": [
+          "claude",
+          "automation",
+          "mcp-and-tools",
+          "skills-and-prompts",
+          "claude-code"
+        ],
+        "weighted_score": 8.82
+      },
+      "videos": [
+        {
+          "video_id": "6JkQlMufzGE",
+          "url": "https://www.youtube.com/watch?v=6JkQlMufzGE",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+          "upload_date": "2026-11-27",
+          "published_at": "2026-11-27T20:11:16Z",
+          "duration_seconds": 1069,
+          "duration_label": "17m 49s",
+          "view_count": 12911,
+          "like_count": 263,
+          "thumbnail": "https://i.ytimg.com/vi/6JkQlMufzGE/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 40,
+              "title": "Get This Right First"
+            },
+            {
+              "start_time": 158,
+              "title": "Use Case #1"
+            },
+            {
+              "start_time": 402,
+              "title": "Use Case #2"
+            },
+            {
+              "start_time": 611,
+              "title": "Use Case #3"
+            },
+            {
+              "start_time": 830,
+              "title": "Use Case #4"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "creative-media",
+            "mcp-and-tools",
+            "skills-and-prompts",
+            "sponsored-tool"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 2,
+            "demo_proof": 2,
+            "shelf_life": 1
+          },
+          "score": 8,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn how to leverage Claude Desktop alongside the Higgsfield MCP connector to design landing pages, product demo videos, high-converting thumbnails, and motion graphics. The video breaks down a structured workflow using design systems, live interactive artifacts, and custom skills to turn raw scripts or assets into complete media builds.",
+          "practical_takeaways": [
+            "Set up a reusable design system in Claude using brand guidelines or reference sites like Refero Styles to prevent generic AI UI outputs (0:40).",
+            "Produce automated video motion graphics by running Whisper locally for word-level timestamps, generating a multi-frame storyboard artifact, and rendering interactive HTML previews via HyperFrames Studio (13:50)."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Claude Desktop",
+            "Higgsfield",
+            "Seedance 2.5",
+            "GPT Image 2.6",
+            "ElevenLabs",
+            "Whisper",
+            "HyperFrames"
+          ]
+        },
+        {
+          "video_id": "pULHlDNvmd4",
+          "url": "https://www.youtube.com/watch?v=pULHlDNvmd4",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "How to Instantly Optimize Your Claude Budget with ONE Skill",
+          "upload_date": "2026-11-25",
+          "published_at": "2026-11-25T14:53:33Z",
+          "duration_seconds": 994,
+          "duration_label": "16m 34s",
+          "view_count": 14047,
+          "like_count": 191,
+          "thumbnail": "https://i.ytimg.com/vi/pULHlDNvmd4/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 52,
+              "title": "Why Track Cost Per Task?"
+            },
+            {
+              "start_time": 163,
+              "title": "What Is a Mod?"
+            },
+            {
+              "start_time": 298,
+              "title": "Feature #1"
+            },
+            {
+              "start_time": 401,
+              "title": "Feature #2"
+            },
+            {
+              "start_time": 522,
+              "title": "Feature #3"
+            },
+            {
+              "start_time": 650,
+              "title": "Feature #4"
+            },
+            {
+              "start_time": 796,
+              "title": "Feature #5"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-code",
+            "mcp-and-tools",
+            "automation",
+            "skills-and-prompts"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "Demonstrates a custom Claude Code budget mod and spend review skill that track real-time dollar costs per task, estimate expenses before execution, enforce spending limits, and optimize model and effort selection.",
+          "practical_takeaways": [
+            "Install the Task Budget mod into Claude Code to view live dollar costs per task step and set automated spending caps that pause execution at set thresholds (05:22).",
+            "Run the weekly Spend Review skill to analyze prompt logs, identify high-cost subagent or connector calls, and optimize model tiering based on task complexity (13:48)."
+          ],
+          "tools_mentioned": [
+            "Claude Code",
+            "Claude 3.5 Sonnet",
+            "Claude 3 Opus",
+            "Claude Haiku",
+            "Claude Fable"
+          ]
+        },
+        {
+          "video_id": "81Jg17dQz1A",
+          "url": "https://www.youtube.com/watch?v=81Jg17dQz1A",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Anthropic’s Study Just Revealed How The Top 1% Uses AI differently",
+          "upload_date": "2026-11-21",
+          "published_at": "2026-11-21T15:23:12Z",
+          "duration_seconds": 1147,
+          "duration_label": "19m 07s",
+          "view_count": 316576,
+          "like_count": 4441,
+          "thumbnail": "https://i.ytimg.com/vi/81Jg17dQz1A/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 47,
+              "title": "Lesson #1"
+            },
+            {
+              "start_time": 328,
+              "title": "Lesson #2"
+            },
+            {
+              "start_time": 509,
+              "title": "Lesson #3"
+            },
+            {
+              "start_time": 723,
+              "title": "Lesson #4"
+            },
+            {
+              "start_time": 830,
+              "title": "Lesson #5"
+            },
+            {
+              "start_time": 1008,
+              "title": "Lesson #6"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-code",
+            "skills-and-prompts",
+            "ai-agents",
+            "automation"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "This video distills six actionable habits of expert AI power-users based on Anthropic's research data, offering a 4-part prompt framework, setup cleanup strategies, and techniques to streamline model feedback.",
+          "practical_takeaways": [
+            "Structure prompts using the 4-part framework—The Job, The Why, The Rules, and Done Means (02:43)—to let the model plan execution while adhering to pass/fail criteria.",
+            "Use /rewind or double-escape in Claude Code (06:36) to edit original prompts instead of building long correction threads, and enforce structured output styles (09:14) for fast reviews."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Claude Code",
+            "Claude Meetings",
+            "Fireflies"
+          ]
+        },
+        {
+          "video_id": "760CD-BhgcQ",
+          "url": "https://www.youtube.com/watch?v=760CD-BhgcQ",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "How to Make Your Claude Setup Work With Any AI",
+          "upload_date": "2026-11-19",
+          "published_at": "2026-11-19T07:00:05Z",
+          "duration_seconds": 674,
+          "duration_label": "11m 14s",
+          "view_count": 22565,
+          "like_count": 258,
+          "thumbnail": "https://i.ytimg.com/vi/760CD-BhgcQ/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 132,
+              "title": "Part #1"
+            },
+            {
+              "start_time": 366,
+              "title": "Part #2"
+            },
+            {
+              "start_time": 504,
+              "title": "Part #3"
+            },
+            {
+              "start_time": 585,
+              "title": "Part #4"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "chatgpt",
+            "claude-workspace",
+            "ai-agents",
+            "skills-and-prompts",
+            "mcp-and-tools"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn how to build a model-agnostic AI setup by decoupling memory, skills, connectors, and chat interfaces using local Markdown folders and open-standard tools.",
+          "practical_takeaways": [
+            "Store project context and personal memory in local Markdown files using a standardized AGENTS.md file that any LLM can access (2:12).",
+            "Unify tool connections with meta-connectors like Composio and manage multi-model access through unified clients like T3 Code (8:24)."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "ChatGPT",
+            "Composio",
+            "Baalda",
+            "T3 Code",
+            "DeepSeek",
+            "Wispr Flow"
+          ]
+        },
+        {
+          "video_id": "uYdbxzxRWl8",
+          "url": "https://www.youtube.com/watch?v=uYdbxzxRWl8",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Anthropic Just Revealed How To 10x Your Claude Memory",
+          "upload_date": "2026-11-17",
+          "published_at": "2026-11-17T13:11:08Z",
+          "duration_seconds": 976,
+          "duration_label": "16m 16s",
+          "view_count": 80896,
+          "like_count": 1120,
+          "thumbnail": "https://i.ytimg.com/vi/uYdbxzxRWl8/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 55,
+              "title": "What Is Memory?"
+            },
+            {
+              "start_time": 143,
+              "title": "The Problem"
+            },
+            {
+              "start_time": 185,
+              "title": "Claude Dreaming"
+            },
+            {
+              "start_time": 321,
+              "title": "Where Memory Lives"
+            },
+            {
+              "start_time": 362,
+              "title": "Memory File #1"
+            },
+            {
+              "start_time": 396,
+              "title": "Memory File #2"
+            },
+            {
+              "start_time": 426,
+              "title": "Memory File #3"
+            },
+            {
+              "start_time": 543,
+              "title": "How /Dream Works"
+            },
+            {
+              "start_time": 591,
+              "title": "The Lead"
+            },
+            {
+              "start_time": 620,
+              "title": "The Analyzers"
+            },
+            {
+              "start_time": 741,
+              "title": "The Organizer"
+            },
+            {
+              "start_time": 855,
+              "title": "The Review Page"
+            },
+            {
+              "start_time": 918,
+              "title": "The Schedule"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-code",
+            "ai-agents",
+            "skills-and-prompts",
+            "automation"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "This video breaks down Anthropic's agent memory architecture across global, project, and topic files, and provides a multi-agent '/dream' skill to automatically audit, clean, and consolidate Claude's memory from past chat sessions.",
+          "practical_takeaways": [
+            "Navigate hidden Claude Code memory directories at ~/.claude/CLAUDE.md for global instructions and project-level MEMORY.md file indexes (05:21).",
+            "Automate nightly memory maintenance using a 6-step multi-agent pipeline (Lead, Analyzers, Organizer) with human-in-the-loop approval via a generated HTML review page (09:03)."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Claude Code",
+            "Anthropic Managed Agents"
+          ]
+        },
+        {
+          "video_id": "-Bdw1BpM0AU",
+          "url": "https://www.youtube.com/watch?v=-Bdw1BpM0AU",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Claude Meetings is a Game Changer (Master it in 12 minutes)",
+          "upload_date": "2026-11-15",
+          "published_at": "2026-11-15T06:30:21Z",
+          "duration_seconds": 741,
+          "duration_label": "12m 21s",
+          "view_count": 29383,
+          "like_count": 332,
+          "thumbnail": "https://i.ytimg.com/vi/-Bdw1BpM0AU/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 163,
+              "title": "Level #1"
+            },
+            {
+              "start_time": 275,
+              "title": "Level #2"
+            },
+            {
+              "start_time": 381,
+              "title": "Level #3"
+            },
+            {
+              "start_time": 551,
+              "title": "Level #4"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-workspace",
+            "ai-agents",
+            "automation",
+            "skills-and-prompts"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 2,
+            "demo_proof": 2,
+            "shelf_life": 1
+          },
+          "score": 8,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn how to structure workflows with Anthropic's Claude Meetings across four levels, from real-time meeting artifact generation to autonomous post-call task execution using scheduled tasks.",
+          "practical_takeaways": [
+            "Add 'Before any work, read the meeting notes of all calls that happened today' into your CLAUDE.md file to feed fresh meeting decisions directly into subsequent AI chats (7:52).",
+            "Automate post-meeting workflows by prompting Claude Code to run a scheduled hourly task that converts meeting action items into reviewable drafts (10:02)."
+          ],
+          "tools_mentioned": [
+            "Claude Meetings",
+            "Anthropic Claude",
+            "Google Meet",
+            "Google Calendar",
+            "Baalda"
+          ]
+        },
+        {
+          "video_id": "_ioUbQftxBc",
+          "url": "https://www.youtube.com/watch?v=_ioUbQftxBc",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Anthropic’s Simple Cheat Sheet for Picking Claude Models + Effort",
+          "upload_date": "2026-11-14",
+          "published_at": "2026-11-14T11:55:25Z",
+          "duration_seconds": 934,
+          "duration_label": "15m 34s",
+          "view_count": 77370,
+          "like_count": 1225,
+          "thumbnail": "https://i.ytimg.com/vi/_ioUbQftxBc/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 56,
+              "title": "Models vs Effort"
+            },
+            {
+              "start_time": 133,
+              "title": "Haiku"
+            },
+            {
+              "start_time": 200,
+              "title": "Sonnet"
+            },
+            {
+              "start_time": 350,
+              "title": "Opus"
+            },
+            {
+              "start_time": 406,
+              "title": "Fable"
+            },
+            {
+              "start_time": 475,
+              "title": "The Model Selector Mod"
+            },
+            {
+              "start_time": 572,
+              "title": "Picking the Effort"
+            },
+            {
+              "start_time": 657,
+              "title": "When the Output Fails"
+            },
+            {
+              "start_time": 819,
+              "title": "Switching Models Mid-Chat"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-code",
+            "skills-and-prompts",
+            "automation",
+            "mcp-and-tools"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 1
+          },
+          "score": 9,
+          "verdict": "Must-Watch",
+          "practical_summary": "Explains Anthropic's framework for choosing the optimal Claude model tier and effort level to maximize output quality while reducing API token costs. Offers practical troubleshooting rules when LLM outputs fail, including why mid-chat model switches break prompt caching and thinking blocks.",
+          "practical_takeaways": [
+            "Select models based on knowledge requirements and use the effort dial to adjust reasoning depth rather than model intelligence (00:56).",
+            "Avoid changing models mid-chat in context-heavy sessions to prevent cache misses and lost thinking blocks; use a handoff prompt to open a fresh thread instead (13:39)."
+          ],
+          "tools_mentioned": [
+            "Claude Code",
+            "Claude 5.5 Opus",
+            "Claude 5.5 Sonnet",
+            "Claude 5.5 Haiku",
+            "Claude 5.2 Fable",
+            "Anthropic"
+          ]
+        },
+        {
+          "video_id": "vyhzL1tW7rE",
+          "url": "https://www.youtube.com/watch?v=vyhzL1tW7rE",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Anthropic Just Dropped 4 BIG Updates (Master it in 15 min)",
+          "upload_date": "2026-11-13",
+          "published_at": "2026-11-13T11:48:12Z",
+          "duration_seconds": 897,
+          "duration_label": "14m 57s",
+          "view_count": 106709,
+          "like_count": 1105,
+          "thumbnail": "https://i.ytimg.com/vi/vyhzL1tW7rE/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 49,
+              "title": "What Is an Artifact?"
+            },
+            {
+              "start_time": 104,
+              "title": "Claude Sheets"
+            },
+            {
+              "start_time": 239,
+              "title": "Claude Whiteboards"
+            },
+            {
+              "start_time": 409,
+              "title": "Claude Data"
+            },
+            {
+              "start_time": 685,
+              "title": "Artifact Folders"
+            },
+            {
+              "start_time": 734,
+              "title": "Interactive Connectors"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "automation",
+            "mcp-and-tools",
+            "app-and-web-building",
+            "sponsored-tool"
+          ],
+          "rubric": {
+            "actionability": 2,
+            "signal": 2,
+            "demo_proof": 2,
+            "shelf_life": 1
+          },
+          "score": 7,
+          "verdict": "Useful Skim",
+          "practical_summary": "An overview of Anthropic's new features including Claude Sheets, Claude Whiteboards, Claude Data dashboards, artifact folders, and interactive connectors.",
+          "practical_takeaways": [
+            "(1:04) Learn how to create and manage spreadsheets directly inside Claude using Claude Sheets.",
+            "(4:09) Use Claude Whiteboards for visual brainstorming and organizing ideas on an infinite canvas."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Claude Sheets",
+            "Claude Whiteboards",
+            "Claude Data",
+            "Notion",
+            "Adobe",
+            "HubSpot",
+            "Stripe"
+          ]
+        },
+        {
+          "video_id": "C45VVcCV9OY",
+          "url": "https://www.youtube.com/watch?v=C45VVcCV9OY",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Anthropic Just Revealed How to Prompt Fable 5.2",
+          "upload_date": "2026-11-11",
+          "published_at": "2026-11-11T13:31:56Z",
+          "duration_seconds": 814,
+          "duration_label": "13m 34s",
+          "view_count": 245774,
+          "like_count": 2633,
+          "thumbnail": "https://i.ytimg.com/vi/C45VVcCV9OY/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 50,
+              "title": "Fable vs Opus 5.5"
+            },
+            {
+              "start_time": 283,
+              "title": "Tip #1"
+            },
+            {
+              "start_time": 352,
+              "title": "Tip #2"
+            },
+            {
+              "start_time": 431,
+              "title": "Tip #3"
+            },
+            {
+              "start_time": 520,
+              "title": "Tip #4"
+            },
+            {
+              "start_time": 559,
+              "title": "Tip #5"
+            },
+            {
+              "start_time": 602,
+              "title": "Tip #6"
+            },
+            {
+              "start_time": 679,
+              "title": "Tip #7"
+            },
+            {
+              "start_time": 740,
+              "title": "Tip #8"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-workspace",
+            "skills-and-prompts",
+            "automation",
+            "sponsored-tool"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "The creator breaks down Anthropic's new Claude Fable 5.2 model by comparing it directly to Opus 5.5 across three real-world tasks and providing eight specific prompting rules, including setup audits and effort controls.",
+          "practical_takeaways": [
+            "Do not switch models mid-chat when using Fable 5.2 to prevent losing cached context and deep reasoning traces (4:43).",
+            "Use a structured four-part prompt framework (Job, Why, Guardrails, Done means) and the `/doctor` command to audit your outdated Claude rules for Fable 5.2 (7:11, 11:19)."
+          ],
+          "tools_mentioned": [
+            "Claude Fable 5.2",
+            "Claude Opus 5.5",
+            "Claude Code",
+            "Claude Desk"
+          ]
+        },
+        {
+          "video_id": "4d6OK7IGdBU",
+          "url": "https://www.youtube.com/watch?v=4d6OK7IGdBU",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Copy These 5 Claude Mods, Never Hit a Token Limit Again",
+          "upload_date": "2026-11-10",
+          "published_at": "2026-11-10T08:48:33Z",
+          "duration_seconds": 833,
+          "duration_label": "13m 53s",
+          "view_count": 159001,
+          "like_count": 2773,
+          "thumbnail": "https://i.ytimg.com/vi/4d6OK7IGdBU/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 106,
+              "title": "Mod #1"
+            },
+            {
+              "start_time": 293,
+              "title": "Mod #2"
+            },
+            {
+              "start_time": 411,
+              "title": "Mod #3"
+            },
+            {
+              "start_time": 534,
+              "title": "Mod #4"
+            },
+            {
+              "start_time": 614,
+              "title": "Mod #5"
+            },
+            {
+              "start_time": 718,
+              "title": "Mod #6"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-code",
+            "automation",
+            "mcp-and-tools"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn how to use six custom Claude mods (such as Input Router, Effort Optimizer, and Handoff) to drastically reduce your token usage by 42% to 75% without compromising output quality.",
+          "practical_takeaways": [
+            "(1:46) Mod #1: Input Router ensures Claude only reads relevant parts of large files or connector results via cheaper models like Haiku.",
+            "(8:54) Mod #4: Cache Clock provides a countdown timer for chat cache warmth to prevent expensive cold restarts."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Claude Code",
+            "Claude Opus 5.5",
+            "Claude Haiku",
+            "Claude Sonnet"
+          ]
+        },
+        {
+          "video_id": "Lodg0K3_zqk",
+          "url": "https://www.youtube.com/watch?v=Lodg0K3_zqk",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Claude’s New Artifacts Are Amazing (Master it in 15 minutes)",
+          "upload_date": "2026-11-09",
+          "published_at": "2026-11-09T06:30:09Z",
+          "duration_seconds": 895,
+          "duration_label": "14m 55s",
+          "view_count": 152339,
+          "like_count": 1827,
+          "thumbnail": "https://i.ytimg.com/vi/Lodg0K3_zqk/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 42,
+              "title": "What Are Live Artifacts?"
+            },
+            {
+              "start_time": 85,
+              "title": "Claude Docs"
+            },
+            {
+              "start_time": 200,
+              "title": "Claude Dashboards"
+            },
+            {
+              "start_time": 311,
+              "title": "5-Step Dashboard Framework"
+            },
+            {
+              "start_time": 437,
+              "title": "Claude Slides"
+            },
+            {
+              "start_time": 596,
+              "title": "Claude Motion"
+            },
+            {
+              "start_time": 705,
+              "title": "Claude Design"
+            },
+            {
+              "start_time": 788,
+              "title": "Build Internal Apps"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-workspace",
+            "automation",
+            "mcp-and-tools",
+            "app-and-web-building"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 2,
+            "demo_proof": 2,
+            "shelf_life": 1
+          },
+          "score": 8,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn how to utilize Claude's five new live artifacts (Docs, Dashboards, Slides, Motion, and Design) to build collaborative documents, live analytics, slide decks, and internal apps.",
+          "practical_takeaways": [
+            "Use /docs in chat to create editable, shareable documents that support embedded charts and collaborative editing (1:36).",
+            "Build live analytical dashboards connected to Stripe, HubSpot, and YouTube using /dashboard (3:28)."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Google Docs",
+            "Notion",
+            "Figma",
+            "Stripe",
+            "HubSpot",
+            "YouTube"
+          ]
+        },
+        {
+          "video_id": "k6JWDYvHr3U",
+          "url": "https://www.youtube.com/watch?v=k6JWDYvHr3U",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "This ONE Skill Will 10x Your Claude Setup",
+          "upload_date": "2026-11-06",
+          "published_at": "2026-11-06T11:26:16Z",
+          "duration_seconds": 936,
+          "duration_label": "15m 36s",
+          "view_count": 96206,
+          "like_count": 1334,
+          "thumbnail": "https://i.ytimg.com/vi/k6JWDYvHr3U/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 68,
+              "title": "Why Keep It Clean?"
+            },
+            {
+              "start_time": 173,
+              "title": "How the Detox Skill Works"
+            },
+            {
+              "start_time": 264,
+              "title": "Interface"
+            },
+            {
+              "start_time": 360,
+              "title": "Skills"
+            },
+            {
+              "start_time": 508,
+              "title": "Memory & Context"
+            },
+            {
+              "start_time": 681,
+              "title": "Connectors"
+            },
+            {
+              "start_time": 817,
+              "title": "Scheduled Tasks"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-code",
+            "automation",
+            "mcp-and-tools",
+            "sponsored-tool"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 2,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 9,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn how to use a custom 'Detox' skill for Claude to audit, clean up, and optimize your interface, skills, memory, connectors, and scheduled tasks in one automated workflow.",
+          "practical_takeaways": [
+            "Download and install the free Setup Detox skill (2:53) to automatically audit all five parts of your Claude setup.",
+            "Run the detox process regularly on a scheduled task (4:10) to clear dead files, prune unused skills, and save thousands of tokens per chat."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Anthropic",
+            "Composio",
+            "The Printing Press"
+          ]
+        },
+        {
+          "video_id": "Q0ArTNWXeAU",
+          "url": "https://www.youtube.com/watch?v=Q0ArTNWXeAU",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "The Only Video You'll Need to Master Claude for 2027",
+          "upload_date": "2026-11-05",
+          "published_at": "2026-11-05T06:39:00Z",
+          "duration_seconds": 1511,
+          "duration_label": "25m 11s",
+          "view_count": 151949,
+          "like_count": 2638,
+          "thumbnail": "https://i.ytimg.com/vi/Q0ArTNWXeAU/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 69,
+              "title": "Tip #1"
+            },
+            {
+              "start_time": 145,
+              "title": "Tip #2"
+            },
+            {
+              "start_time": 286,
+              "title": "Tip #3"
+            },
+            {
+              "start_time": 366,
+              "title": "Tip #4"
+            },
+            {
+              "start_time": 458,
+              "title": "Tip #5"
+            },
+            {
+              "start_time": 511,
+              "title": "Tip #6"
+            },
+            {
+              "start_time": 612,
+              "title": "Tip #7"
+            },
+            {
+              "start_time": 703,
+              "title": "Tip #8"
+            },
+            {
+              "start_time": 846,
+              "title": "Tip #9"
+            },
+            {
+              "start_time": 942,
+              "title": "Tip #10"
+            },
+            {
+              "start_time": 1045,
+              "title": "Tip #11"
+            },
+            {
+              "start_time": 1144,
+              "title": "Tip #12"
+            },
+            {
+              "start_time": 1222,
+              "title": "Tip #13"
+            },
+            {
+              "start_time": 1333,
+              "title": "Tip #14"
+            },
+            {
+              "start_time": 1399,
+              "title": "Tip #15"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-workspace",
+            "automation",
+            "skills-and-prompts",
+            "mcp-and-tools"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn 15 advanced, actionable tips for mastering Claude 3.5/5.5 workflows, covering expert briefing frameworks, artifact styling, skill creation, context management, and chat rewinds.",
+          "practical_takeaways": [
+            "Write structured briefs for complex tasks covering the job, why it matters, rules, and definition of done (02:25).",
+            "Use built-in artifacts for visual outputs like docs, slides, and live dashboards to speed up human review (06:06)."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Claude Code",
+            "Baalda"
+          ]
+        },
+        {
+          "video_id": "3BkoIxN-EXs",
+          "url": "https://www.youtube.com/watch?v=3BkoIxN-EXs",
+          "channel_handle": "@BenAI92",
+          "channel_slug": "BenAI92",
+          "channel_name": "Ben AI",
+          "title": "Claude's new DASHBOARDS Are Amazing (Master it in 12 minutes)",
+          "upload_date": "2026-11-01",
+          "published_at": "2026-11-01T09:45:28Z",
+          "duration_seconds": 754,
+          "duration_label": "12m 34s",
+          "view_count": 222026,
+          "like_count": 2051,
+          "thumbnail": "https://i.ytimg.com/vi/3BkoIxN-EXs/maxresdefault.jpg",
+          "chapters": [
+            {
+              "start_time": 0,
+              "title": "Intro"
+            },
+            {
+              "start_time": 46,
+              "title": "What's New"
+            },
+            {
+              "start_time": 148,
+              "title": "Two Types of Dashboards"
+            },
+            {
+              "start_time": 247,
+              "title": "Step #1"
+            },
+            {
+              "start_time": 331,
+              "title": "Step #2"
+            },
+            {
+              "start_time": 388,
+              "title": "Step #3"
+            },
+            {
+              "start_time": 522,
+              "title": "Step #4"
+            },
+            {
+              "start_time": 604,
+              "title": "Step #5"
+            },
+            {
+              "start_time": 670,
+              "title": "Auto-Updating Insights"
+            }
+          ],
+          "source_basis": "Gemini Video + Chapters + Description",
+          "tags": [
+            "claude",
+            "claude-workspace",
+            "automation",
+            "mcp-and-tools",
+            "ai-business"
+          ],
+          "rubric": {
+            "actionability": 3,
+            "signal": 3,
+            "demo_proof": 2,
+            "shelf_life": 2
+          },
+          "score": 10,
+          "verdict": "Must-Watch",
+          "practical_summary": "Learn a 5-step framework to build live, auto-updating dashboards in Claude using native connectors, complete with exact prompts and design best practices.",
+          "practical_takeaways": [
+            "Use a 5-step framework (Goal, Metrics, Check, Design, Build) to build focused dashboards that solve specific business questions (4:07).",
+            "Set up Claude routines to automatically refresh data and generate daily AI insights every morning (11:10)."
+          ],
+          "tools_mentioned": [
+            "Claude",
+            "Snowflake",
+            "BigQuery",
+            "Databricks",
+            "Redshift",
+            "ClickHouse",
+            "YouTube",
+            "Stripe"
+          ]
+        }
+      ]
+    },
     {
       "channel": {
         "handle": "@dylandavisAI",
@@ -23,7 +1168,7 @@
           "automation",
           "ai-business"
         ],
-        "weighted_score": 8.7
+        "weighted_score": 8.74
       },
       "videos": [
         {
@@ -293,7 +1438,7 @@
           "published_at": "2026-11-16T19:00:14Z",
           "duration_seconds": 620,
           "duration_label": "10m 20s",
-          "view_count": 4157,
+          "view_count": 4161,
           "like_count": 49,
           "thumbnail": "https://i.ytimg.com/vi/bC90Djl8Cy8/maxresdefault.jpg",
           "chapters": [],
@@ -685,7 +1830,7 @@
           "skills-and-prompts",
           "gemini"
         ],
-        "weighted_score": 8.46
+        "weighted_score": 8.52
       },
       "videos": [
         {
@@ -986,7 +2131,7 @@
           "published_at": "2026-11-17T15:54:23Z",
           "duration_seconds": 1439,
           "duration_label": "23m 59s",
-          "view_count": 1339,
+          "view_count": 1341,
           "like_count": 30,
           "thumbnail": "https://i.ytimg.com/vi/fVBpYMZzN-0/maxresdefault.jpg",
           "chapters": [
@@ -1195,7 +2340,7 @@
           "published_at": "2026-11-10T15:00:21Z",
           "duration_seconds": 1013,
           "duration_label": "16m 53s",
-          "view_count": 4862,
+          "view_count": 4874,
           "like_count": 42,
           "thumbnail": "https://i.ytimg.com/vi/Szq0P5vEoAs/maxresdefault.jpg",
           "chapters": [
@@ -1330,7 +2475,7 @@
           "published_at": "2026-11-04T17:35:27Z",
           "duration_seconds": 1099,
           "duration_label": "18m 19s",
-          "view_count": 2647,
+          "view_count": 2651,
           "like_count": 31,
           "thumbnail": "https://i.ytimg.com/vi/KlpTiPmidpk/maxresdefault.jpg",
           "chapters": [
@@ -1688,7 +2833,7 @@
           "skills-and-prompts",
           "automation"
         ],
-        "weighted_score": 8.28
+        "weighted_score": 8.39
       },
       "videos": [
         {
@@ -1871,7 +3016,7 @@
           "skills-and-prompts",
           "claude-workspace"
         ],
-        "weighted_score": 7.92
+        "weighted_score": 7.98
       },
       "videos": [
         {
@@ -1885,7 +3030,7 @@
           "published_at": "2026-11-26T03:09:23Z",
           "duration_seconds": 347,
           "duration_label": "5m 47s",
-          "view_count": 69344,
+          "view_count": 69372,
           "like_count": 971,
           "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/maxresdefault.jpg",
           "chapters": [
@@ -1971,7 +3116,7 @@
           "published_at": "2026-11-24T23:20:35Z",
           "duration_seconds": 710,
           "duration_label": "11m 50s",
-          "view_count": 108601,
+          "view_count": 108609,
           "like_count": 1535,
           "thumbnail": "https://i.ytimg.com/vi/nT_oMAIZ3P4/maxresdefault.jpg",
           "chapters": [
@@ -2042,8 +3187,8 @@
           "published_at": "2026-11-23T23:02:47Z",
           "duration_seconds": 994,
           "duration_label": "16m 34s",
-          "view_count": 923190,
-          "like_count": 11258,
+          "view_count": 923369,
+          "like_count": 11260,
           "thumbnail": "https://i.ytimg.com/vi/IMSYKloMFrE/maxresdefault.jpg",
           "chapters": [
             {
@@ -2134,7 +3279,7 @@
           "duration_seconds": 924,
           "duration_label": "15m 24s",
           "view_count": 877225,
-          "like_count": 8091,
+          "like_count": 8092,
           "thumbnail": "https://i.ytimg.com/vi/OMfU5iq8Eik/maxresdefault.jpg",
           "chapters": [
             {
@@ -2217,7 +3362,7 @@
           "published_at": "2026-11-20T03:10:32Z",
           "duration_seconds": 679,
           "duration_label": "11m 19s",
-          "view_count": 121390,
+          "view_count": 121391,
           "like_count": 1371,
           "thumbnail": "https://i.ytimg.com/vi/Qf0EzOEall8/maxresdefault.jpg",
           "chapters": [
@@ -2384,7 +3529,7 @@
           "published_at": "2026-11-05T19:59:15Z",
           "duration_seconds": 888,
           "duration_label": "14m 48s",
-          "view_count": 169259,
+          "view_count": 169264,
           "like_count": 1935,
           "thumbnail": "https://i.ytimg.com/vi/9RPUZLJ4v7Q/maxresdefault.jpg",
           "chapters": [
@@ -2662,7 +3807,7 @@
           "published_at": "2026-10-30T21:32:36Z",
           "duration_seconds": 704,
           "duration_label": "11m 44s",
-          "view_count": 367157,
+          "view_count": 367185,
           "like_count": 4264,
           "thumbnail": "https://i.ytimg.com/vi/P_hvEpI0twQ/maxresdefault.jpg",
           "chapters": [
@@ -2768,7 +3913,7 @@
           "skills-and-prompts",
           "ai-agents"
         ],
-        "weighted_score": 7.91
+        "weighted_score": 7.98
       },
       "videos": [
         {
@@ -2860,7 +4005,7 @@
           "published_at": "2026-11-21T22:09:54Z",
           "duration_seconds": 1466,
           "duration_label": "24m 26s",
-          "view_count": 27265,
+          "view_count": 27275,
           "like_count": 293,
           "thumbnail": "https://i.ytimg.com/vi/jdvr1k3st78/maxresdefault.jpg",
           "chapters": [],
@@ -3207,7 +4352,7 @@
           "ai-agents",
           "app-and-web-building"
         ],
-        "weighted_score": 7.83
+        "weighted_score": 7.87
       },
       "videos": [
         {
@@ -3221,8 +4366,8 @@
           "published_at": "2026-11-28T03:30:39Z",
           "duration_seconds": 459,
           "duration_label": "7m 39s",
-          "view_count": 7801,
-          "like_count": 436,
+          "view_count": 8165,
+          "like_count": 445,
           "thumbnail": "https://i.ytimg.com/vi/fBSI3HLoxWc/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Gemini Video + Description",
@@ -3265,7 +4410,7 @@
           "published_at": "2026-11-27T14:00:34Z",
           "duration_seconds": 758,
           "duration_label": "12m 38s",
-          "view_count": 2442,
+          "view_count": 2450,
           "like_count": 50,
           "thumbnail": "https://i.ytimg.com/vi/gwDGb9z_nHA/maxresdefault.jpg",
           "chapters": [],
@@ -3313,7 +4458,7 @@
           "duration_seconds": 366,
           "duration_label": "6m 06s",
           "view_count": 558831,
-          "like_count": 5279,
+          "like_count": 5284,
           "thumbnail": "https://i.ytimg.com/vi/0A3OMo4radM/maxresdefault.jpg",
           "chapters": [],
           "source_basis": "Gemini Video + Description",
@@ -3629,7 +4774,7 @@
           "published_at": "2026-11-12T02:00:10Z",
           "duration_seconds": 958,
           "duration_label": "15m 58s",
-          "view_count": 206188,
+          "view_count": 206194,
           "like_count": 1978,
           "thumbnail": "https://i.ytimg.com/vi/IjHdgHDYCvI/maxresdefault.jpg",
           "chapters": [],
@@ -3856,7 +5001,7 @@
           "skills-and-prompts",
           "ai-news"
         ],
-        "weighted_score": 7.65
+        "weighted_score": 7.79
       },
       "videos": [
         {
@@ -3870,7 +5015,7 @@
           "published_at": "2026-11-18T08:34:50Z",
           "duration_seconds": 6755,
           "duration_label": "1h 52m",
-          "view_count": 708,
+          "view_count": 710,
           "like_count": 19,
           "thumbnail": "https://i.ytimg.com/vi/0ZvYc-ztsnQ/maxresdefault.jpg",
           "chapters": [
@@ -4016,7 +5161,7 @@
           "mcp-and-tools",
           "automation"
         ],
-        "weighted_score": 7.54
+        "weighted_score": 7.61
       },
       "videos": [
         {
@@ -4300,7 +5445,7 @@
           "chatgpt",
           "ai-news"
         ],
-        "weighted_score": 7.49
+        "weighted_score": 7.59
       },
       "videos": [
         {
@@ -4531,7 +5676,7 @@
           "ai-news",
           "ai-business"
         ],
-        "weighted_score": 7.16
+        "weighted_score": 7.2
       },
       "videos": [
         {
@@ -4545,8 +5690,8 @@
           "published_at": "2026-11-25T18:27:23Z",
           "duration_seconds": 388,
           "duration_label": "6m 28s",
-          "view_count": 202604,
-          "like_count": 4164,
+          "view_count": 202638,
+          "like_count": 4165,
           "thumbnail": "https://i.ytimg.com/vi/F7QcpCl0Lg4/maxresdefault.jpg",
           "chapters": [
             {
@@ -4626,7 +5771,7 @@
           "published_at": "2026-11-24T22:00:43Z",
           "duration_seconds": 450,
           "duration_label": "7m 30s",
-          "view_count": 83747,
+          "view_count": 83751,
           "like_count": 1255,
           "thumbnail": "https://i.ytimg.com/vi/pdRDp3iULGk/maxresdefault.jpg",
           "chapters": [
@@ -4687,7 +5832,7 @@
           "published_at": "2026-11-20T00:41:40Z",
           "duration_seconds": 595,
           "duration_label": "9m 55s",
-          "view_count": 154819,
+          "view_count": 154818,
           "like_count": 1921,
           "thumbnail": "https://i.ytimg.com/vi/4TnNitqm8uM/maxresdefault.jpg",
           "chapters": [
@@ -4877,7 +6022,7 @@
           "published_at": "2026-11-16T22:21:02Z",
           "duration_seconds": 363,
           "duration_label": "6m 03s",
-          "view_count": 300134,
+          "view_count": 300154,
           "like_count": 5648,
           "thumbnail": "https://i.ytimg.com/vi/kM7lnhS_uE8/maxresdefault.jpg",
           "chapters": [],
@@ -4916,7 +6061,7 @@
           "published_at": "2026-11-16T16:42:43Z",
           "duration_seconds": 514,
           "duration_label": "8m 34s",
-          "view_count": 34432,
+          "view_count": 34475,
           "like_count": 436,
           "thumbnail": "https://i.ytimg.com/vi/EMysvWtyK0o/maxresdefault.jpg",
           "chapters": [
@@ -5025,7 +6170,7 @@
           "published_at": "2026-11-14T18:30:45Z",
           "duration_seconds": 2304,
           "duration_label": "38m 24s",
-          "view_count": 413698,
+          "view_count": 413732,
           "like_count": 6007,
           "thumbnail": "https://i.ytimg.com/vi/Pyl5yyT7h-g/maxresdefault.jpg",
           "chapters": [
@@ -5187,7 +6332,7 @@
           "published_at": "2026-11-11T20:35:24Z",
           "duration_seconds": 974,
           "duration_label": "16m 14s",
-          "view_count": 183796,
+          "view_count": 183795,
           "like_count": 2289,
           "thumbnail": "https://i.ytimg.com/vi/wpFw66kKixU/maxresdefault.jpg",
           "chapters": [
@@ -5396,7 +6541,7 @@
           "published_at": "2026-11-09T20:25:37Z",
           "duration_seconds": 510,
           "duration_label": "8m 30s",
-          "view_count": 431180,
+          "view_count": 431176,
           "like_count": 5215,
           "thumbnail": "https://i.ytimg.com/vi/foCBPrpbO68/maxresdefault.jpg",
           "chapters": [
@@ -5466,7 +6611,7 @@
           "published_at": "2026-11-09T15:22:02Z",
           "duration_seconds": 647,
           "duration_label": "10m 47s",
-          "view_count": 281580,
+          "view_count": 281591,
           "like_count": 5197,
           "thumbnail": "https://i.ytimg.com/vi/yMKHtJpgZzc/maxresdefault.jpg",
           "chapters": [
@@ -5566,8 +6711,8 @@
           "published_at": "2026-11-05T14:00:01Z",
           "duration_seconds": 323,
           "duration_label": "5m 23s",
-          "view_count": 891959,
-          "like_count": 12657,
+          "view_count": 892004,
+          "like_count": 12658,
           "thumbnail": "https://i.ytimg.com/vi/3wCkFtIz88g/maxresdefault.jpg",
           "chapters": [
             {
@@ -5645,7 +6790,7 @@
           "published_at": "2026-11-02T22:16:58Z",
           "duration_seconds": 866,
           "duration_label": "14m 26s",
-          "view_count": 1698430,
+          "view_count": 1698549,
           "like_count": 36438,
           "thumbnail": "https://i.ytimg.com/vi/KDyPHt4lW60/maxresdefault.jpg",
           "chapters": [
@@ -5817,7 +6962,7 @@
           "published_at": "2026-11-01T21:43:00Z",
           "duration_seconds": 290,
           "duration_label": "4m 50s",
-          "view_count": 568140,
+          "view_count": 568177,
           "like_count": 13728,
           "thumbnail": "https://i.ytimg.com/vi/8c6JZ18W0Bo/maxresdefault.jpg",
           "chapters": [],
@@ -5935,7 +7080,7 @@
           "published_at": "2026-10-30T18:39:44Z",
           "duration_seconds": 786,
           "duration_label": "13m 06s",
-          "view_count": 102269,
+          "view_count": 102273,
           "like_count": 930,
           "thumbnail": "https://i.ytimg.com/vi/lPo36U3q3h0/maxresdefault.jpg",
           "chapters": [
@@ -6039,7 +7184,7 @@
           "published_at": "2026-10-30T01:13:58Z",
           "duration_seconds": 557,
           "duration_label": "9m 17s",
-          "view_count": 41794,
+          "view_count": 41793,
           "like_count": 880,
           "thumbnail": "https://i.ytimg.com/vi/U3BAkWPA2gw/maxresdefault.jpg",
           "chapters": [
@@ -6220,7 +7365,7 @@
           "model-benchmarks",
           "automation"
         ],
-        "weighted_score": 6.96
+        "weighted_score": 6.99
       },
       "videos": [
         {
@@ -6235,7 +7380,7 @@
           "duration_seconds": 822,
           "duration_label": "13m 42s",
           "view_count": 26841,
-          "like_count": 533,
+          "like_count": 535,
           "thumbnail": "https://i.ytimg.com/vi/9gZXj1dqp40/maxresdefault.jpg",
           "chapters": [
             {
@@ -6320,7 +7465,7 @@
           "published_at": "2026-11-25T18:52:36Z",
           "duration_seconds": 716,
           "duration_label": "11m 56s",
-          "view_count": 32130,
+          "view_count": 32143,
           "like_count": 361,
           "thumbnail": "https://i.ytimg.com/vi/YHRCFtHD5yo/maxresdefault.jpg",
           "chapters": [
@@ -6625,7 +7770,7 @@
           "published_at": "2026-11-23T13:55:10Z",
           "duration_seconds": 513,
           "duration_label": "8m 33s",
-          "view_count": 37924,
+          "view_count": 37931,
           "like_count": 388,
           "thumbnail": "https://i.ytimg.com/vi/TqsT28sRag8/maxresdefault.jpg",
           "chapters": [
@@ -6758,7 +7903,7 @@
           "published_at": "2026-11-22T15:39:28Z",
           "duration_seconds": 729,
           "duration_label": "12m 09s",
-          "view_count": 87147,
+          "view_count": 87168,
           "like_count": 1039,
           "thumbnail": "https://i.ytimg.com/vi/0RF9ml43ups/maxresdefault.jpg",
           "chapters": [
@@ -6966,7 +8111,7 @@
           "published_at": "2026-11-20T17:34:00Z",
           "duration_seconds": 835,
           "duration_label": "13m 55s",
-          "view_count": 64080,
+          "view_count": 64082,
           "like_count": 742,
           "thumbnail": "https://i.ytimg.com/vi/ypvVi0oITFw/maxresdefault.jpg",
           "chapters": [
@@ -7049,7 +8194,7 @@
           "published_at": "2026-11-19T19:47:17Z",
           "duration_seconds": 748,
           "duration_label": "12m 28s",
-          "view_count": 52834,
+          "view_count": 52836,
           "like_count": 854,
           "thumbnail": "https://i.ytimg.com/vi/aaTqimE1J9w/maxresdefault.jpg",
           "chapters": [
@@ -7126,7 +8271,7 @@
           "published_at": "2026-11-19T13:39:42Z",
           "duration_seconds": 637,
           "duration_label": "10m 37s",
-          "view_count": 38132,
+          "view_count": 38136,
           "like_count": 365,
           "thumbnail": "https://i.ytimg.com/vi/DMdqpLr2DlQ/maxresdefault.jpg",
           "chapters": [
@@ -7336,7 +8481,7 @@
           "published_at": "2026-11-18T03:11:31Z",
           "duration_seconds": 1779,
           "duration_label": "29m 39s",
-          "view_count": 133215,
+          "view_count": 133243,
           "like_count": 1347,
           "thumbnail": "https://i.ytimg.com/vi/e5b4lgf2jXE/maxresdefault.jpg",
           "chapters": [
@@ -7573,7 +8718,7 @@
           "published_at": "2026-11-16T13:25:09Z",
           "duration_seconds": 1098,
           "duration_label": "18m 18s",
-          "view_count": 206235,
+          "view_count": 206258,
           "like_count": 2574,
           "thumbnail": "https://i.ytimg.com/vi/XSehihyKFqw/maxresdefault.jpg",
           "chapters": [
@@ -8041,7 +9186,7 @@
           "ai-news",
           "app-and-web-building"
         ],
-        "weighted_score": 6.68
+        "weighted_score": 6.71
       },
       "videos": [
         {
@@ -8055,7 +9200,7 @@
           "published_at": "2026-11-27T14:00:21Z",
           "duration_seconds": 1341,
           "duration_label": "22m 21s",
-          "view_count": 67045,
+          "view_count": 67179,
           "like_count": 880,
           "thumbnail": "https://i.ytimg.com/vi/U5Fnz5jaBzE/maxresdefault.jpg",
           "chapters": [
@@ -8142,7 +9287,7 @@
           "duration_seconds": 1126,
           "duration_label": "18m 46s",
           "view_count": 176871,
-          "like_count": 2290,
+          "like_count": 2291,
           "thumbnail": "https://i.ytimg.com/vi/h7oIQqSuqjc/maxresdefault.jpg",
           "chapters": [
             {
@@ -8216,7 +9361,7 @@
           "published_at": "2026-11-24T14:00:37Z",
           "duration_seconds": 1362,
           "duration_label": "22m 42s",
-          "view_count": 121909,
+          "view_count": 121929,
           "like_count": 1366,
           "thumbnail": "https://i.ytimg.com/vi/QjbubjsKqYc/maxresdefault.jpg",
           "chapters": [
@@ -8544,7 +9689,7 @@
           "published_at": "2026-11-18T21:36:36Z",
           "duration_seconds": 581,
           "duration_label": "9m 41s",
-          "view_count": 208144,
+          "view_count": 208146,
           "like_count": 2724,
           "thumbnail": "https://i.ytimg.com/vi/AbfheTIO2Ec/maxresdefault.jpg",
           "chapters": [],
@@ -8590,7 +9735,7 @@
           "published_at": "2026-11-17T14:00:14Z",
           "duration_seconds": 924,
           "duration_label": "15m 24s",
-          "view_count": 105520,
+          "view_count": 105524,
           "like_count": 1227,
           "thumbnail": "https://i.ytimg.com/vi/LnNX_ZsTzxw/maxresdefault.jpg",
           "chapters": [
@@ -9341,7 +10486,7 @@
           "published_at": "2026-11-02T14:00:29Z",
           "duration_seconds": 1765,
           "duration_label": "29m 25s",
-          "view_count": 85110,
+          "view_count": 85129,
           "like_count": 902,
           "thumbnail": "https://i.ytimg.com/vi/J55M-rnX-hY/maxresdefault.jpg",
           "chapters": [
@@ -9753,7 +10898,7 @@
       "published_at": "2026-11-26T03:09:23Z",
       "duration_seconds": 347,
       "duration_label": "5m 47s",
-      "view_count": 69344,
+      "view_count": 69372,
       "like_count": 971,
       "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/maxresdefault.jpg",
       "chapters": [
@@ -9826,6 +10971,83 @@
         "Artifacts",
         "Remote Control",
         "Skills"
+      ]
+    },
+    {
+      "video_id": "pULHlDNvmd4",
+      "url": "https://www.youtube.com/watch?v=pULHlDNvmd4",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "How to Instantly Optimize Your Claude Budget with ONE Skill",
+      "upload_date": "2026-11-25",
+      "published_at": "2026-11-25T14:53:33Z",
+      "duration_seconds": 994,
+      "duration_label": "16m 34s",
+      "view_count": 14047,
+      "like_count": 191,
+      "thumbnail": "https://i.ytimg.com/vi/pULHlDNvmd4/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 52,
+          "title": "Why Track Cost Per Task?"
+        },
+        {
+          "start_time": 163,
+          "title": "What Is a Mod?"
+        },
+        {
+          "start_time": 298,
+          "title": "Feature #1"
+        },
+        {
+          "start_time": 401,
+          "title": "Feature #2"
+        },
+        {
+          "start_time": 522,
+          "title": "Feature #3"
+        },
+        {
+          "start_time": 650,
+          "title": "Feature #4"
+        },
+        {
+          "start_time": 796,
+          "title": "Feature #5"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-code",
+        "mcp-and-tools",
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "Demonstrates a custom Claude Code budget mod and spend review skill that track real-time dollar costs per task, estimate expenses before execution, enforce spending limits, and optimize model and effort selection.",
+      "practical_takeaways": [
+        "Install the Task Budget mod into Claude Code to view live dollar costs per task step and set automated spending caps that pause execution at set thresholds (05:22).",
+        "Run the weekly Spend Review skill to analyze prompt logs, identify high-cost subagent or connector calls, and optimize model tiering based on task complexity (13:48)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude 3.5 Sonnet",
+        "Claude 3 Opus",
+        "Claude Haiku",
+        "Claude Fable"
       ]
     },
     {
@@ -9923,8 +11145,8 @@
       "published_at": "2026-11-23T23:02:47Z",
       "duration_seconds": 994,
       "duration_label": "16m 34s",
-      "view_count": 923190,
-      "like_count": 11258,
+      "view_count": 923369,
+      "like_count": 11260,
       "thumbnail": "https://i.ytimg.com/vi/IMSYKloMFrE/maxresdefault.jpg",
       "chapters": [
         {
@@ -10001,6 +11223,78 @@
         "Claude Skills",
         "Skill Creator",
         "Skillify"
+      ]
+    },
+    {
+      "video_id": "81Jg17dQz1A",
+      "url": "https://www.youtube.com/watch?v=81Jg17dQz1A",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Anthropic’s Study Just Revealed How The Top 1% Uses AI differently",
+      "upload_date": "2026-11-21",
+      "published_at": "2026-11-21T15:23:12Z",
+      "duration_seconds": 1147,
+      "duration_label": "19m 07s",
+      "view_count": 316576,
+      "like_count": 4441,
+      "thumbnail": "https://i.ytimg.com/vi/81Jg17dQz1A/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 47,
+          "title": "Lesson #1"
+        },
+        {
+          "start_time": 328,
+          "title": "Lesson #2"
+        },
+        {
+          "start_time": 509,
+          "title": "Lesson #3"
+        },
+        {
+          "start_time": 723,
+          "title": "Lesson #4"
+        },
+        {
+          "start_time": 830,
+          "title": "Lesson #5"
+        },
+        {
+          "start_time": 1008,
+          "title": "Lesson #6"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-code",
+        "skills-and-prompts",
+        "ai-agents",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "This video distills six actionable habits of expert AI power-users based on Anthropic's research data, offering a 4-part prompt framework, setup cleanup strategies, and techniques to streamline model feedback.",
+      "practical_takeaways": [
+        "Structure prompts using the 4-part framework—The Job, The Why, The Rules, and Done Means (02:43)—to let the model plan execution while adhering to pass/fail criteria.",
+        "Use /rewind or double-escape in Claude Code (06:36) to edit original prompts instead of building long correction threads, and enforce structured output styles (09:14) for fast reviews."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Claude Meetings",
+        "Fireflies"
       ]
     },
     {
@@ -10157,7 +11451,7 @@
       "published_at": "2026-11-19T13:39:42Z",
       "duration_seconds": 637,
       "duration_label": "10m 37s",
-      "view_count": 38132,
+      "view_count": 38136,
       "like_count": 365,
       "thumbnail": "https://i.ytimg.com/vi/DMdqpLr2DlQ/maxresdefault.jpg",
       "chapters": [
@@ -10250,6 +11544,74 @@
       ]
     },
     {
+      "video_id": "760CD-BhgcQ",
+      "url": "https://www.youtube.com/watch?v=760CD-BhgcQ",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "How to Make Your Claude Setup Work With Any AI",
+      "upload_date": "2026-11-19",
+      "published_at": "2026-11-19T07:00:05Z",
+      "duration_seconds": 674,
+      "duration_label": "11m 14s",
+      "view_count": 22565,
+      "like_count": 258,
+      "thumbnail": "https://i.ytimg.com/vi/760CD-BhgcQ/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 132,
+          "title": "Part #1"
+        },
+        {
+          "start_time": 366,
+          "title": "Part #2"
+        },
+        {
+          "start_time": 504,
+          "title": "Part #3"
+        },
+        {
+          "start_time": 585,
+          "title": "Part #4"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "chatgpt",
+        "claude-workspace",
+        "ai-agents",
+        "skills-and-prompts",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn how to build a model-agnostic AI setup by decoupling memory, skills, connectors, and chat interfaces using local Markdown folders and open-standard tools.",
+      "practical_takeaways": [
+        "Store project context and personal memory in local Markdown files using a standardized AGENTS.md file that any LLM can access (2:12).",
+        "Unify tool connections with meta-connectors like Composio and manage multi-model access through unified clients like T3 Code (8:24)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "ChatGPT",
+        "Composio",
+        "Baalda",
+        "T3 Code",
+        "DeepSeek",
+        "Wispr Flow"
+      ]
+    },
+    {
       "video_id": "E_9Sl9C7QNM",
       "url": "https://www.youtube.com/watch?v=E_9Sl9C7QNM",
       "channel_handle": "@dylandavisAI",
@@ -10301,7 +11663,7 @@
       "published_at": "2026-11-17T15:54:23Z",
       "duration_seconds": 1439,
       "duration_label": "23m 59s",
-      "view_count": 1339,
+      "view_count": 1341,
       "like_count": 30,
       "thumbnail": "https://i.ytimg.com/vi/fVBpYMZzN-0/maxresdefault.jpg",
       "chapters": [
@@ -10427,6 +11789,105 @@
       ]
     },
     {
+      "video_id": "uYdbxzxRWl8",
+      "url": "https://www.youtube.com/watch?v=uYdbxzxRWl8",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Anthropic Just Revealed How To 10x Your Claude Memory",
+      "upload_date": "2026-11-17",
+      "published_at": "2026-11-17T13:11:08Z",
+      "duration_seconds": 976,
+      "duration_label": "16m 16s",
+      "view_count": 80896,
+      "like_count": 1120,
+      "thumbnail": "https://i.ytimg.com/vi/uYdbxzxRWl8/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 55,
+          "title": "What Is Memory?"
+        },
+        {
+          "start_time": 143,
+          "title": "The Problem"
+        },
+        {
+          "start_time": 185,
+          "title": "Claude Dreaming"
+        },
+        {
+          "start_time": 321,
+          "title": "Where Memory Lives"
+        },
+        {
+          "start_time": 362,
+          "title": "Memory File #1"
+        },
+        {
+          "start_time": 396,
+          "title": "Memory File #2"
+        },
+        {
+          "start_time": 426,
+          "title": "Memory File #3"
+        },
+        {
+          "start_time": 543,
+          "title": "How /Dream Works"
+        },
+        {
+          "start_time": 591,
+          "title": "The Lead"
+        },
+        {
+          "start_time": 620,
+          "title": "The Analyzers"
+        },
+        {
+          "start_time": 741,
+          "title": "The Organizer"
+        },
+        {
+          "start_time": 855,
+          "title": "The Review Page"
+        },
+        {
+          "start_time": 918,
+          "title": "The Schedule"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-code",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "This video breaks down Anthropic's agent memory architecture across global, project, and topic files, and provides a multi-agent '/dream' skill to automatically audit, clean, and consolidate Claude's memory from past chat sessions.",
+      "practical_takeaways": [
+        "Navigate hidden Claude Code memory directories at ~/.claude/CLAUDE.md for global instructions and project-level MEMORY.md file indexes (05:21).",
+        "Automate nightly memory maintenance using a 6-step multi-agent pipeline (Lead, Analyzers, Organizer) with human-in-the-loop approval via a generated HTML review page (09:03)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Anthropic Managed Agents"
+      ]
+    },
+    {
       "video_id": "0SsMF-kepFM",
       "url": "https://www.youtube.com/watch?v=0SsMF-kepFM",
       "channel_handle": "@dylandavisAI",
@@ -10466,6 +11927,90 @@
         "Claude Opus 5.5",
         "Claude Sonnet 5.5",
         "Claude Haiku 5.5"
+      ]
+    },
+    {
+      "video_id": "C45VVcCV9OY",
+      "url": "https://www.youtube.com/watch?v=C45VVcCV9OY",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Anthropic Just Revealed How to Prompt Fable 5.2",
+      "upload_date": "2026-11-11",
+      "published_at": "2026-11-11T13:31:56Z",
+      "duration_seconds": 814,
+      "duration_label": "13m 34s",
+      "view_count": 245774,
+      "like_count": 2633,
+      "thumbnail": "https://i.ytimg.com/vi/C45VVcCV9OY/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 50,
+          "title": "Fable vs Opus 5.5"
+        },
+        {
+          "start_time": 283,
+          "title": "Tip #1"
+        },
+        {
+          "start_time": 352,
+          "title": "Tip #2"
+        },
+        {
+          "start_time": 431,
+          "title": "Tip #3"
+        },
+        {
+          "start_time": 520,
+          "title": "Tip #4"
+        },
+        {
+          "start_time": 559,
+          "title": "Tip #5"
+        },
+        {
+          "start_time": 602,
+          "title": "Tip #6"
+        },
+        {
+          "start_time": 679,
+          "title": "Tip #7"
+        },
+        {
+          "start_time": 740,
+          "title": "Tip #8"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-workspace",
+        "skills-and-prompts",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "The creator breaks down Anthropic's new Claude Fable 5.2 model by comparing it directly to Opus 5.5 across three real-world tasks and providing eight specific prompting rules, including setup audits and effort controls.",
+      "practical_takeaways": [
+        "Do not switch models mid-chat when using Fable 5.2 to prevent losing cached context and deep reasoning traces (4:43).",
+        "Use a structured four-part prompt framework (Job, Why, Guardrails, Done means) and the `/doctor` command to audit your outdated Claude rules for Fable 5.2 (7:11, 11:19)."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Opus 5.5",
+        "Claude Code",
+        "Claude Desk"
       ]
     },
     {
@@ -10541,6 +12086,78 @@
         "ChatGPT",
         "Claude",
         "Gemini"
+      ]
+    },
+    {
+      "video_id": "4d6OK7IGdBU",
+      "url": "https://www.youtube.com/watch?v=4d6OK7IGdBU",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Copy These 5 Claude Mods, Never Hit a Token Limit Again",
+      "upload_date": "2026-11-10",
+      "published_at": "2026-11-10T08:48:33Z",
+      "duration_seconds": 833,
+      "duration_label": "13m 53s",
+      "view_count": 159001,
+      "like_count": 2773,
+      "thumbnail": "https://i.ytimg.com/vi/4d6OK7IGdBU/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 106,
+          "title": "Mod #1"
+        },
+        {
+          "start_time": 293,
+          "title": "Mod #2"
+        },
+        {
+          "start_time": 411,
+          "title": "Mod #3"
+        },
+        {
+          "start_time": 534,
+          "title": "Mod #4"
+        },
+        {
+          "start_time": 614,
+          "title": "Mod #5"
+        },
+        {
+          "start_time": 718,
+          "title": "Mod #6"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-code",
+        "automation",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn how to use six custom Claude mods (such as Input Router, Effort Optimizer, and Handoff) to drastically reduce your token usage by 42% to 75% without compromising output quality.",
+      "practical_takeaways": [
+        "(1:46) Mod #1: Input Router ensures Claude only reads relevant parts of large files or connector results via cheaper models like Haiku.",
+        "(8:54) Mod #4: Cache Clock provides a countdown timer for chat cache warmth to prevent expensive cold restarts."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Claude Opus 5.5",
+        "Claude Haiku",
+        "Claude Sonnet"
       ]
     },
     {
@@ -10678,7 +12295,7 @@
       "published_at": "2026-11-09T15:22:02Z",
       "duration_seconds": 647,
       "duration_label": "10m 47s",
-      "view_count": 281580,
+      "view_count": 281591,
       "like_count": 5197,
       "thumbnail": "https://i.ytimg.com/vi/yMKHtJpgZzc/maxresdefault.jpg",
       "chapters": [
@@ -10768,6 +12385,113 @@
       ]
     },
     {
+      "video_id": "Q0ArTNWXeAU",
+      "url": "https://www.youtube.com/watch?v=Q0ArTNWXeAU",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "The Only Video You'll Need to Master Claude for 2027",
+      "upload_date": "2026-11-05",
+      "published_at": "2026-11-05T06:39:00Z",
+      "duration_seconds": 1511,
+      "duration_label": "25m 11s",
+      "view_count": 151949,
+      "like_count": 2638,
+      "thumbnail": "https://i.ytimg.com/vi/Q0ArTNWXeAU/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 69,
+          "title": "Tip #1"
+        },
+        {
+          "start_time": 145,
+          "title": "Tip #2"
+        },
+        {
+          "start_time": 286,
+          "title": "Tip #3"
+        },
+        {
+          "start_time": 366,
+          "title": "Tip #4"
+        },
+        {
+          "start_time": 458,
+          "title": "Tip #5"
+        },
+        {
+          "start_time": 511,
+          "title": "Tip #6"
+        },
+        {
+          "start_time": 612,
+          "title": "Tip #7"
+        },
+        {
+          "start_time": 703,
+          "title": "Tip #8"
+        },
+        {
+          "start_time": 846,
+          "title": "Tip #9"
+        },
+        {
+          "start_time": 942,
+          "title": "Tip #10"
+        },
+        {
+          "start_time": 1045,
+          "title": "Tip #11"
+        },
+        {
+          "start_time": 1144,
+          "title": "Tip #12"
+        },
+        {
+          "start_time": 1222,
+          "title": "Tip #13"
+        },
+        {
+          "start_time": 1333,
+          "title": "Tip #14"
+        },
+        {
+          "start_time": 1399,
+          "title": "Tip #15"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-workspace",
+        "automation",
+        "skills-and-prompts",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn 15 advanced, actionable tips for mastering Claude 3.5/5.5 workflows, covering expert briefing frameworks, artifact styling, skill creation, context management, and chat rewinds.",
+      "practical_takeaways": [
+        "Write structured briefs for complex tasks covering the job, why it matters, rules, and definition of done (02:25).",
+        "Use built-in artifacts for visual outputs like docs, slides, and live dashboards to speed up human review (06:06)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Baalda"
+      ]
+    },
+    {
       "video_id": "KlpTiPmidpk",
       "url": "https://www.youtube.com/watch?v=KlpTiPmidpk",
       "channel_handle": "@jamesnocode",
@@ -10778,7 +12502,7 @@
       "published_at": "2026-11-04T17:35:27Z",
       "duration_seconds": 1099,
       "duration_label": "18m 19s",
-      "view_count": 2647,
+      "view_count": 2651,
       "like_count": 31,
       "thumbnail": "https://i.ytimg.com/vi/KlpTiPmidpk/maxresdefault.jpg",
       "chapters": [
@@ -10914,7 +12638,7 @@
       "published_at": "2026-11-02T22:16:58Z",
       "duration_seconds": 866,
       "duration_label": "14m 26s",
-      "view_count": 1698430,
+      "view_count": 1698549,
       "like_count": 36438,
       "thumbnail": "https://i.ytimg.com/vi/KDyPHt4lW60/maxresdefault.jpg",
       "chapters": [
@@ -11181,7 +12905,7 @@
       "published_at": "2026-11-01T21:43:00Z",
       "duration_seconds": 290,
       "duration_label": "4m 50s",
-      "view_count": 568140,
+      "view_count": 568177,
       "like_count": 13728,
       "thumbnail": "https://i.ytimg.com/vi/8c6JZ18W0Bo/maxresdefault.jpg",
       "chapters": [],
@@ -11212,6 +12936,90 @@
         "Anthropic Opus 5.5",
         "Anthropic Sonnet 5.5",
         "Anthropic Haiku 5.5"
+      ]
+    },
+    {
+      "video_id": "3BkoIxN-EXs",
+      "url": "https://www.youtube.com/watch?v=3BkoIxN-EXs",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Claude's new DASHBOARDS Are Amazing (Master it in 12 minutes)",
+      "upload_date": "2026-11-01",
+      "published_at": "2026-11-01T09:45:28Z",
+      "duration_seconds": 754,
+      "duration_label": "12m 34s",
+      "view_count": 222026,
+      "like_count": 2051,
+      "thumbnail": "https://i.ytimg.com/vi/3BkoIxN-EXs/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 46,
+          "title": "What's New"
+        },
+        {
+          "start_time": 148,
+          "title": "Two Types of Dashboards"
+        },
+        {
+          "start_time": 247,
+          "title": "Step #1"
+        },
+        {
+          "start_time": 331,
+          "title": "Step #2"
+        },
+        {
+          "start_time": 388,
+          "title": "Step #3"
+        },
+        {
+          "start_time": 522,
+          "title": "Step #4"
+        },
+        {
+          "start_time": 604,
+          "title": "Step #5"
+        },
+        {
+          "start_time": 670,
+          "title": "Auto-Updating Insights"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-workspace",
+        "automation",
+        "mcp-and-tools",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 10,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn a 5-step framework to build live, auto-updating dashboards in Claude using native connectors, complete with exact prompts and design best practices.",
+      "practical_takeaways": [
+        "Use a 5-step framework (Goal, Metrics, Check, Design, Build) to build focused dashboards that solve specific business questions (4:07).",
+        "Set up Claude routines to automatically refresh data and generate daily AI insights every morning (11:10)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Snowflake",
+        "BigQuery",
+        "Databricks",
+        "Redshift",
+        "ClickHouse",
+        "YouTube",
+        "Stripe"
       ]
     },
     {
@@ -11268,8 +13076,8 @@
       "published_at": "2026-11-28T03:30:39Z",
       "duration_seconds": 459,
       "duration_label": "7m 39s",
-      "view_count": 7801,
-      "like_count": 436,
+      "view_count": 8165,
+      "like_count": 445,
       "thumbnail": "https://i.ytimg.com/vi/fBSI3HLoxWc/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Gemini Video + Description",
@@ -11312,7 +13120,7 @@
       "published_at": "2026-11-27T14:00:34Z",
       "duration_seconds": 758,
       "duration_label": "12m 38s",
-      "view_count": 2442,
+      "view_count": 2450,
       "like_count": 50,
       "thumbnail": "https://i.ytimg.com/vi/gwDGb9z_nHA/maxresdefault.jpg",
       "chapters": [],
@@ -11442,7 +13250,7 @@
       "published_at": "2026-11-25T18:52:36Z",
       "duration_seconds": 716,
       "duration_label": "11m 56s",
-      "view_count": 32130,
+      "view_count": 32143,
       "like_count": 361,
       "thumbnail": "https://i.ytimg.com/vi/YHRCFtHD5yo/maxresdefault.jpg",
       "chapters": [
@@ -11663,7 +13471,7 @@
       "duration_seconds": 924,
       "duration_label": "15m 24s",
       "view_count": 877225,
-      "like_count": 8091,
+      "like_count": 8092,
       "thumbnail": "https://i.ytimg.com/vi/OMfU5iq8Eik/maxresdefault.jpg",
       "chapters": [
         {
@@ -11787,7 +13595,7 @@
       "published_at": "2026-11-20T03:10:32Z",
       "duration_seconds": 679,
       "duration_label": "11m 19s",
-      "view_count": 121390,
+      "view_count": 121391,
       "like_count": 1371,
       "thumbnail": "https://i.ytimg.com/vi/Qf0EzOEall8/maxresdefault.jpg",
       "chapters": [
@@ -11917,7 +13725,7 @@
       "published_at": "2026-11-18T03:11:31Z",
       "duration_seconds": 1779,
       "duration_label": "29m 39s",
-      "view_count": 133215,
+      "view_count": 133243,
       "like_count": 1347,
       "thumbnail": "https://i.ytimg.com/vi/e5b4lgf2jXE/maxresdefault.jpg",
       "chapters": [
@@ -12017,7 +13825,7 @@
       "published_at": "2026-11-16T19:00:14Z",
       "duration_seconds": 620,
       "duration_label": "10m 20s",
-      "view_count": 4157,
+      "view_count": 4161,
       "like_count": 49,
       "thumbnail": "https://i.ytimg.com/vi/bC90Djl8Cy8/maxresdefault.jpg",
       "chapters": [],
@@ -12095,6 +13903,92 @@
       ]
     },
     {
+      "video_id": "_ioUbQftxBc",
+      "url": "https://www.youtube.com/watch?v=_ioUbQftxBc",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Anthropic’s Simple Cheat Sheet for Picking Claude Models + Effort",
+      "upload_date": "2026-11-14",
+      "published_at": "2026-11-14T11:55:25Z",
+      "duration_seconds": 934,
+      "duration_label": "15m 34s",
+      "view_count": 77370,
+      "like_count": 1225,
+      "thumbnail": "https://i.ytimg.com/vi/_ioUbQftxBc/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 56,
+          "title": "Models vs Effort"
+        },
+        {
+          "start_time": 133,
+          "title": "Haiku"
+        },
+        {
+          "start_time": 200,
+          "title": "Sonnet"
+        },
+        {
+          "start_time": 350,
+          "title": "Opus"
+        },
+        {
+          "start_time": 406,
+          "title": "Fable"
+        },
+        {
+          "start_time": 475,
+          "title": "The Model Selector Mod"
+        },
+        {
+          "start_time": 572,
+          "title": "Picking the Effort"
+        },
+        {
+          "start_time": 657,
+          "title": "When the Output Fails"
+        },
+        {
+          "start_time": 819,
+          "title": "Switching Models Mid-Chat"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-code",
+        "skills-and-prompts",
+        "automation",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "score": 9,
+      "verdict": "Must-Watch",
+      "practical_summary": "Explains Anthropic's framework for choosing the optimal Claude model tier and effort level to maximize output quality while reducing API token costs. Offers practical troubleshooting rules when LLM outputs fail, including why mid-chat model switches break prompt caching and thinking blocks.",
+      "practical_takeaways": [
+        "Select models based on knowledge requirements and use the effort dial to adjust reasoning depth rather than model intelligence (00:56).",
+        "Avoid changing models mid-chat in context-heavy sessions to prevent cache misses and lost thinking blocks; use a handoff prompt to open a fresh thread instead (13:39)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude 5.5 Opus",
+        "Claude 5.5 Sonnet",
+        "Claude 5.5 Haiku",
+        "Claude 5.2 Fable",
+        "Anthropic"
+      ]
+    },
+    {
       "video_id": "IjHdgHDYCvI",
       "url": "https://www.youtube.com/watch?v=IjHdgHDYCvI",
       "channel_handle": "@wearenocode",
@@ -12105,7 +13999,7 @@
       "published_at": "2026-11-12T02:00:10Z",
       "duration_seconds": 958,
       "duration_label": "15m 58s",
-      "view_count": 206188,
+      "view_count": 206194,
       "like_count": 1978,
       "thumbnail": "https://i.ytimg.com/vi/IjHdgHDYCvI/maxresdefault.jpg",
       "chapters": [],
@@ -12255,6 +14149,82 @@
       ]
     },
     {
+      "video_id": "k6JWDYvHr3U",
+      "url": "https://www.youtube.com/watch?v=k6JWDYvHr3U",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "This ONE Skill Will 10x Your Claude Setup",
+      "upload_date": "2026-11-06",
+      "published_at": "2026-11-06T11:26:16Z",
+      "duration_seconds": 936,
+      "duration_label": "15m 36s",
+      "view_count": 96206,
+      "like_count": 1334,
+      "thumbnail": "https://i.ytimg.com/vi/k6JWDYvHr3U/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 68,
+          "title": "Why Keep It Clean?"
+        },
+        {
+          "start_time": 173,
+          "title": "How the Detox Skill Works"
+        },
+        {
+          "start_time": 264,
+          "title": "Interface"
+        },
+        {
+          "start_time": 360,
+          "title": "Skills"
+        },
+        {
+          "start_time": 508,
+          "title": "Memory & Context"
+        },
+        {
+          "start_time": 681,
+          "title": "Connectors"
+        },
+        {
+          "start_time": 817,
+          "title": "Scheduled Tasks"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-code",
+        "automation",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "score": 9,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn how to use a custom 'Detox' skill for Claude to audit, clean up, and optimize your interface, skills, memory, connectors, and scheduled tasks in one automated workflow.",
+      "practical_takeaways": [
+        "Download and install the free Setup Detox skill (2:53) to automatically audit all five parts of your Claude setup.",
+        "Run the detox process regularly on a scheduled task (4:10) to clear dead files, prune unused skills, and save thousands of tokens per chat."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Anthropic",
+        "Composio",
+        "The Printing Press"
+      ]
+    },
+    {
       "video_id": "oBaT-wo9RTY",
       "url": "https://www.youtube.com/watch?v=oBaT-wo9RTY",
       "channel_handle": "@PaulJLipsky",
@@ -12342,8 +14312,8 @@
       "published_at": "2026-11-05T14:00:01Z",
       "duration_seconds": 323,
       "duration_label": "5m 23s",
-      "view_count": 891959,
-      "like_count": 12657,
+      "view_count": 892004,
+      "like_count": 12658,
       "thumbnail": "https://i.ytimg.com/vi/3wCkFtIz88g/maxresdefault.jpg",
       "chapters": [
         {
@@ -12615,6 +14585,78 @@
       ]
     },
     {
+      "video_id": "6JkQlMufzGE",
+      "url": "https://www.youtube.com/watch?v=6JkQlMufzGE",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+      "upload_date": "2026-11-27",
+      "published_at": "2026-11-27T20:11:16Z",
+      "duration_seconds": 1069,
+      "duration_label": "17m 49s",
+      "view_count": 12911,
+      "like_count": 263,
+      "thumbnail": "https://i.ytimg.com/vi/6JkQlMufzGE/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 40,
+          "title": "Get This Right First"
+        },
+        {
+          "start_time": 158,
+          "title": "Use Case #1"
+        },
+        {
+          "start_time": 402,
+          "title": "Use Case #2"
+        },
+        {
+          "start_time": 611,
+          "title": "Use Case #3"
+        },
+        {
+          "start_time": 830,
+          "title": "Use Case #4"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "creative-media",
+        "mcp-and-tools",
+        "skills-and-prompts",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "score": 8,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn how to leverage Claude Desktop alongside the Higgsfield MCP connector to design landing pages, product demo videos, high-converting thumbnails, and motion graphics. The video breaks down a structured workflow using design systems, live interactive artifacts, and custom skills to turn raw scripts or assets into complete media builds.",
+      "practical_takeaways": [
+        "Set up a reusable design system in Claude using brand guidelines or reference sites like Refero Styles to prevent generic AI UI outputs (0:40).",
+        "Produce automated video motion graphics by running Whisper locally for word-level timestamps, generating a multi-frame storyboard artifact, and rendering interactive HTML previews via HyperFrames Studio (13:50)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Desktop",
+        "Higgsfield",
+        "Seedance 2.5",
+        "GPT Image 2.6",
+        "ElevenLabs",
+        "Whisper",
+        "HyperFrames"
+      ]
+    },
+    {
       "video_id": "9gZXj1dqp40",
       "url": "https://www.youtube.com/watch?v=9gZXj1dqp40",
       "channel_handle": "@nateherk",
@@ -12626,7 +14668,7 @@
       "duration_seconds": 822,
       "duration_label": "13m 42s",
       "view_count": 26841,
-      "like_count": 533,
+      "like_count": 535,
       "thumbnail": "https://i.ytimg.com/vi/9gZXj1dqp40/maxresdefault.jpg",
       "chapters": [
         {
@@ -12751,7 +14793,7 @@
       "duration_seconds": 366,
       "duration_label": "6m 06s",
       "view_count": 558831,
-      "like_count": 5279,
+      "like_count": 5284,
       "thumbnail": "https://i.ytimg.com/vi/0A3OMo4radM/maxresdefault.jpg",
       "chapters": [],
       "source_basis": "Gemini Video + Description",
@@ -12796,8 +14838,8 @@
       "published_at": "2026-11-25T18:27:23Z",
       "duration_seconds": 388,
       "duration_label": "6m 28s",
-      "view_count": 202604,
-      "like_count": 4164,
+      "view_count": 202638,
+      "like_count": 4165,
       "thumbnail": "https://i.ytimg.com/vi/F7QcpCl0Lg4/maxresdefault.jpg",
       "chapters": [
         {
@@ -12878,7 +14920,7 @@
       "duration_seconds": 1126,
       "duration_label": "18m 46s",
       "view_count": 176871,
-      "like_count": 2290,
+      "like_count": 2291,
       "thumbnail": "https://i.ytimg.com/vi/h7oIQqSuqjc/maxresdefault.jpg",
       "chapters": [
         {
@@ -12952,7 +14994,7 @@
       "published_at": "2026-11-24T14:00:37Z",
       "duration_seconds": 1362,
       "duration_label": "22m 42s",
-      "view_count": 121909,
+      "view_count": 121929,
       "like_count": 1366,
       "thumbnail": "https://i.ytimg.com/vi/QjbubjsKqYc/maxresdefault.jpg",
       "chapters": [
@@ -13335,7 +15377,7 @@
       "published_at": "2026-11-18T08:34:50Z",
       "duration_seconds": 6755,
       "duration_label": "1h 52m",
-      "view_count": 708,
+      "view_count": 710,
       "like_count": 19,
       "thumbnail": "https://i.ytimg.com/vi/0ZvYc-ztsnQ/maxresdefault.jpg",
       "chapters": [
@@ -13595,7 +15637,7 @@
       "published_at": "2026-11-17T14:00:14Z",
       "duration_seconds": 924,
       "duration_label": "15m 24s",
-      "view_count": 105520,
+      "view_count": 105524,
       "like_count": 1227,
       "thumbnail": "https://i.ytimg.com/vi/LnNX_ZsTzxw/maxresdefault.jpg",
       "chapters": [
@@ -13770,6 +15812,71 @@
       "tools_mentioned": [
         "Google Antigravity",
         "Gemini 4 Argon"
+      ]
+    },
+    {
+      "video_id": "-Bdw1BpM0AU",
+      "url": "https://www.youtube.com/watch?v=-Bdw1BpM0AU",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Claude Meetings is a Game Changer (Master it in 12 minutes)",
+      "upload_date": "2026-11-15",
+      "published_at": "2026-11-15T06:30:21Z",
+      "duration_seconds": 741,
+      "duration_label": "12m 21s",
+      "view_count": 29383,
+      "like_count": 332,
+      "thumbnail": "https://i.ytimg.com/vi/-Bdw1BpM0AU/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 163,
+          "title": "Level #1"
+        },
+        {
+          "start_time": 275,
+          "title": "Level #2"
+        },
+        {
+          "start_time": 381,
+          "title": "Level #3"
+        },
+        {
+          "start_time": 551,
+          "title": "Level #4"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-workspace",
+        "ai-agents",
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "score": 8,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn how to structure workflows with Anthropic's Claude Meetings across four levels, from real-time meeting artifact generation to autonomous post-call task execution using scheduled tasks.",
+      "practical_takeaways": [
+        "Add 'Before any work, read the meeting notes of all calls that happened today' into your CLAUDE.md file to feed fresh meeting decisions directly into subsequent AI chats (7:52).",
+        "Automate post-meeting workflows by prompting Claude Code to run a scheduled hourly task that converts meeting action items into reviewable drafts (10:02)."
+      ],
+      "tools_mentioned": [
+        "Claude Meetings",
+        "Anthropic Claude",
+        "Google Meet",
+        "Google Calendar",
+        "Baalda"
       ]
     },
     {
@@ -14185,6 +16292,89 @@
       ]
     },
     {
+      "video_id": "Lodg0K3_zqk",
+      "url": "https://www.youtube.com/watch?v=Lodg0K3_zqk",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Claude’s New Artifacts Are Amazing (Master it in 15 minutes)",
+      "upload_date": "2026-11-09",
+      "published_at": "2026-11-09T06:30:09Z",
+      "duration_seconds": 895,
+      "duration_label": "14m 55s",
+      "view_count": 152339,
+      "like_count": 1827,
+      "thumbnail": "https://i.ytimg.com/vi/Lodg0K3_zqk/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 42,
+          "title": "What Are Live Artifacts?"
+        },
+        {
+          "start_time": 85,
+          "title": "Claude Docs"
+        },
+        {
+          "start_time": 200,
+          "title": "Claude Dashboards"
+        },
+        {
+          "start_time": 311,
+          "title": "5-Step Dashboard Framework"
+        },
+        {
+          "start_time": 437,
+          "title": "Claude Slides"
+        },
+        {
+          "start_time": 596,
+          "title": "Claude Motion"
+        },
+        {
+          "start_time": 705,
+          "title": "Claude Design"
+        },
+        {
+          "start_time": 788,
+          "title": "Build Internal Apps"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "claude-workspace",
+        "automation",
+        "mcp-and-tools",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "score": 8,
+      "verdict": "Must-Watch",
+      "practical_summary": "Learn how to utilize Claude's five new live artifacts (Docs, Dashboards, Slides, Motion, and Design) to build collaborative documents, live analytics, slide decks, and internal apps.",
+      "practical_takeaways": [
+        "Use /docs in chat to create editable, shareable documents that support embedded charts and collaborative editing (1:36).",
+        "Build live analytical dashboards connected to Stripe, HubSpot, and YouTube using /dashboard (3:28)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Google Docs",
+        "Notion",
+        "Figma",
+        "Stripe",
+        "HubSpot",
+        "YouTube"
+      ]
+    },
+    {
       "video_id": "IxpB4kjK620",
       "url": "https://www.youtube.com/watch?v=IxpB4kjK620",
       "channel_handle": "@wearenocode",
@@ -14283,7 +16473,7 @@
       "published_at": "2026-11-05T19:59:15Z",
       "duration_seconds": 888,
       "duration_label": "14m 48s",
-      "view_count": 169259,
+      "view_count": 169264,
       "like_count": 1935,
       "thumbnail": "https://i.ytimg.com/vi/9RPUZLJ4v7Q/maxresdefault.jpg",
       "chapters": [
@@ -14723,7 +16913,7 @@
       "published_at": "2026-10-30T18:39:44Z",
       "duration_seconds": 786,
       "duration_label": "13m 06s",
-      "view_count": 102269,
+      "view_count": 102273,
       "like_count": 930,
       "thumbnail": "https://i.ytimg.com/vi/lPo36U3q3h0/maxresdefault.jpg",
       "chapters": [
@@ -14908,7 +17098,7 @@
       "published_at": "2026-11-24T23:20:35Z",
       "duration_seconds": 710,
       "duration_label": "11m 50s",
-      "view_count": 108601,
+      "view_count": 108609,
       "like_count": 1535,
       "thumbnail": "https://i.ytimg.com/vi/nT_oMAIZ3P4/maxresdefault.jpg",
       "chapters": [
@@ -15065,7 +17255,7 @@
       "published_at": "2026-11-23T13:55:10Z",
       "duration_seconds": 513,
       "duration_label": "8m 33s",
-      "view_count": 37924,
+      "view_count": 37931,
       "like_count": 388,
       "thumbnail": "https://i.ytimg.com/vi/TqsT28sRag8/maxresdefault.jpg",
       "chapters": [
@@ -15198,7 +17388,7 @@
       "published_at": "2026-11-22T15:39:28Z",
       "duration_seconds": 729,
       "duration_label": "12m 09s",
-      "view_count": 87147,
+      "view_count": 87168,
       "like_count": 1039,
       "thumbnail": "https://i.ytimg.com/vi/0RF9ml43ups/maxresdefault.jpg",
       "chapters": [
@@ -15340,7 +17530,7 @@
       "published_at": "2026-11-21T22:09:54Z",
       "duration_seconds": 1466,
       "duration_label": "24m 26s",
-      "view_count": 27265,
+      "view_count": 27275,
       "like_count": 293,
       "thumbnail": "https://i.ytimg.com/vi/jdvr1k3st78/maxresdefault.jpg",
       "chapters": [],
@@ -15379,7 +17569,7 @@
       "published_at": "2026-11-19T19:47:17Z",
       "duration_seconds": 748,
       "duration_label": "12m 28s",
-      "view_count": 52834,
+      "view_count": 52836,
       "like_count": 854,
       "thumbnail": "https://i.ytimg.com/vi/aaTqimE1J9w/maxresdefault.jpg",
       "chapters": [
@@ -15496,7 +17686,7 @@
       "published_at": "2026-11-18T21:36:36Z",
       "duration_seconds": 581,
       "duration_label": "9m 41s",
-      "view_count": 208144,
+      "view_count": 208146,
       "like_count": 2724,
       "thumbnail": "https://i.ytimg.com/vi/AbfheTIO2Ec/maxresdefault.jpg",
       "chapters": [],
@@ -15702,7 +17892,7 @@
       "published_at": "2026-11-14T18:30:45Z",
       "duration_seconds": 2304,
       "duration_label": "38m 24s",
-      "view_count": 413698,
+      "view_count": 413732,
       "like_count": 6007,
       "thumbnail": "https://i.ytimg.com/vi/Pyl5yyT7h-g/maxresdefault.jpg",
       "chapters": [
@@ -15774,6 +17964,82 @@
       ],
       "tools_mentioned": [
         "AI Agents"
+      ]
+    },
+    {
+      "video_id": "vyhzL1tW7rE",
+      "url": "https://www.youtube.com/watch?v=vyhzL1tW7rE",
+      "channel_handle": "@BenAI92",
+      "channel_slug": "BenAI92",
+      "channel_name": "Ben AI",
+      "title": "Anthropic Just Dropped 4 BIG Updates (Master it in 15 min)",
+      "upload_date": "2026-11-13",
+      "published_at": "2026-11-13T11:48:12Z",
+      "duration_seconds": 897,
+      "duration_label": "14m 57s",
+      "view_count": 106709,
+      "like_count": 1105,
+      "thumbnail": "https://i.ytimg.com/vi/vyhzL1tW7rE/maxresdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro"
+        },
+        {
+          "start_time": 49,
+          "title": "What Is an Artifact?"
+        },
+        {
+          "start_time": 104,
+          "title": "Claude Sheets"
+        },
+        {
+          "start_time": 239,
+          "title": "Claude Whiteboards"
+        },
+        {
+          "start_time": 409,
+          "title": "Claude Data"
+        },
+        {
+          "start_time": 685,
+          "title": "Artifact Folders"
+        },
+        {
+          "start_time": 734,
+          "title": "Interactive Connectors"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude",
+        "automation",
+        "mcp-and-tools",
+        "app-and-web-building",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "score": 7,
+      "verdict": "Useful Skim",
+      "practical_summary": "An overview of Anthropic's new features including Claude Sheets, Claude Whiteboards, Claude Data dashboards, artifact folders, and interactive connectors.",
+      "practical_takeaways": [
+        "(1:04) Learn how to create and manage spreadsheets directly inside Claude using Claude Sheets.",
+        "(4:09) Use Claude Whiteboards for visual brainstorming and organizing ideas on an infinite canvas."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Sheets",
+        "Claude Whiteboards",
+        "Claude Data",
+        "Notion",
+        "Adobe",
+        "HubSpot",
+        "Stripe"
       ]
     },
     {
@@ -15947,7 +18213,7 @@
       "published_at": "2026-11-11T20:35:24Z",
       "duration_seconds": 974,
       "duration_label": "16m 14s",
-      "view_count": 183796,
+      "view_count": 183795,
       "like_count": 2289,
       "thumbnail": "https://i.ytimg.com/vi/wpFw66kKixU/maxresdefault.jpg",
       "chapters": [
@@ -16230,7 +18496,7 @@
       "published_at": "2026-11-10T15:00:21Z",
       "duration_seconds": 1013,
       "duration_label": "16m 53s",
-      "view_count": 4862,
+      "view_count": 4874,
       "like_count": 42,
       "thumbnail": "https://i.ytimg.com/vi/Szq0P5vEoAs/maxresdefault.jpg",
       "chapters": [
@@ -16365,7 +18631,7 @@
       "published_at": "2026-11-09T20:25:37Z",
       "duration_seconds": 510,
       "duration_label": "8m 30s",
-      "view_count": 431180,
+      "view_count": 431176,
       "like_count": 5215,
       "thumbnail": "https://i.ytimg.com/vi/foCBPrpbO68/maxresdefault.jpg",
       "chapters": [
@@ -16639,7 +18905,7 @@
       "published_at": "2026-10-30T01:13:58Z",
       "duration_seconds": 557,
       "duration_label": "9m 17s",
-      "view_count": 41794,
+      "view_count": 41793,
       "like_count": 880,
       "thumbnail": "https://i.ytimg.com/vi/U3BAkWPA2gw/maxresdefault.jpg",
       "chapters": [
@@ -16791,7 +19057,7 @@
       "published_at": "2026-11-20T17:34:00Z",
       "duration_seconds": 835,
       "duration_label": "13m 55s",
-      "view_count": 64080,
+      "view_count": 64082,
       "like_count": 742,
       "thumbnail": "https://i.ytimg.com/vi/ypvVi0oITFw/maxresdefault.jpg",
       "chapters": [
@@ -16874,7 +19140,7 @@
       "published_at": "2026-11-20T00:41:40Z",
       "duration_seconds": 595,
       "duration_label": "9m 55s",
-      "view_count": 154819,
+      "view_count": 154818,
       "like_count": 1921,
       "thumbnail": "https://i.ytimg.com/vi/4TnNitqm8uM/maxresdefault.jpg",
       "chapters": [
@@ -17029,7 +19295,7 @@
       "published_at": "2026-11-16T13:25:09Z",
       "duration_seconds": 1098,
       "duration_label": "18m 18s",
-      "view_count": 206235,
+      "view_count": 206258,
       "like_count": 2574,
       "thumbnail": "https://i.ytimg.com/vi/XSehihyKFqw/maxresdefault.jpg",
       "chapters": [
@@ -17337,7 +19603,7 @@
       "published_at": "2026-11-02T14:00:29Z",
       "duration_seconds": 1765,
       "duration_label": "29m 25s",
-      "view_count": 85110,
+      "view_count": 85129,
       "like_count": 902,
       "thumbnail": "https://i.ytimg.com/vi/J55M-rnX-hY/maxresdefault.jpg",
       "chapters": [
@@ -17574,7 +19840,7 @@
       "published_at": "2026-11-27T14:00:21Z",
       "duration_seconds": 1341,
       "duration_label": "22m 21s",
-      "view_count": 67045,
+      "view_count": 67179,
       "like_count": 880,
       "thumbnail": "https://i.ytimg.com/vi/U5Fnz5jaBzE/maxresdefault.jpg",
       "chapters": [
@@ -17816,7 +20082,7 @@
       "published_at": "2026-11-16T16:42:43Z",
       "duration_seconds": 514,
       "duration_label": "8m 34s",
-      "view_count": 34432,
+      "view_count": 34475,
       "like_count": 436,
       "thumbnail": "https://i.ytimg.com/vi/EMysvWtyK0o/maxresdefault.jpg",
       "chapters": [
@@ -18246,7 +20512,7 @@
       "published_at": "2026-10-30T21:32:36Z",
       "duration_seconds": 704,
       "duration_label": "11m 44s",
-      "view_count": 367157,
+      "view_count": 367185,
       "like_count": 4264,
       "thumbnail": "https://i.ytimg.com/vi/P_hvEpI0twQ/maxresdefault.jpg",
       "chapters": [
@@ -18443,7 +20709,7 @@
       "published_at": "2026-11-24T22:00:43Z",
       "duration_seconds": 450,
       "duration_label": "7m 30s",
-      "view_count": 83747,
+      "view_count": 83751,
       "like_count": 1255,
       "thumbnail": "https://i.ytimg.com/vi/pdRDp3iULGk/maxresdefault.jpg",
       "chapters": [
@@ -18798,7 +21064,7 @@
       "published_at": "2026-11-16T22:21:02Z",
       "duration_seconds": 363,
       "duration_label": "6m 03s",
-      "view_count": 300134,
+      "view_count": 300154,
       "like_count": 5648,
       "thumbnail": "https://i.ytimg.com/vi/kM7lnhS_uE8/maxresdefault.jpg",
       "chapters": [],

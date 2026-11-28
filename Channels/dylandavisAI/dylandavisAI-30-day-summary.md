@@ -1,6 +1,6 @@
 # @dylandavisAI (Dylan Davis) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 15 *(skipped 86 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.07 / 10 | **Must-Watch (8–10):** 15
 - **Top Tags:** `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation`, `#ai-business`
@@ -88,7 +88,7 @@
 
 ## [5 Habits That Work on People and Backfire on ChatGPT](https://www.youtube.com/watch?v=bC90Djl8Cy8)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-16 · **Duration:** 10m 20s · **Views:** 4,157 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-16 · **Duration:** 10m 20s · **Views:** 4,161 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business` `#education`
 
 **Practical Summary:** Learn five common communication habits that work with humans but fail with AI, and how to replace them with high-leverage prompting techniques like 'rambling' for context and 'interviewing' the model.

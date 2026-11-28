@@ -1,6 +1,6 @@
 # @wearenocode (Christian Peverelli) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 13 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.92 / 10 | **Must-Watch (8–10):** 11
 - **Top Tags:** `#claude`, `#claude-code`, `#automation`, `#ai-agents`, `#app-and-web-building`
@@ -9,7 +9,7 @@
 
 ## [Anthropic Just Killed AI Agents - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=fBSI3HLoxWc)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-28 · **Duration:** 7m 39s · **Views:** 7,801 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-28 · **Duration:** 7m 39s · **Views:** 8,165 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#grok` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn Anthropic's 'Agent Skills' framework, which shifts from building specialized agents to creating modular instruction folders (skills) that a single general-purpose agent can execute across different tools.
@@ -22,7 +22,7 @@
 
 ## [Make ChatGPT & Claude Promote YOU for FREE (AEO + SEO)](https://www.youtube.com/watch?v=gwDGb9z_nHA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-27 · **Duration:** 12m 38s · **Views:** 2,442 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-27 · **Duration:** 12m 38s · **Views:** 2,450 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#claude-code` `#automation` `#mcp-and-tools` `#sponsored-tool`
 
 **Practical Summary:** Learn a 5-step workflow to optimize your business for AI search engines like ChatGPT and Claude using the Semrush MCP and Claude. The process covers technical accessibility, brand consistency, and targeting high-intent buyer questions to increase your AI visibility score.
@@ -116,7 +116,7 @@
 
 ## [I Asked Fable 5.2 to Build the Same App at Every Effort Level](https://www.youtube.com/watch?v=IjHdgHDYCvI)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 15m 58s · **Views:** 206,188 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 15m 58s · **Views:** 206,194 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** A side-by-side benchmark of Claude Fable 5.2's six effort levels (Low to Ultracode) by building the same 3D open-world game, comparing build time, token usage, and output quality.

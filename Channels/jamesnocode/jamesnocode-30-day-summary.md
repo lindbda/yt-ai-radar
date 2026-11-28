@@ -1,6 +1,6 @@
 # @jamesnocode (James NoCode) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts`, `#gemini`
@@ -38,7 +38,7 @@
 
 ## [Learn 90% of Google AI Studio’s Advanced Features in Under 25 Minutes (2026)](https://www.youtube.com/watch?v=fVBpYMZzN-0)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,339 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,341 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** 24-minute deep guide to Google AI Studio's Playground and Build mode: system rules, Search + structured JSON outputs, side-by-side model testing, Google Maps/Firebase integration, two-way GitHub sync, exporting straight to Google Antigravity, and real API cost/usage logs.
@@ -67,7 +67,7 @@
 
 ## [Learn 90% of DeepSeek Harness in Under 20 Minutes (Claude Code Alternative)](https://www.youtube.com/watch?v=Szq0P5vEoAs)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 4,862 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 4,874 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-agents` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** 17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.
@@ -81,7 +81,7 @@
 
 ## [Learn 90% of Codex In Under 20 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=KlpTiPmidpk)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 2,647 · **Basis:** Chapters + Description  
+**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 2,651 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#skills-and-prompts`
 
 **Practical Summary:** 18-minute practical guide to OpenAI Codex: AGENTS.md setup, plan-first builds, git worktrees for risky edits, subagents, automated code review, custom skills, and scheduled tasks.

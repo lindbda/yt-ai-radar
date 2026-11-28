@@ -1,6 +1,6 @@
 # @googleantigravity (Google Antigravity) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 6 *(skipped 3 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.5 / 10 | **Must-Watch (8–10):** 3
 - **Top Tags:** `#gemini`, `#antigravity`, `#ai-agents`, `#mcp-and-tools`, `#automation`

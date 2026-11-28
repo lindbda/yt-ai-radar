@@ -1,6 +1,6 @@
 # @PaulJLipsky (Paul J Lipsky) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 20 *(skipped 0 Shorts <= 90s)*
 - **Average Usefulness Score:** 6.45 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#gemini`, `#claude`, `#chatgpt`, `#ai-news`, `#app-and-web-building`
@@ -9,7 +9,7 @@
 
 ## [AI News: New Claude Apps (Insane), Jensen's Back, and So Many ChatGPT Updates.](https://www.youtube.com/watch?v=U5Fnz5jaBzE)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-27 · **Duration:** 22m 21s · **Views:** 67,045 · **Basis:** Chapters + Description  
+**Date:** 2026-11-27 · **Duration:** 22m 21s · **Views:** 67,179 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#ai-news` `#claude-workspace`
 
 **Practical Summary:** Weekly AI news digest covering NVIDIA's CEO twist, building apps directly with Claude Apps, Gemini GIF generation, cheaper AI subscription tiers, iPhone dictation fixes, plus rapid-fire OpenAI, Google, Anthropic, and Meta updates.
@@ -37,7 +37,7 @@
 
 ## [Google’s New Antigravity For Knowledge Work](https://www.youtube.com/watch?v=QjbubjsKqYc)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 22m 42s · **Views:** 121,909 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 22m 42s · **Views:** 121,929 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#automation` `#ai-agents` `#mcp-and-tools`
 
 **Practical Summary:** 23-minute end-to-end walkthrough of Google Antigravity for everyday knowledge work powered by Gemini 4 Neon: setup, Project organization, model selection, local files + financial dashboards, Google Workspace app connections, scheduled automations, voice/browser tasks, and mobile limitations.
@@ -94,7 +94,7 @@
 
 ## [Gemini Neon Is Here (Personally Tested)](https://www.youtube.com/watch?v=AbfheTIO2Ec)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 9m 41s · **Views:** 208,144 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-18 · **Duration:** 9m 41s · **Views:** 208,146 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-news` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** This video evaluates Google's newly released Gemini 4 Neon model by comparing its output speed and visual coding quality against Gemini 4 Carbon across 3D web games and multi-style animations. Gemini 4 Neon demonstrates comparable or superior visual generation capabilities while operating roughly 2.5x faster than Carbon.
@@ -107,7 +107,7 @@
 
 ## [Claude Now Creates Cinematic Animations (Free Skill)](https://www.youtube.com/watch?v=LnNX_ZsTzxw)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 15m 24s · **Views:** 105,520 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 15m 24s · **Views:** 105,524 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#claude-code` `#creative-media` `#skills-and-prompts`
 
 **Practical Summary:** 15-minute practical tutorial with free downloadable Claude Code Animation & Style Skills (on Google Drive) plus copy-paste prompts—walking through 3D animation generation, Gemini API voiceover/music (Lyria) integration, and human-animation limits.
@@ -246,7 +246,7 @@
 
 ## [AI Agents on iPhone Duo Are Just Incredible](https://www.youtube.com/watch?v=J55M-rnX-hY)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 0/2  
-**Date:** 2026-11-02 · **Duration:** 29m 25s · **Views:** 85,110 · **Basis:** Chapters + Description  
+**Date:** 2026-11-02 · **Duration:** 29m 25s · **Views:** 85,129 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#grok` `#ai-agents` `#automation` `#sponsored-tool`
 
 **Practical Summary:** 29-minute mobile workflow walkthrough comparing Grok Bot, Viktor, ChatGPT, NotebookLM, Claude, Gemini, and Meta Muse on iPhone Duo split-screen to manage agents on the go.

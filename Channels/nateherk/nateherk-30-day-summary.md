@@ -1,6 +1,6 @@
 # @nateherk (Nate Herk | AI Automation) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-29 to 2026-11-27 (30 days)
 - **Videos Analyzed:** 24 *(skipped 33 Shorts <= 90s)*
 - **Average Usefulness Score:** 6.83 / 10 | **Must-Watch (8–10):** 8
 - **Top Tags:** `#claude`, `#claude-code`, `#ai-business`, `#model-benchmarks`, `#automation`
@@ -24,7 +24,7 @@
 
 ## [I Tested 9 Ways to Use Claude Code for Free (3 are worth it)](https://www.youtube.com/watch?v=YHRCFtHD5yo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 11m 56s · **Views:** 32,130 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 11m 56s · **Views:** 32,143 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#model-benchmarks` `#mcp-and-tools`
 
 **Practical Summary:** 12-minute systematic test of 9 free/low-cost ways to run Claude Code workflows across 5 everyday jobs against paid Claude—concluding the 3 worthwhile options are OpenCode (free harness), DeepSeek inside Claude Code, and local models if you already own the hardware.
@@ -81,7 +81,7 @@
 
 ## [I Paid Claude $1, $10, $100, and $1,000 to Build a Video Game](https://www.youtube.com/watch?v=TqsT28sRag8)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 8m 33s · **Views:** 37,924 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 8m 33s · **Views:** 37,931 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#claude-code` `#app-and-web-building`
 
 **Practical Summary:** 8.5-minute spend-ladder experiment giving Claude $1 (Haiku), $10 (Sonnet), $100 (Opus + 3 agents), and $1,000 (Fable + 8 agents) to build the same 3D open-world driving game—showing exactly where diminishing returns hit.
@@ -109,7 +109,7 @@
 
 ## [Anthropic Engineer Explains: How to Stop Hitting Claude's Token Limit](https://www.youtube.com/watch?v=0RF9ml43ups)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 12m 09s · **Views:** 87,147 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 12m 09s · **Views:** 87,168 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts`
 
 **Practical Summary:** 12-minute breakdown of an Anthropic Claude Code engineer's explanation for why users burn through token limits—covering the 'Lego problem', why cheaper models can cost more, warm vs. cold caches, the one-session trap, and loading context only when needed.
@@ -152,7 +152,7 @@
 
 ## [How I’d Become a Forward Deployed Engineer in 2027 (no code)](https://www.youtube.com/watch?v=ypvVi0oITFw)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 13m 55s · **Views:** 64,080 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 13m 55s · **Views:** 64,082 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#skills-and-prompts`
 
 **Practical Summary:** 14-minute 5-step career roadmap for breaking into Forward Deployed Engineer / AI implementation roles without a traditional coding background—covering the build stack, customer discovery skills, building a proof project, and where to apply.
@@ -166,7 +166,7 @@
 
 ## [Instead of Playing GTA 6, Build a Clipping Factory (Full Guide)](https://www.youtube.com/watch?v=aaTqimE1J9w)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 12m 28s · **Views:** 52,834 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 12m 28s · **Views:** 52,836 · **Basis:** Chapters + Description  
 **Tags:** `#grok` `#automation` `#ai-agents` `#creative-media`
 
 **Practical Summary:** 12.5-minute walkthrough of an automated TikTok/Instagram Reels clipping factory powered by Grok Bot ('Kenji') running every 2 hours—covering editing, posting, account warmup/view jail avoidance, feedback learning loops, guardrails, and startup cost.
@@ -180,7 +180,7 @@
 
 ## [How to Put Claude Code on a VPS in 10 Minutes](https://www.youtube.com/watch?v=DMdqpLr2DlQ)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-19 · **Duration:** 10m 37s · **Views:** 38,132 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 10m 37s · **Views:** 38,136 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** 10.5-minute exact step-by-step deployment guide to run Claude Code 24/7 on a Hostinger VPS and control your whole AI OS remotely via a locked-down Telegram bot (installing bun/tmux, reboot persistence, and 400k auto-compact).
@@ -221,7 +221,7 @@
 
 ## [I Tested Astra 6.2 vs. Fable 5.2. What You Need to Know.](https://www.youtube.com/watch?v=e5b4lgf2jXE)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 29m 39s · **Views:** 133,215 · **Basis:** Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 29m 39s · **Views:** 133,243 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#model-benchmarks` `#claude-code` `#app-and-web-building`
 
 **Practical Summary:** 30-minute comprehensive 12-task shootout between Claude Fable 5.2 (in Claude Code) and GPT-6.2 Astra (in Codex) across web design, slide decks, Canva painting, video editing, 3D summit, trip planning, financial modeling, and browser games—plus final score & costs.
@@ -263,7 +263,7 @@
 
 ## [The SIMPLEST Way To Make Money Online With Claude AI in 2026](https://www.youtube.com/watch?v=XSehihyKFqw)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 18m 18s · **Views:** 206,235 · **Basis:** Chapters + Description  
+**Date:** 2026-11-16 · **Duration:** 18m 18s · **Views:** 206,258 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#claude-workspace` `#app-and-web-building`
 
 **Practical Summary:** 18-minute practical 4-step monetization playbook: pick one real paying niche, build a working 15-minute prototype before pitching, avoid the localhost trap by deploying a live demo link, and close your first sale—with free Scrollcraft site skill.

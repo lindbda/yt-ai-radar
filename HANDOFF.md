@@ -14,9 +14,9 @@ Previous setup conversation: [Setup & v1 Build](conversation://587fe8ff-77dd-486
   - Stored locally in `.env` (gitignored) and as encrypted GitHub Actions Secrets — **never commit `.env`**.
 - **Google Drive Sync (`YT-AI`):** Folder IDs remain in `drive_folders.json` for optional local backups via `sync_to_drive.py`; daily cloud delivery targets GitHub Pages (`index.html`).
 
-### Monitored Channels (12)
+### Monitored Channels (13)
 - **Original 6:** `@RoboNuggets`, `@wearenocode`, `@princeeliot`, `@dylandavisAI`, `@PaulJLipsky`, `@nateherk`
-- **Starter Picks:** `@nicksaraev`, `@JeffSu`, `@aiexplained-official`
+- **Starter Picks & Additions:** `@nicksaraev`, `@JeffSu`, `@aiexplained-official`, `@BenAI92`
 - **Google Antigravity:** `@googleantigravity`, `@jamesnocode`
 - **AI in Education:** `@EricCurts`
 
