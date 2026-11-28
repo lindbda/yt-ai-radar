@@ -415,13 +415,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .channels-wrap { position: relative; margin-bottom: 18px; }
     .channels-grid {
       display: flex; gap: 10px; overflow-x: auto; scroll-behavior: smooth;
-      scroll-snap-type: x mandatory; padding: 2px 2px 8px;
-      scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent;
+      scroll-snap-type: x mandatory; padding: 2px;
+      scrollbar-width: none;
     }
-    .channels-grid::-webkit-scrollbar { height: 5px; }
-    .channels-grid::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
+    .channels-grid::-webkit-scrollbar { display: none; }
     .ch-card {
-      flex: 0 0 228px; scroll-snap-align: start;
+      flex: 0 0 260px; scroll-snap-align: start;
       background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
       padding: 10px 12px 12px; cursor: pointer; position: relative; overflow: hidden; min-width: 0;
       box-shadow: var(--card-shadow);

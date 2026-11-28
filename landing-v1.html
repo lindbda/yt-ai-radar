@@ -92,7 +92,8 @@
     .ed-card h3 { margin: 0 0 8px; font-size: 1.05rem; font-weight: 600; }
     .ed-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
 
-    .digest-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .digest-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    @media (max-width: 720px) { .digest-list { grid-template-columns: 1fr; } }
     .d-item {
       background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
       padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
@@ -184,7 +185,7 @@
       </div>
       <div class="digest-list" id="picksGrid"></div>
       <div style="margin-top:28px;">
-        <a class="btn btn-accent" href="./index.html">Browse All <span id="totalV">142</span> Analyzed Videos →</a>
+        <a class="btn btn-accent" href="./index.html"><span>Browse All <span id="totalV">142</span> Analyzed Videos →</span></a>
       </div>
     </div>
   </section>
