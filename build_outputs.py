@@ -420,7 +420,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
       padding: 12px 14px 14px; cursor: pointer; position: relative; overflow: hidden; min-width: 0;
       box-shadow: var(--card-shadow);
-      transition: border-color .15s, transform .15s, background-color .15s;
+      transition: border-color .15s, transform .15s;
     }
     .ch-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
     .ch-card.active {
@@ -442,7 +442,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .rank-1 .ch-rank { background: var(--amber-dim); color: var(--amber); border-color: var(--amber-border); }
     .rank-2 .ch-rank { background: var(--accent-dim); color: var(--accent); border-color: var(--accent-border); }
     .rank-3 .ch-rank { background: var(--slate-dim); color: var(--text-soft); border-color: var(--slate-border); }
-    .ch-meta { color: var(--muted); font-size: 0.76rem; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ch-meta { color: var(--muted); font-size: 0.72rem; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .ch-tags { color: var(--text-soft); opacity: 0.8; font-size: 0.72rem; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .ch-meter {
       position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--surface-2);
