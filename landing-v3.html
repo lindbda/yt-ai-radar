@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WatchWise — Watch Less AI YouTube. Keep What Actually Works.</title>
+  <title>The Daily Cut (Charcoal Edition) — Watch Less. Master What Works.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -30,7 +30,7 @@
     .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.96rem; }
     .dot-gold { width: 10px; height: 10px; border-radius: 3px; background: var(--gold); }
     .var-switch { display: inline-flex; gap: 4px; background: var(--card); padding: 3px; border-radius: 999px; border: 1px solid var(--line); }
-    .var-pill { font-size: 0.72rem; padding: 4px 10px; border-radius: 999px; color: var(--muted); font-weight: 500; }
+    .var-pill { font-size: 0.72rem; padding: 4px 11px; border-radius: 999px; color: var(--muted); font-weight: 500; }
     .var-pill.active { background: var(--gold); color: #111318; font-weight: 600; }
     .btn {
       display: inline-flex; align-items: center; gap: 7px; padding: 10px 18px; border-radius: 8px;
@@ -41,20 +41,26 @@
     .btn-gold { background: var(--gold); border-color: var(--gold); color: #111318; }
     .btn-gold:hover { background: #fbbf24; border-color: #fbbf24; }
 
-    .hero { padding: 66px 0 64px; border-bottom: 1px solid var(--line); }
-    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 38px; align-items: center; }
+    .hero { padding: 56px 0 60px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 38px; align-items: center; }
     @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } }
     .eyebrow { font-size: 0.74rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px; }
-    .hero h1 {
-      margin: 0 0 18px; font-size: clamp(2.6rem, 4.8vw, 4.1rem);
-      font-weight: 400; line-height: 1.03; letter-spacing: -0.02em;
-    }
+    .hero h1 { margin: 0 0 16px; font-size: clamp(2.55rem, 4.7vw, 4rem); font-weight: 400; line-height: 1.03; letter-spacing: -0.02em; }
     .hero h1 em { font-style: italic; color: var(--gold); }
-    .hero-sub { color: var(--muted); font-size: 1.02rem; max-width: 520px; margin: 0 0 28px; }
-    .stat-row { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 22px; border-top: 1px solid var(--line); }
-    .stat-row strong { display: block; font-size: 1.4rem; color: var(--gold); }
-    .stat-row span { font-size: 0.75rem; color: var(--muted); }
+    .hero-sub { color: var(--muted); font-size: 1rem; max-width: 470px; margin: 0 0 26px; }
+    .stat-row { margin-top: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .stat-row strong { display: block; font-size: 1.35rem; color: var(--gold); }
+    .stat-row span { font-size: 0.74rem; color: var(--muted); }
 
+    .studio-frame {
+      border-radius: 14px; overflow: hidden; border: 1px solid var(--line);
+      background: #0c0e12; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    .studio-frame img { display: block; width: 100%; height: auto; }
+
+    .band { padding: 60px 0; border-bottom: 1px solid var(--line); }
+    .split-picks { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: center; }
+    @media (max-width: 880px) { .split-picks { grid-template-columns: 1fr; } }
     .digest-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
     .d-row {
       display: block; padding: 13px; border-radius: 10px; background: var(--well);
@@ -63,9 +69,8 @@
     .d-row:last-child { margin-bottom: 0; }
     .d-row:hover { border-color: var(--gold-line); }
 
-    .band { padding: 62px 0; border-bottom: 1px solid var(--line); }
-    .sec-title { margin: 0 0 8px; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 400; }
-    .table-box { margin-top: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
+    .sec-title { margin: 0 0 8px; font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight: 400; }
+    .table-box { margin-top: 22px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; }
     th, td { padding: 12px 15px; border-bottom: 1px solid var(--line); }
     th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 500; }
@@ -78,11 +83,10 @@
 <body>
 <header class="topbar">
   <div class="wrap nav">
-    <a class="brand" href="./landing-v3.html"><span class="dot-gold"></span><span>WatchWise</span></a>
+    <a class="brand" href="./landing-v3.html"><span class="dot-gold"></span><span>The Daily Cut</span><span class="mono" style="font-size:0.7rem;color:var(--muted);">CHARCOAL</span></a>
     <div class="var-switch mono">
-      <a class="var-pill" href="./landing-v1.html">V1 · Editorial</a>
-      <a class="var-pill" href="./landing-v2.html">V2 · Swiss Blue</a>
-      <a class="var-pill active" href="./landing-v3.html">V3 · Charcoal Gold</a>
+      <a class="var-pill" href="./landing-v1.html">Warm Editorial</a>
+      <a class="var-pill active" href="./landing-v3.html">Charcoal &amp; Gold</a>
     </div>
     <a class="btn btn-gold" href="./index.html">Open Top Picks →</a>
   </div>
@@ -92,20 +96,37 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow mono">Daily 5:00 PM PT Curation · Built For Practical Learners</div>
+        <div class="eyebrow mono">Daily 5:00 PM PT Curation</div>
         <h1 class="serif">Watch less AI YouTube.<br />Keep what <em>actually works.</em></h1>
         <p class="hero-sub">
-          Skip the breathless thumbnails and 20-minute intros. Every evening at 5:00 PM PT, Gemini reviews new uploads across 13 top AI &amp; EdTech creators and ranks the tutorials worth your time.
+          Gemini reviews uploads from 13 vetted AI &amp; EdTech creators every evening, filtering Shorts and sponsors down to the real demos.
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:12px;">
           <a class="btn btn-gold" href="./index.html">Open Top Picks →</a>
           <a class="btn" href="#leaderboard">Creator Track Record</a>
         </div>
         <div class="stat-row">
-          <div><strong class="mono" id="hrs">37h+</strong><span>Screened in 30 days</span></div>
+          <div><strong class="mono" id="hrs">37h+</strong><span>Screened (30d)</span></div>
           <div><strong class="mono">5:00 PM</strong><span>Daily PT update</span></div>
-          <div><strong class="mono" id="chCnt">13</strong><span>Vetted creators</span></div>
+          <div><strong class="mono" id="chCnt">13</strong><span>Creators</span></div>
         </div>
+      </div>
+
+      <figure class="studio-frame" style="margin:0;">
+        <img src="./assets/charcoal-hero-lens.jpg" alt="Smoked-glass prism and brushed brass dial refining scattered shards into three illuminated plates" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split-picks">
+      <div>
+        <figure class="studio-frame" style="margin:0 0 18px;">
+          <img src="./assets/charcoal-creator-stack.jpg" alt="Three stepped obsidian pedestals with brushed amber-gold rings representing ranked creator quality" />
+        </figure>
+        <div class="eyebrow mono" style="margin-bottom:6px;">Confidence-Weighted</div>
+        <h2 class="serif" style="margin:0 0 6px;font-size:1.75rem;font-weight:400;">Quality backed by consistency.</h2>
+        <p style="margin:0;color:var(--muted);font-size:0.88rem;">A creator with 1 viral clip can't game #1. Scores blend raw quality with 30-day track record.</p>
       </div>
 
       <div class="digest-card">
@@ -120,8 +141,8 @@
 
   <section class="band" id="leaderboard">
     <div class="wrap">
-      <div class="eyebrow mono" style="margin-bottom:6px;">Confidence-Weighted Leaderboard (Bayesian m=5)</div>
-      <h2 class="sec-title serif">Creators ranked by consistency, not one-hit averages.</h2>
+      <div class="eyebrow mono" style="margin-bottom:6px;">Bayesian Leaderboard (Prior m=5)</div>
+      <h2 class="sec-title serif">Top 8 creators this month.</h2>
       <div class="table-box">
         <table>
           <thead>
@@ -139,8 +160,8 @@
 
 <footer>
   <div class="wrap foot-flex">
-    <div><strong style="color:var(--ink);">WatchWise</strong> · Variation 3 (Matte Charcoal + Brushed Amber-Gold · Instrument Serif)</div>
-    <div class="mono"><a href="./index.html">Dashboard</a> · <a href="./landing-v1.html">View V1</a> · <a href="./landing-v2.html">View V2</a></div>
+    <div><strong style="color:var(--ink);">The Daily Cut</strong> · Charcoal &amp; Gold Edition</div>
+    <div class="mono"><a href="./index.html">Dashboard</a> · <a href="./landing-v1.html">Warm Editorial Edition</a></div>
   </div>
 </footer>
 
