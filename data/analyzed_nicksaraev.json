@@ -1,0 +1,215 @@
+{
+  "channel_slug": "nicksaraev",
+  "videos": [
+    {
+      "video_id": "F7QcpCl0Lg4",
+      "source_basis": "Chapters + Description",
+      "tags": ["claude-workspace", "app-and-web-building", "automation"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "Walks through Claude Artifacts becoming installable desktop apps, demonstrating Linnet image editor, Sift folder automation, a 3D office planner, permission levels, and what native AI desktop apps mean for lightweight SaaS.",
+      "practical_takeaways": [
+        "Turn recurring Claude Artifacts (like folder organizers or internal utilities) into standalone desktop apps.",
+        "Review the permission levels section (5:32) before granting desktop Artifacts local folder access."
+      ],
+      "tools_mentioned": ["Claude Artifacts", "Claude Desktop"]
+    },
+    {
+      "video_id": "pdRDp3iULGk",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-news", "ai-agents"],
+      "rubric": {"actionability": 1, "signal": 2, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "Analysis of recent high-profile AI-assisted security breaches and what shrinking open-internet trust means for agent permissions and personal/business opsec.",
+      "practical_takeaways": [
+        "Apply least-privilege permissions and isolate sensitive credentials before connecting autonomous agents to accounts."
+      ],
+      "tools_mentioned": ["AI Agents"]
+    },
+    {
+      "video_id": "4TnNitqm8uM",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-business", "ai-news"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 0, "shelf_life": 2},
+      "practical_summary": "Strategic breakdown of Anthropic's IPO filing and why frontier labs absorb thin wrapper ideas—sharing 4 defensive playbooks: skip generic wrappers, build where labs won't go, protect SOPs, and hot-swap models.",
+      "practical_takeaways": [
+        "Keep prompts and SOPs model-agnostic so you can hot-swap between Claude, GPT, Gemini, and open-weight models."
+      ],
+      "tools_mentioned": ["Claude", "Open-Weight Models"]
+    },
+    {
+      "video_id": "JePtqPwfD6M",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "app-and-web-building"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "Hands-on 5-build stress test of OpenAI's GPT-6.2 Astra (landing pages, 3D water scene, arena shooter, robot escape level) comparing cost-per-task and visual/code reliability against competitors.",
+      "practical_takeaways": [
+        "Check cost-per-task and 'vibe benchmark' failure modes before switching production coding workflows to GPT-6.2 Astra."
+      ],
+      "tools_mentioned": ["GPT-6.2 Astra", "OpenAI"]
+    },
+    {
+      "video_id": "kM7lnhS_uE8",
+      "source_basis": "Title + Resource Links",
+      "tags": ["ai-news"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 0},
+      "practical_summary": "Short 6-minute commentary on shifting internet traffic and AI content/bot dynamics.",
+      "practical_takeaways": [
+        "High-level trend commentary with no specific workflow steps."
+      ],
+      "tools_mentioned": ["AI"]
+    },
+    {
+      "video_id": "EMysvWtyK0o",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-news"],
+      "rubric": {"actionability": 1, "signal": 2, "demo_proof": 1, "shelf_life": 1},
+      "practical_summary": "Essay on physical robotics and automation adoption (bathroom-cleaning robots, autonomous rideshare, creative industries) and what human skills remain defensible.",
+      "practical_takeaways": [
+        "Focus career and business bets on creative direction and human taste rather than routine execution."
+      ],
+      "tools_mentioned": ["Robotics", "Waymo"]
+    },
+    {
+      "video_id": "Pyl5yyT7h-g",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-business", "skills-and-prompts"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 1, "shelf_life": 2},
+      "practical_summary": "38-minute breakdown of 6 high-leverage AI-era career paths (starting with Forward Deployed Engineer) built around four economic shifts as agents run longer autonomously.",
+      "practical_takeaways": [
+        "Position yourself at human-AI bottlenecks (customer discovery, deployment, and system ownership) rather than pure syntax."
+      ],
+      "tools_mentioned": ["AI Agents"]
+    },
+    {
+      "video_id": "PvhjesKPASs",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-news", "ai-business"],
+      "rubric": {"actionability": 1, "signal": 2, "demo_proof": 0, "shelf_life": 0},
+      "practical_summary": "7-minute market reaction to NVIDIA leadership news and predictions on custom silicon vs. frontier labs.",
+      "practical_takeaways": [
+        "Macro industry commentary; skip if looking for hands-on workflows."
+      ],
+      "tools_mentioned": ["NVIDIA", "Anthropic", "OpenAI"]
+    },
+    {
+      "video_id": "wpFw66kKixU",
+      "source_basis": "Chapters + Description",
+      "tags": ["app-and-web-building", "creative-media", "model-benchmarks"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "16-minute showcase spending $1,000 in Claude Fable 5.2 across 15 interactive 3D/game/lighting demos (pinball, soft baked lighting, shooters), sharing the prompt patterns and real API costs.",
+      "practical_takeaways": [
+        "Grab the prompt techniques (like soft baked lighting at 1:57) if building interactive 3D/canvas web experiences."
+      ],
+      "tools_mentioned": ["Claude Fable 5.2"]
+    },
+    {
+      "video_id": "5mA9Hab09Do",
+      "source_basis": "Chapters + Description",
+      "tags": ["app-and-web-building", "creative-media"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "Fast 9-minute tour of 13 interactive builds in Claude Fable 5.2—including a wind-up racing game, code-driven clay stop-motion, Kintsugi physics bowl, and tactile UI dials.",
+      "practical_takeaways": [
+        "Great visual inspiration for interactive UI and physics micro-apps; pair with wpFw66kKixU for cost context."
+      ],
+      "tools_mentioned": ["Claude Fable 5.2"]
+    },
+    {
+      "video_id": "foCBPrpbO68",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "claude-workspace"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "8.5-minute launch-day test of Claude Fable 5.2 covering benchmark gains, live websites, particle simulations, nested virtual computers, and knowledge-work suitability.",
+      "practical_takeaways": [
+        "Use Fable 5.2 selectively for complex interactive/simulation builds rather than routine daily text."
+      ],
+      "tools_mentioned": ["Claude Fable 5.2"]
+    },
+    {
+      "video_id": "yMKHtJpgZzc",
+      "source_basis": "Chapters + Description",
+      "tags": ["claude-code", "automation", "skills-and-prompts"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "11-minute rapid-fire walkthrough of 13 practical personal workflows using Claude Code and voice/calling agents—such as calling your ISP to negotiate bills, diagnosing/speeding up your PC, and automating data-broker opt-outs.",
+      "practical_takeaways": [
+        "Use Claude Code directly on local system cleanup/diagnostics and pair voice agents with scripted bill-negotiation calls."
+      ],
+      "tools_mentioned": ["Claude Code", "Claude"]
+    },
+    {
+      "video_id": "3wCkFtIz88g",
+      "source_basis": "Chapters + Description",
+      "tags": ["skills-and-prompts", "claude-code"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 1, "shelf_life": 2},
+      "practical_summary": "5-minute distillation of Andrej Karpathy's real daily AI habits: short plain-English prompts, screenshots over long text explanations, custom personal model tests, cheap filters before Sonnet subagents, and sharing raw data rather than rigid apps.",
+      "practical_takeaways": [
+        "Paste screenshots instead of writing paragraphs when debugging UI or errors, and filter cheaply before invoking expensive subagents."
+      ],
+      "tools_mentioned": ["Claude", "Claude Sonnet"]
+    },
+    {
+      "video_id": "KDyPHt4lW60",
+      "source_basis": "Chapters + Description",
+      "tags": ["claude-code", "automation", "app-and-web-building"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "14.5-minute showcase of 33 concrete Claude Code & Claude projects across home hardware, personal finance, and creative utilities—removing smart-TV ads, fixing routers, repurposing old iPads, canceling subscriptions, and translating kids' games (free prompt pack).",
+      "practical_takeaways": [
+        "Pick 2–3 high-payoff personal builds (router/Wi-Fi diagnostics, subscription audit, or old-iPad wall dashboard) using the free prompt pack."
+      ],
+      "tools_mentioned": ["Claude Code", "Claude"]
+    },
+    {
+      "video_id": "8c6JZ18W0Bo",
+      "source_basis": "Title + Resource Links",
+      "tags": ["claude-code", "skills-and-prompts"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 1, "shelf_life": 2},
+      "practical_summary": "5-minute ultra-condensed crash course on getting started with Claude Code for beginners (with free course resources).",
+      "practical_takeaways": [
+        "Fast 5-minute starter primer if you have never opened Claude Code."
+      ],
+      "tools_mentioned": ["Claude Code"]
+    },
+    {
+      "video_id": "rl6QMOrwY5w",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "ai-business", "sponsored-tool"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 1, "shelf_life": 1},
+      "practical_summary": "12-minute analysis of why teams adopt open-weight/Chinese coding models like Kimi K3.1 Pro (price, 'good enough' benchmarks, deployment control, and security trade-offs).",
+      "practical_takeaways": [
+        "Weigh cost vs. data-residency requirements before routing enterprise code through third-party hosted open-weight APIs."
+      ],
+      "tools_mentioned": ["Kimi K3.1 Pro"]
+    },
+    {
+      "video_id": "lPo36U3q3h0",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "app-and-web-building"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "13-minute controlled benchmark comparing OpenAI's GPT-6.1 Terra vs. Claude Opus across 5 builds, token/time cost, computer use, vision, factual error rate, and the effort picker.",
+      "practical_takeaways": [
+        "Use GPT-6.1 Terra with the effort picker when token cost matters on bulk coding, and keep Opus for lower factual error rate."
+      ],
+      "tools_mentioned": ["GPT-6.1 Terra", "Claude Opus"]
+    },
+    {
+      "video_id": "U3BAkWPA2gw",
+      "source_basis": "Chapters + Description",
+      "tags": ["creative-media", "automation", "sponsored-tool"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "9-minute end-to-end production pipeline for faceless AI VTuber videos—character creation, scripting, Fish Audio voice synthesis, storyboarding, animation, rendering, and exact per-video costs.",
+      "practical_takeaways": [
+        "Follow the script -> Fish Audio voice -> storyboard -> animation render pipeline to test faceless avatar content."
+      ],
+      "tools_mentioned": ["Fish Audio", "AI Video Tools"]
+    },
+    {
+      "video_id": "25KVZUg56_s",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-business", "automation", "skills-and-prompts"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 1, "shelf_life": 2},
+      "practical_summary": "28-minute complete AI consulting blueprint covering Nick's 6-step delivery method: bottleneck discovery, the RACE framework, goal factoring, building and deploying routines, iterating with evals, and weekly team syncs.",
+      "practical_takeaways": [
+        "Run the RACE framework + Goal Factoring discovery call before writing any automation code for a client or team."
+      ],
+      "tools_mentioned": ["Claude", "Evals"]
+    }
+  ]
+}

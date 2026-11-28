@@ -1,0 +1,561 @@
+{
+  "channel_slug": "nateherk",
+  "videos": [
+    {
+      "video_id": "9gZXj1dqp40",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "automation",
+        "claude-code",
+        "creative-media",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "14-minute end-to-end case study growing a faceless Instagram account from 0 to 3,500 followers in 60 days using Claude Code + Blotato: live run from headline to carousel, account warmup, comment-to-DM automations, weekly self-improving analytics feedback loop, and monetization.",
+      "practical_takeaways": [
+        "Implement the weekly feedback loop (10:06) so Claude Code adjusts future carousels based on top-performing posts.",
+        "Follow account warmup rules (4:14) and comment-to-DM triggers (7:22) rather than cold-blasting automation."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Blotato"
+      ]
+    },
+    {
+      "video_id": "YHRCFtHD5yo",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "model-benchmarks",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "12-minute systematic test of 9 free/low-cost ways to run Claude Code workflows across 5 everyday jobs against paid Claude—concluding the 3 worthwhile options are OpenCode (free harness), DeepSeek inside Claude Code, and local models if you already own the hardware.",
+      "practical_takeaways": [
+        "Treat Claude Code as a swappable harness: test OpenCode or DeepSeek API routing to slash costs on routine tasks."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "OpenCode",
+        "DeepSeek"
+      ]
+    },
+    {
+      "video_id": "O_-QoxNBDX0",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "app-and-web-building",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "10.5-minute walkthrough of Claude's new installable Artifact Apps for Mac/Windows—how they work, 'pages that do things', what internal SaaS tools they can replace for a team, and lock-in trade-offs to weigh.",
+      "practical_takeaways": [
+        "Install recurring internal Claude Artifacts as native desktop apps instead of paying for lightweight single-purpose SaaS tools.",
+        "Check 8:12 ('The Lock-In Question') before building critical team workflows exclusively inside Artifacts."
+      ],
+      "tools_mentioned": [
+        "Claude Artifacts",
+        "Claude Apps"
+      ]
+    },
+    {
+      "video_id": "80fV5H-Wc_4",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "7-minute focused benchmark of Claude Code's new Code Mode (writing one small script instead of sequential tool calls) across 4 real tasks—showing ~35% fewer input tokens at the cost of slightly slower runtime.",
+      "practical_takeaways": [
+        "Turn on Code Mode when token/usage limits matter more than wall-clock speed on multi-tool jobs."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Code Mode"
+      ]
+    },
+    {
+      "video_id": "RFfaZMSWG6w",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "claude-code",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "7-minute news analysis on NVIDIA rehiring Jensen Huang 11 days after resigning and what it signals for Nvidia, Anthropic, and operators—plus a link to Nate's free open-source `grill-me` Claude Skill on GitHub.",
+      "practical_takeaways": [
+        "Grab the free `grill-me` Claude Skill from Nate's GitHub repo linked in the description."
+      ],
+      "tools_mentioned": [
+        "Claude Skills",
+        "GitHub"
+      ]
+    },
+    {
+      "video_id": "TqsT28sRag8",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "model-benchmarks",
+        "claude-code",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "8.5-minute spend-ladder experiment giving Claude $1 (Haiku), $10 (Sonnet), $100 (Opus + 3 agents), and $1,000 (Fable + 8 agents) to build the same 3D open-world driving game—showing exactly where diminishing returns hit.",
+      "practical_takeaways": [
+        "Benchmark your budget before spinning up expensive multi-agent Fable swarms when Sonnet or Opus gets 80%+ of the way there."
+      ],
+      "tools_mentioned": [
+        "Claude Haiku",
+        "Claude Sonnet",
+        "Claude Opus",
+        "Claude Fable"
+      ]
+    },
+    {
+      "video_id": "sVrmhD99BJk",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "14-minute catalog of 30 practical Grok Bot use cases organized across 4 difficulty/autonomy levels—from personal errands (cutting a cable bill, car negotiation, catching 4 years of tax mistakes) to business ops—ending with the top 3 to try first.",
+      "practical_takeaways": [
+        "Start with Level 1–2 wins (bill/contract audits and personal errands) before deploying Level 4 business bots."
+      ],
+      "tools_mentioned": [
+        "Grok Bot"
+      ]
+    },
+    {
+      "video_id": "0RF9ml43ups",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "12-minute breakdown of an Anthropic Claude Code engineer's explanation for why users burn through token limits—covering the 'Lego problem', why cheaper models can cost more, warm vs. cold caches, the one-session trap, and loading context only when needed.",
+      "practical_takeaways": [
+        "Start fresh sessions between distinct tasks instead of letting one giant session balloon cache/context costs.",
+        "Load heavy MCPs/skills lazily only when needed."
+      ],
+      "tools_mentioned": [
+        "Claude Code"
+      ]
+    },
+    {
+      "video_id": "NLNoZrzXrvU",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "google-gemini",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "9-minute structured evaluation of Google's Gemini 4 Neon—reviewing top community builds, where it excels vs. where it breaks, and Nate's direct head-to-head test against Claude Opus 5.5 to answer whether to switch.",
+      "practical_takeaways": [
+        "Use the 5:44 Opus vs. Neon comparison and 5:07 failure cases to decide which tasks belong on Gemini vs. Claude."
+      ],
+      "tools_mentioned": [
+        "Gemini 4 Neon",
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "video_id": "Xt_pAY0Mg4Q",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 0
+      },
+      "practical_summary": "7-minute financial breakdown of Anthropic's $1.8T IPO filing ($900B spending commitments vs. $6B debt) and what it implies for Claude subscription pricing and the broader AI market.",
+      "practical_takeaways": [
+        "Useful macro context on why AI pricing and usage caps keep shifting."
+      ],
+      "tools_mentioned": [
+        "Anthropic"
+      ]
+    },
+    {
+      "video_id": "ypvVi0oITFw",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-business",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "14-minute 5-step career roadmap for breaking into Forward Deployed Engineer / AI implementation roles without a traditional coding background—covering the build stack, customer discovery skills, building a proof project, and where to apply.",
+      "practical_takeaways": [
+        "Follow Steps 1–4 (8:33–11:36) to build one demonstrable client-style proof project combining no-code/AI stack + business discovery."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "AI Implementation Stack"
+      ]
+    },
+    {
+      "video_id": "aaTqimE1J9w",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "automation",
+        "ai-agents",
+        "creative-media"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "12.5-minute walkthrough of an automated TikTok/Instagram Reels clipping factory powered by Grok Bot ('Kenji') running every 2 hours—covering editing, posting, account warmup/view jail avoidance, feedback learning loops, guardrails, and startup cost.",
+      "practical_takeaways": [
+        "Build automated content pipelines with explicit warmup rules, view-jail checks, and human guardrails (8:32)."
+      ],
+      "tools_mentioned": [
+        "Grok Bot",
+        "TikTok",
+        "Instagram Reels"
+      ]
+    },
+    {
+      "video_id": "DMdqpLr2DlQ",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "automation",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "10.5-minute exact step-by-step deployment guide to run Claude Code 24/7 on a Hostinger VPS and control your whole AI OS remotely via a locked-down Telegram bot (installing bun/tmux, reboot persistence, and 400k auto-compact).",
+      "practical_takeaways": [
+        "Use tmux + Telegram pairing lock + 400k auto-compact (9:12) to safely run an always-on cloud Claude Code agent from your phone."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Hostinger VPS",
+        "Telegram Bot",
+        "tmux",
+        "bun"
+      ]
+    },
+    {
+      "video_id": "cMPisrqH1eQ",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "sponsored-tool",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 1,
+        "demo_proof": 1,
+        "shelf_life": 0
+      },
+      "practical_summary": "2-minute sponsored hardware spot demonstrating local AI agent execution on the MSI Prestige N16 Flip AI+ laptop with NVIDIA RTX Spark.",
+      "practical_takeaways": [
+        "Sponsored hardware overview; consider only if shopping for a local-LLM laptop."
+      ],
+      "tools_mentioned": [
+        "MSI Prestige N16 Flip AI+",
+        "NVIDIA RTX Spark"
+      ]
+    },
+    {
+      "video_id": "BqFimJpU1g8",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "model-benchmarks",
+        "chatgpt-openai",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "10-minute investigation into why Claude and GPT models appear degraded post-launch—reviewing official postmortems, quantization/routing 'four dials', daily benchmark trackers, and how to test whether your workflow actually regressed.",
+      "practical_takeaways": [
+        "Keep a small personal regression test suite of 3–5 prompts rather than relying on vibes when evaluating model updates."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "e5b4lgf2jXE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "model-benchmarks",
+        "chatgpt-openai",
+        "claude-code",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "30-minute comprehensive 12-task shootout between Claude Fable 5.2 (in Claude Code) and GPT-6.2 Astra (in Codex) across web design, slide decks, Canva painting, video editing, 3D summit, trip planning, financial modeling, and browser games—plus final score & costs.",
+      "practical_takeaways": [
+        "Use the chapter table to inspect whichever deliverable matches your own work (e.g., 24:15 Financial Model or 0:48 Web Design) and grab the free Scrollcraft website skill."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Code",
+        "GPT-6.2 Astra",
+        "Codex",
+        "Scrollcraft Skill"
+      ]
+    },
+    {
+      "video_id": "WkVxf22JLHI",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 0
+      },
+      "practical_summary": "4.5-minute myth-busting breakdown of recent Microsoft, aviation, and Chase outages—separating X rumors from official root causes while noting Claude Mythos's discovery of 10,000+ security flaws and the race to patch legacy systems.",
+      "practical_takeaways": [
+        "Quick sanity check on AI-cyberattack hype vs. legacy infrastructure fragility."
+      ],
+      "tools_mentioned": [
+        "Claude Mythos"
+      ]
+    },
+    {
+      "video_id": "8Pg6G5h05hk",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "10-minute distillation of Lydia Hallie's Anthropic talk on how Anthropic scaled from 2,500 to 30,000+ daily code changes—covering Auto mode, deny rules & sandboxes, tests/hooks/CI verification loops, and Claude Code Projects.",
+      "practical_takeaways": [
+        "Pair Auto mode with strict deny rules, sandbox isolation, and automated tests/hooks so Claude Code ships safely without constant hand-holding."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Code Projects"
+      ]
+    },
+    {
+      "video_id": "XSehihyKFqw",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-business",
+        "claude-workspace",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "18-minute practical 4-step monetization playbook: pick one real paying niche, build a working 15-minute prototype before pitching, avoid the localhost trap by deploying a live demo link, and close your first sale—with free Scrollcraft site skill.",
+      "practical_takeaways": [
+        "Show prospects a live deployed 15-minute Claude build rather than pitching abstract AI capabilities or localhost demos."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Scrollcraft Skill"
+      ]
+    },
+    {
+      "video_id": "dlkZr61G6vA",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-business",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "12-minute synthesis of 200+ Alex Hormozi clips on practical business AI: why he capped AI budgets, his $350,000 over-automation mistake, AI vs. human sales, and what AI still can't replicate (trust and distribution).",
+      "practical_takeaways": [
+        "Aim AI at clear business bottlenecks rather than automating complex core workflows prematurely."
+      ],
+      "tools_mentioned": [
+        "AI Workflows"
+      ]
+    },
+    {
+      "video_id": "mImbbszCjCI",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "creative-media",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "11-minute design teardown of 10,000 AI-generated websites—identifying why most look cheap ('highlighter happy', missing 60-30-10 color balance, weak typography/motion) and sharing 3 concrete rules + the free Scrollcraft Website Design Skill.",
+      "practical_takeaways": [
+        "Apply the 60-30-10 color rule, 3-layer hierarchy, and 3 motion rules (or drop in the Scrollcraft Skill) to immediately de-AI-ify generated sites."
+      ],
+      "tools_mentioned": [
+        "Scrollcraft Skill",
+        "Claude Code"
+      ]
+    },
+    {
+      "video_id": "O3g_m2i2IGU",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "15-minute ranking of 13 AI business models from worst to best—highlighting overhyped traps, best beginner entry offers, 'AI SEO', sticky recurring retainers, and why selling judgment beats selling raw tool setup.",
+      "practical_takeaways": [
+        "Focus on sticky, outcome-tied offers and domain judgment instead of commoditized prompt packs or hype trends."
+      ],
+      "tools_mentioned": [
+        "AI Agency Offers"
+      ]
+    },
+    {
+      "video_id": "tcb5q_6jwvY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "claude-code",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "22-minute plain-English map of 25 'Claude 2.0' concepts organized into 5 parts—models ('The Brain'), surfaces ('Where You Use Claude'), outputs ('What Claude Makes'), context/memory ('What Claude Knows'), and autonomy ('Letting Claude Work' + Scheduled Tasks).",
+      "practical_takeaways": [
+        "Bookmark this as the cleanest single reference map if Anthropic's rapid feature releases (Duet, Projects, Skills, Scheduled Tasks, Docs/Slides) feel overwhelming."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Duet",
+        "Claude Projects",
+        "Claude Skills",
+        "Scheduled Tasks"
+      ]
+    },
+    {
+      "video_id": "DByAR5Su1Yw",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "model-benchmarks",
+        "claude-code",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "14-minute controlled experiment running Claude Code with 'Make it better' 100 times in a row on a bad coffee-shop website using Sonnet 5.5 vs. Opus 5.5—showing Sonnet's surgical edits vs. Opus ballooning to 21,000 lines of feature bloat.",
+      "practical_takeaways": [
+        "Never run unbounded 'make it better' loops with Opus; define clear stopping criteria and use Sonnet for incremental UI polish."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Sonnet 5.5",
+        "Claude Opus 5.5"
+      ]
+    }
+  ]
+}

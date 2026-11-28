@@ -1,0 +1,251 @@
+{
+  "channel_slug": "RoboNuggets",
+  "videos": [
+    {
+      "video_id": "7cX9Jqgi7_I",
+      "source_basis": "Transcript + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "Step-by-step non-technical walkthrough for turning Claude Desktop's Code tab into a persistent to-do agent: create a dedicated home folder, pick Opus 5.5 at medium effort with Auto mode, build a CLAUDE.md memory file by voice-interviewing Claude (Ctrl+D), connect task apps or build an installable Artifact to-do app, enable Remote Control from your phone, schedule routine runs, and convert repeated sessions into reusable Skills.",
+      "practical_takeaways": [
+        "Set Claude Code to Opus 5.5 (medium effort) + Auto mode for steady autonomous execution without burning usage limits.",
+        "Voice-dump your preferences (Ctrl+D) and let Claude interview you to populate your workspace memory file.",
+        "Install generated Artifacts as standalone desktop apps and save successful workflows as reusable Skill subfolders."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Desktop",
+        "Artifacts",
+        "Remote Control",
+        "Skills"
+      ]
+    },
+    {
+      "video_id": "nT_oMAIZ3P4",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Distills Anthropic's updated Claude Code best practices (from Lydia Hallie's engineering talk) into five operational habits: steering the model, knowing when to auto-approve vs. deny risky actions, verifying outputs systematically, and structuring fresh sessions.",
+      "practical_takeaways": [
+        "Use structured rules across Steering, Approving, Disapproving, Verifying, and Session Starts rather than ad-hoc prompting.",
+        "Pairs directly with Anthropic's official Rethinking Claude Code Best Practices talk."
+      ],
+      "tools_mentioned": [
+        "Claude Code"
+      ]
+    },
+    {
+      "video_id": "IMSYKloMFrE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "Explains why Anthropic's internal engineers shifted from building brittle custom agent harnesses to modular Claude Skills, walking through a 7-level maturity ladder (Level 0 manual skills, Skill Creator, Skillify, screen-recording-to-skill, higher-order skills, borrowed skills, and smarter-model adaptation).",
+      "practical_takeaways": [
+        "Invest in portable Skill folders instead of one-off complex agent orchestration.",
+        "Use Skillify and screen recordings to turn existing repetitive workflows into repeatable Skills."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Skills",
+        "Skill Creator",
+        "Skillify"
+      ]
+    },
+    {
+      "video_id": "OMfU5iq8Eik",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "mcp-and-tools",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Hands-on walkthrough of 7 new Claude workspace capabilities—Meets, Whiteboards, Sheets, Data, Interactive Connectors, Themes, and Advisor—showing practical prompts to run spreadsheets, visual strategy boards, and connected workflows directly inside Claude.",
+      "practical_takeaways": [
+        "Use Claude Whiteboards, Sheets, and Data together before exporting to external office suites.",
+        "Interactive Connectors and Advisor add live tool actions and decision review inside chat."
+      ],
+      "tools_mentioned": [
+        "Claude Meets",
+        "Claude Whiteboards",
+        "Claude Sheets",
+        "Claude Data",
+        "Interactive Connectors"
+      ]
+    },
+    {
+      "video_id": "Qf0EzOEall8",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "mcp-and-tools",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Breaks down Claude Code's new 'Code Mode' harness (where the model writes compact code to batch tool calls instead of invoking tools one-by-one), compares it to Cloudflare's Code Mode, shows how to toggle it on, and shares A/B test results alongside Anthropic, Datadog, and Browser Use findings.",
+      "practical_takeaways": [
+        "Enable Code Mode for multi-step tool chains to cut redundant token overhead.",
+        "Evaluate trade-offs using on-vs-off benchmarks before making it your default."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Code Mode",
+        "Cloudflare",
+        "Browser Use"
+      ]
+    },
+    {
+      "video_id": "QCSavlDtZOE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "model-benchmarks",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "No-hype evaluation of Claude Fable 5.2 compared against Opus 5.5 across 7 real business/creative use cases, showing where the heavier Fable 5.2 model justifies its higher cost and where Opus 5.5 remains the smarter daily default.",
+      "practical_takeaways": [
+        "Reserve Fable 5.2 for the hardest reasoning/creative tasks where Opus 5.5 falls short.",
+        "Keep Opus 5.5 for routine knowledge work to protect usage limits and speed."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "video_id": "9RPUZLJ4v7Q",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "14-minute practical guide to Claude Dashboards organized around 5 core pillars for turning business files, metrics, and workflows into live interactive dashboards inside Claude.",
+      "practical_takeaways": [
+        "Structure dashboard prompts around clear data sources and recurring KPI views.",
+        "Reuse the 5-pillar pattern to build client or personal ops dashboards without external BI tools."
+      ],
+      "tools_mentioned": [
+        "Claude Dashboards"
+      ]
+    },
+    {
+      "video_id": "nIgKOAe3dxs",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Comprehensive 28-minute reference covering 38 practical Grok Bot features—memory import, sub-bot hiring, inbox-first workflows, voice memo replies, reusable skills, event triggers, passive routines, PC/1Password/X/phone-call integrations, Claude Code bridge, and backlog management.",
+      "practical_takeaways": [
+        "Start with Inbox First + Review Before Sending + Passive Routines to keep autonomous bots safe.",
+        "Bridge Grok Bot with Claude Code and 1Password/PC tools for end-to-end personal ops."
+      ],
+      "tools_mentioned": [
+        "Grok Bot",
+        "Claude Code",
+        "1Password"
+      ]
+    },
+    {
+      "video_id": "P_hvEpI0twQ",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "ai-news",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "11-minute breakdown of 10 major Grok Bot updates, pricing/getting-started details, and practical implications for automating business workflows.",
+      "practical_takeaways": [
+        "Review pricing and capability changes before adopting Grok Bot for business tasks.",
+        "Note: largely superseded in depth by the follow-up 38-feature tutorial (nIgKOAe3dxs)."
+      ],
+      "tools_mentioned": [
+        "Grok Bot"
+      ]
+    },
+    {
+      "video_id": "0SFKD0xkdR8",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "creative-media",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Demonstrates 'Jev for Images' with a one-prompt setup, cost/limit breakdown, and 8 concrete visual automation use cases showing how to generate and iterate production visuals systematically.",
+      "practical_takeaways": [
+        "Use the one-prompt setup pattern and check per-run cost limits before scaling visual batches.",
+        "Apply the 8 use-case templates for marketing, thumbnails, and automated asset pipelines."
+      ],
+      "tools_mentioned": [
+        "Jev for Images"
+      ]
+    }
+  ]
+}

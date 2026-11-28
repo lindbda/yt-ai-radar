@@ -1,0 +1,194 @@
+{
+  "channel_slug": "princeeliot",
+  "videos": [
+    {
+      "video_id": "pIxS1JSlJLE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "chatgpt-openai",
+        "ai-business",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Urgent migration playbook ahead of OpenAI's December 11 Custom GPT retirement: live test of what breaks when using OpenAI's auto-migrate button, how to preserve client share links via Chat Thing, and how Eliot replaced his own public GPT.",
+      "practical_takeaways": [
+        "Audit any Custom GPTs shared with clients or teams before Dec 11—auto-migration drops features and breaks simple share workflows.",
+        "Evaluate alternatives like Chat Thing if you rely on public/client-facing shareable bots."
+      ],
+      "tools_mentioned": [
+        "ChatGPT Custom GPTs",
+        "Chat Thing"
+      ]
+    },
+    {
+      "video_id": "3ly3ThfumQY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "18-minute clean-slate Claude setup guide: configures plan, privacy, and memory settings first, frames the 4 Claude models as 4 distinct team roles, and runs a 15-minute live 'Claude Onboarding Interview' (free Notion prompt included) so Claude learns your business by asking questions.",
+      "practical_takeaways": [
+        "Stop writing bios from scratch—paste the onboarding interview prompt and let Claude interview you for 15 minutes.",
+        "Check your privacy and memory toggles on any new Claude account before pasting sensitive business context."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Notion"
+      ]
+    },
+    {
+      "video_id": "jdvr1k3st78",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "ai-business",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "24-minute showcase of 26 real everyday and small-business jobs handed to Claude (with a free 26-prompt pack)—from auditing forgotten subscriptions and selling drawer items from photos to podcast booking outreach and convening an AI board of advisors.",
+      "practical_takeaways": [
+        "Move beyond email polishing: test photo-based diagnostics/listings, bank/subscription audits, and advisor-board decision prompts.",
+        "Grab the 1-prompt-per-job pack to adopt 2–3 high-ROI habits immediately."
+      ],
+      "tools_mentioned": [
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "myIUwdP_tKY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "model-benchmarks",
+        "ai-agents",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Unedited side-by-side test giving Claude and Grok Bot the exact same 5 business tasks—turning transcripts into LinkedIn posts, designing a YouTube thumbnail, hunting Black Friday SaaS deals, building a promo offer, and mining audience leads—with a clear verdict on which tool wins each job.",
+      "practical_takeaways": [
+        "Don't assume one tool wins everything: use the per-job winner breakdown to decide whether Grok Bot justifies an extra subscription alongside Claude."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Grok Bot"
+      ]
+    },
+    {
+      "video_id": "LiGVnlShHBc",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "ai-business",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "27-minute end-to-end client pitch build entirely inside Claude's new native suite—live search dashboard in Claude Data, brand design system, keyword research in Claude Sheets, pitch deck in Claude Slides, written proposal in Claude Docs, and strategy diagram on a Claude Whiteboard.",
+      "practical_takeaways": [
+        "Eliminate app-switching for client pitches by chaining Data, Design Systems, Sheets, Slides, Docs, and Whiteboards inside one Claude workspace.",
+        "Use the free prompt vault to replicate the 6-artifact client pitch flow."
+      ],
+      "tools_mentioned": [
+        "Claude Data",
+        "Claude Sheets",
+        "Claude Slides",
+        "Claude Docs",
+        "Claude Whiteboards"
+      ]
+    },
+    {
+      "video_id": "i84snbcqe5s",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "automation",
+        "ai-business",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "50-minute deep masterclass on escaping 'sacred long chats' by understanding context/tokens, building a Company HQ Claude Project with structured Company DNA files, writing COO-level instructions, and delegating recurring work to scheduled tasks (13 jobs completed before morning).",
+      "practical_takeaways": [
+        "Replace sprawling single chats with a Company HQ Claude Project backed by clean Company DNA markdown files.",
+        "Pair COO instructions with Claude scheduled tasks to automate morning prep work."
+      ],
+      "tools_mentioned": [
+        "Claude Projects",
+        "Claude Scheduled Tasks"
+      ]
+    },
+    {
+      "video_id": "mD8Z2AUPbjE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-business",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Practical translation of Alex Hormozi's AI playbook (including 5 support agents handling 120k tickets at 90% resolution) for small/solo operators without a $100M team—where Hormozi is right, where guardrails are essential, and why AI should buy back time rather than just pile on output.",
+      "practical_takeaways": [
+        "Target repetitive customer support and bottlenecked workflows first, with human guardrails.",
+        "Stop letting 'it's faster to do it myself' block delegation of repeatable tasks."
+      ],
+      "tools_mentioned": [
+        "AI Support Agents"
+      ]
+    },
+    {
+      "video_id": "-LptlCd1rw4",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "20-minute visual breakdown of Claude Skills: demonstrates editing the exact same short video with vs. without a Skill, inspects the internal anatomy of a real Skill folder, and highlights the 3 biggest mistakes non-technical users make when building Skills.",
+      "practical_takeaways": [
+        "Encode repeatable formatting, tone, and quality rules into Skills instead of re-explaining them in prompts.",
+        "Avoid the 3 common Skill mistakes uncovered across 3,300+ students."
+      ],
+      "tools_mentioned": [
+        "Claude Skills"
+      ]
+    }
+  ]
+}

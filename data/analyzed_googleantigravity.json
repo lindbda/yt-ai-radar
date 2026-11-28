@@ -1,0 +1,71 @@
+{
+  "channel_slug": "googleantigravity",
+  "videos": [
+    {
+      "video_id": "Li3fV7uA8Ww",
+      "source_basis": "Title + Resource Links",
+      "tags": ["antigravity", "education", "app-and-web-building"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "3-minute official demo of building an on-device real-time AI language tutor ('XR Language Teacher' in Google AI Edge Gallery) with open-source GitHub code you can open directly in Google Antigravity and customize.",
+      "practical_takeaways": [
+        "Clone the open-source `google-ai-edge/gallery` repo and point Antigravity at it to adapt the on-device language tutor."
+      ],
+      "tools_mentioned": ["Google Antigravity", "Google AI Edge Gallery"]
+    },
+    {
+      "video_id": "jYWQtG8BBSY",
+      "source_basis": "Title + Resource Links",
+      "tags": ["antigravity", "ai-news"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "4.5-minute official walkthrough introducing the redesigned Google Antigravity interface—bringing together agent orchestration, editors, terminals, and built-in browser verification.",
+      "practical_takeaways": [
+        "Quick visual orientation on the redesigned Antigravity UI; pair with @jamesnocode's 20-minute deep walkthrough (KUtFranDRaw) for full setup."
+      ],
+      "tools_mentioned": ["Google Antigravity"]
+    },
+    {
+      "video_id": "3tacaSEZM9M",
+      "source_basis": "Title + Resource Links",
+      "tags": ["antigravity", "model-benchmarks", "automation"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "Focused 2-minute workflow demo showing how to pair fast Gemini 4 Hydrogen with deep Gemini 4 Carbon inside Google Antigravity for automated bug triage.",
+      "practical_takeaways": [
+        "Route fast triage/filtering to Gemini 4 Hydrogen and complex root-cause fixes to Gemini 4 Carbon inside Antigravity."
+      ],
+      "tools_mentioned": ["Google Antigravity", "Gemini 4 Hydrogen", "Gemini 4 Carbon"]
+    },
+    {
+      "video_id": "9Y-bOQkXh-I",
+      "source_basis": "Title + Resource Links",
+      "tags": ["antigravity", "skills-and-prompts"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "3-minute demo of Antigravity's Gemini Live Voice Mode—letting you speak out loud to plan features, steer code changes, interrupt mid-stream, and approve permissions hands-free across languages.",
+      "practical_takeaways": [
+        "Use Voice Mode in Antigravity for conversational planning and interrupting long agent runs without typing."
+      ],
+      "tools_mentioned": ["Google Antigravity", "Gemini Live"]
+    },
+    {
+      "video_id": "afQqqcmLUWw",
+      "source_basis": "Title + Resource Links",
+      "tags": ["antigravity", "mcp-and-tools", "ai-agents"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "4.5-minute DeepMind researcher walkthrough showing how the Science plugin in Google Antigravity connects agents to domain tools and databases for cheminformatics, patent curation, and predictive modeling.",
+      "practical_takeaways": [
+        "Install domain plugins (such as Science) from the Antigravity Marketplace to give agents native tool fluency."
+      ],
+      "tools_mentioned": ["Google Antigravity", "Antigravity Science Plugin"]
+    },
+    {
+      "video_id": "UO2mTQMlB-8",
+      "source_basis": "Title + Resource Links",
+      "tags": ["antigravity", "ai-news"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "5-minute Episode 9 changelog roundup highlighting 3D simulations, website localization, Fortran translation, and vanilla JS animation builds in Google Antigravity.",
+      "practical_takeaways": [
+        "Follow the linked changelog and example repos to see recent Antigravity capabilities in action."
+      ],
+      "tools_mentioned": ["Google Antigravity"]
+    }
+  ]
+}

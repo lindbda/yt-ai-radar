@@ -1,0 +1,337 @@
+{
+  "channel_slug": "dylandavisAI",
+  "videos": [
+    {
+      "video_id": "GybI_imqHqQ",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Tackles generic 'AI slop' in workplace outputs using an accompanying prompt deck and the AI Slop Manifesto—showing practical standards and review prompts to raise ChatGPT and Claude work to human-grade quality.",
+      "practical_takeaways": [
+        "Use the linked slide deck prompts and anti-slop quality checks before sending AI-drafted deliverables."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "Lop2lUe_8IA",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Presents 5 fast verification checks ('how fast would I know' framework + prompt deck) to spot hallucinations, missing assumptions, and silent logic errors in ChatGPT and Claude outputs within minutes.",
+      "practical_takeaways": [
+        "Apply the 5 verification prompts immediately after generation instead of trusting polished prose."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "DHmAQisJV_Q",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "claude-workspace",
+        "chatgpt-openai",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "22-minute client-coaching methodology showing how Dylan builds ChatGPT and Claude Skills properly with real businesses—avoiding common bloated-instruction traps (includes full presentation + prompts).",
+      "practical_takeaways": [
+        "Design Skills around real client failure modes and concrete examples rather than generic role descriptions."
+      ],
+      "tools_mentioned": [
+        "Claude Skills",
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "nshRjR6IH4A",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Diagnoses why ChatGPT appears to 'hallucinate' on uploaded documents—showing how messy, ambiguous, or poorly structured input files cause errors, and how to clean/format reference files so AI reads them accurately.",
+      "practical_takeaways": [
+        "Fix source file structure (clear headers, explicit labels, clean tables) before blaming the model for hallucinations."
+      ],
+      "tools_mentioned": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "lRKAMBrlgPs",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "claude-workspace",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Breaks down Dylan's streamlined Claude setup after Claude merged Chat and Cowork—focusing strictly on the few core configuration pieces (projects, skills, context files) that drive 80%+ of everyday results.",
+      "practical_takeaways": [
+        "Simplify your Claude workspace to the minimal high-leverage building blocks rather than over-engineering."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Cowork"
+      ]
+    },
+    {
+      "video_id": "E_9Sl9C7QNM",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Reconciles seemingly contradictory prompting advice (short vs. long prompts) by explaining when minimal prompts outperform mega-prompts and when detailed context is required (with prompt slide deck).",
+      "practical_takeaways": [
+        "Match prompt length to task ambiguity and model reasoning capability instead of blindly copying mega-prompts."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "bC90Djl8Cy8",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Identifies 5 polite/implicit communication habits that work well with human teammates (like hinting, burying the ask, or softening feedback) that actively degrade ChatGPT and Claude results.",
+      "practical_takeaways": [
+        "Replace polite hedging and implicit expectations with direct constraints, success criteria, and explicit refusals."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "W26-cX8b23o",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Practical workflow trick: stop anchoring ChatGPT on your finished draft; feed it only raw inputs/goals first so it generates an unbiased solution (cutting a 6-hour task to 20 minutes in Dylan's test).",
+      "practical_takeaways": [
+        "Hide your existing draft during first-pass generation to avoid anchoring AI on suboptimal structure."
+      ],
+      "tools_mentioned": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "0SsMF-kepFM",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "model-benchmarks",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Head-to-head office-work test comparing Claude Fable 5.2 against Anthropic's own guidance to use Opus 5.5 for most everyday tasks—showing where Opus wins on speed/cost vs. where Fable pulls ahead.",
+      "practical_takeaways": [
+        "Default to Opus 5.5 for standard office work and reserve Fable 5.2 for complex synthesis."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "video_id": "EzDuzrnyuWc",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Reverse-prompting technique: instead of struggling to write a comprehensive prompt, instruct the AI to interview you one question at a time until it has everything needed to execute accurately.",
+      "practical_takeaways": [
+        "Use a short 'interview me before starting' meta-prompt for complex, ambiguous, or high-stakes tasks."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "GkbfDDGqa2s",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Synthesizes patterns from 50 live AI coaching sessions into the 4 recurring mistakes teams make in their first 90 days—and how to avoid stalling after initial novelty.",
+      "practical_takeaways": [
+        "Audit your first-90-day rollout against these 4 common failure modes (especially missing feedback loops and file hygiene)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "nOcVlG4VHsY",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "automation",
+        "skills-and-prompts",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Shows why simply asking 'what should I automate?' yields bad answers—and shares a structured discovery prompt that guides ChatGPT to pinpoint high-ROI tasks across your actual weekly calendar and workflows.",
+      "practical_takeaways": [
+        "Feed AI concrete logs of recurring tasks/time sinks rather than asking generic automation questions."
+      ],
+      "tools_mentioned": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "fgrJVdD12PA",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "claude-workspace",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Explains how to break the cycle of correcting ChatGPT and Claude repeatedly inside chats by baking corrections directly into persistent instructions, skills, or reference templates.",
+      "practical_takeaways": [
+        "Whenever you correct AI twice for the same issue, update your system prompt/Skill file immediately."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "uhiT-nv1FXA",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "15-minute clean-slate starter roadmap for getting productive with ChatGPT today—skipping hype features and focusing on core habits, memory, and workflow integration.",
+      "practical_takeaways": [
+        "Great onboarding blueprint to share with teammates or clients starting from zero."
+      ],
+      "tools_mentioned": [
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "pEUn-a3Swks",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Distills Anthropic's internal research blogs (Employment & Frontier Use) into 7 concrete habits Anthropic's own staff use daily to get far better work out of Claude.",
+      "practical_takeaways": [
+        "Adopt Anthropic staff habits (including pairing the linked research findings with your daily Claude workflow)."
+      ],
+      "tools_mentioned": [
+        "Claude"
+      ]
+    }
+  ]
+}

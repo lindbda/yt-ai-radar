@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/compact_for_analysis.txt
+.DS_Store
+Thumbs.db

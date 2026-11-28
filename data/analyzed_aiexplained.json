@@ -1,0 +1,38 @@
+{
+  "channel_slug": "aiexplained",
+  "videos": [
+    {
+      "video_id": "KGA7B_c_S4s",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "ai-news"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "31-minute data-backed analysis of GPT-6.2 Astra, Gemini 4 Carbon/Neon, Anthropic's IPO context, how much AI is actually accelerating AI R&D, and why newer frontier models are becoming harder to monitor.",
+      "practical_takeaways": [
+        "Look past headline aggregate benchmarks (Part 2) to check real-world monitoring and consistency trade-offs."
+      ],
+      "tools_mentioned": ["GPT-6.2 Astra", "Gemini 4 Carbon", "Gemini 4 Neon", "Claude"]
+    },
+    {
+      "video_id": "583ThJIqQ7k",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "claude-workspace"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "32-minute deep dive reading the 264-page Fable 5.2 system card and 30-page METR RSI report alongside hundreds of custom tests on Fable 5.2 and Gemini 4 Carbon—covering SimpleBench saturation, common-sense blind spots, and eval awareness.",
+      "practical_takeaways": [
+        "Do not assume saturated public benchmarks translate to common-sense reliability; watch 9:01 for failure cases in Fable 5.2 and Carbon."
+      ],
+      "tools_mentioned": ["Claude Fable 5.2", "Claude Mythos 5.2", "Gemini 4 Carbon", "SimpleBench"]
+    },
+    {
+      "video_id": "0Kw6_DTZPrY",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-news", "model-benchmarks"],
+      "rubric": {"actionability": 1, "signal": 3, "demo_proof": 1, "shelf_life": 1},
+      "practical_summary": "28-minute primary-source analysis of Anthropic's Responsible Scaling Policy v3.0, employee survey findings, OpenAI alignment statements, and Gemini 4 Carbon's leap in capability.",
+      "practical_takeaways": [
+        "Worth skimming Part 4 (18:41) for an objective look at where Gemini 4 Carbon legitimately jumped ahead."
+      ],
+      "tools_mentioned": ["Gemini 4 Carbon", "Anthropic", "OpenAI"]
+    }
+  ]
+}

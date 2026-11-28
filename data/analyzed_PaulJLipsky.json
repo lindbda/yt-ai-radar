@@ -1,0 +1,498 @@
+{
+  "channel_slug": "PaulJLipsky",
+  "videos": [
+    {
+      "video_id": "U5Fnz5jaBzE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "claude-workspace",
+        "google-gemini",
+        "chatgpt-openai"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Weekly AI news digest covering NVIDIA's CEO twist, building apps directly with Claude Apps, Gemini GIF generation, cheaper AI subscription tiers, iPhone dictation fixes, plus rapid-fire OpenAI, Google, Anthropic, and Meta updates.",
+      "practical_takeaways": [
+        "Jump straight to 2:42 (Claude Apps) and 10:38 (Cheaper Plans) for immediate workflow/cost takeaways."
+      ],
+      "tools_mentioned": [
+        "Claude Apps",
+        "Gemini",
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "h7oIQqSuqjc",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "mcp-and-tools",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "19-minute practical tour of Claude's 7 biggest recent workspace upgrades—Whiteboards, Sheets, Connectors, Movers, Design, Duet/Projects, and Models—demonstrating how Paul uses them daily as an all-in-one workspace.",
+      "practical_takeaways": [
+        "Use the chapter jumps to test Claude Design (8:24), Duet & Projects (12:09), and Connectors (4:19) in your own workflow."
+      ],
+      "tools_mentioned": [
+        "Claude Whiteboards",
+        "Claude Sheets",
+        "Claude Connectors",
+        "Claude Duet",
+        "Claude Design"
+      ]
+    },
+    {
+      "video_id": "QjbubjsKqYc",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "google-gemini",
+        "automation",
+        "ai-agents",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "23-minute end-to-end walkthrough of Google Antigravity for everyday knowledge work powered by Gemini 4 Neon: setup, Project organization, model selection, local files + financial dashboards, Google Workspace app connections, scheduled automations, voice/browser tasks, and mobile limitations.",
+      "practical_takeaways": [
+        "Replicate the Projects + Google Apps + Automations setup (4:52–16:08) to connect local files and Google Workspace cleanly.",
+        "Check 19:18 for honest mobile access and automation limitations before relying on it away from desktop."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Gemini 4 Neon",
+        "Google Workspace"
+      ]
+    },
+    {
+      "video_id": "VJOG2tis9eE",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "model-benchmarks",
+        "creative-media",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "Controlled creative benchmark comparing Claude Fable 5.2 (~2x cost) vs. Opus 5.5 when driving Higgsfield MCP across 5 tasks: image ads, a UGC video ad, open creative direction, a full website, and a 3D animated story ad.",
+      "practical_takeaways": [
+        "See whether Fable 5.2's extra prompt-planning intelligence actually justifies double the cost when connected to MCP creative tools."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Opus 5.5",
+        "Higgsfield MCP"
+      ]
+    },
+    {
+      "video_id": "gxoKLsWRRxs",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "google-gemini",
+        "chatgpt-openai",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "26-minute weekly AI roundup testing GPT-6.2 Astra & Sol against Gemini 4 Neon, exploring Project Genie 4 interactive worlds, Gemini Tasks personal agent, Gemini Notebook websites, Anthropic's IPO, and AI security news.",
+      "practical_takeaways": [
+        "Good weekly catch-up; jump to 0:55 (Astra/Sol vs. Neon) and 14:35 (Gemini Tasks) for practical highlights."
+      ],
+      "tools_mentioned": [
+        "GPT-6.2 Astra",
+        "Gemini 4 Neon",
+        "Project Genie 4",
+        "Gemini Tasks",
+        "NotebookLM"
+      ]
+    },
+    {
+      "video_id": "ZTQ_c6Rq85o",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "google-gemini",
+        "ai-agents",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "15-minute hands-on setup and test of Google's Gemini Personal Agent (text/SMS & email task handling, payments, rollout limits, setup steps) and how it stacks up against Meta Muse.",
+      "practical_takeaways": [
+        "Follow 9:19 for setup and 6:46 ('The Big Issue') to understand current real-world reliability gaps before trusting it with email/payments."
+      ],
+      "tools_mentioned": [
+        "Gemini Personal Agent",
+        "Meta Muse"
+      ]
+    },
+    {
+      "video_id": "AbfheTIO2Ec",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "google-gemini",
+        "model-benchmarks",
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "10-minute first-look test and capability overview of Google's newly released Gemini 4 Neon model.",
+      "practical_takeaways": [
+        "Quick orientation on Gemini 4 Neon; pair with Nate Herk's comparison (NLNoZrzXrvU) for vs.-Opus benchmarks."
+      ],
+      "tools_mentioned": [
+        "Gemini 4 Neon"
+      ]
+    },
+    {
+      "video_id": "LnNX_ZsTzxw",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "claude-code",
+        "creative-media",
+        "google-gemini",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "15-minute practical tutorial with free downloadable Claude Code Animation & Style Skills (on Google Drive) plus copy-paste prompts—walking through 3D animation generation, Gemini API voiceover/music (Lyria) integration, and human-animation limits.",
+      "practical_takeaways": [
+        "Download the free Animation Skill + Bonus Style Skill directly from the description and pair with Gemini/Lyria audio at 11:09."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Skills",
+        "Gemini API",
+        "Lyria"
+      ]
+    },
+    {
+      "video_id": "oBI5-NabniU",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "mcp-and-tools",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 0
+      },
+      "practical_summary": "8-minute sponsored hardware review testing the pocket-sized Genspark SecondBrain VoicePad—Bluetooth setup, noisy coffee-shop dictation, voice text editing, 5 customizable app-shortcut buttons with Claude/ChatGPT, and meeting notes.",
+      "practical_takeaways": [
+        "Useful reference if you want dedicated physical shortcut buttons and whisper dictation for voice-first AI workflows."
+      ],
+      "tools_mentioned": [
+        "Genspark VoicePad",
+        "Claude",
+        "ChatGPT"
+      ]
+    },
+    {
+      "video_id": "nTXUndFOTCw",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "model-benchmarks",
+        "claude-workspace",
+        "google-gemini"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "27-minute weekly roundup covering NVIDIA CEO resignation news, Claude Fable 5.2 & Gemini 4 Carbon/Hydrogen model selection rules, Kortex MCP for NotebookLM, Claude Office Suite, Grok Bot 1.0, and Apple Watch AI workflows.",
+      "practical_takeaways": [
+        "Jump to 6:48 ('Choosing Your AI') and 10:54 ('Claude Office Suite') for practical model routing and workspace tips."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Kortex MCP",
+        "Grok Bot"
+      ]
+    },
+    {
+      "video_id": "bm8x0hopWTU",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "google-gemini",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "9-minute early-access test of Gemini 4 Hydrogen—covering benchmarks, pricing vs. Gemini 3.8 Flash and Gemini 4 Carbon, where to access it, and real mini-builds showing its sweet spot as a fast, low-cost daily driver.",
+      "practical_takeaways": [
+        "Use Gemini 4 Hydrogen as a high-speed, low-cost workhorse when you don't need heavy frontier reasoning."
+      ],
+      "tools_mentioned": [
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon"
+      ]
+    },
+    {
+      "video_id": "o8hqvv3Cbls",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "model-benchmarks",
+        "creative-media"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "24-minute showcase of 18 creative Fable 5.2 builds (games, 3D animations, video edits, hardware/music prototypes, plus Paul's own animated short and Zelda-style game) with honest notes on costs and why Paul still uses Opus 5.5 daily.",
+      "practical_takeaways": [
+        "Great inspiration gallery for Fable 5.2's visual/game ceiling, with practical cost reality checks at 18:16."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "video_id": "YTA_DsiYwAc",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "google-gemini",
+        "model-benchmarks",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "18-minute two-week hands-on evaluation of Gemini 4 Carbon vs. Argon across playable games, code-generated images, business apps, bug fixing, writing, and video editing, plus access and pricing.",
+      "practical_takeaways": [
+        "Check 8:20 (Business Apps) and 10:39 (Fixing Bugs) to see how Carbon performs on real engineering tasks."
+      ],
+      "tools_mentioned": [
+        "Gemini 4 Carbon"
+      ]
+    },
+    {
+      "video_id": "5oHVBWzSBT8",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "ai-news",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 0
+      },
+      "practical_summary": "8.5-minute launch-day breakdown of Anthropic's Fable 5.2 release.",
+      "practical_takeaways": [
+        "Quick launch summary; see 18 Wild Builds (o8hqvv3Cbls) or Nate Herk's 12-test shootout for deeper evidence."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2"
+      ]
+    },
+    {
+      "video_id": "FAhzpiTmwqw",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "app-and-web-building",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "18-minute free-feature guide to Meta Muse's new Spaces, upgraded models/memory, and Voice Mode—demonstrating how to build dashboards, apps, and reports by voice and set Spaces to update automatically.",
+      "practical_takeaways": [
+        "Use Meta Muse Spaces + Voice Mode (5:55) and automated Space updates (16:33) for zero-cost dashboard/app prototyping."
+      ],
+      "tools_mentioned": [
+        "Meta Muse"
+      ]
+    },
+    {
+      "video_id": "85mhGo9jNGY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "ai-agents",
+        "chatgpt-openai",
+        "google-gemini"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "29-minute AI news roundup featuring ChatGPT Images 2.6, Gemini Omni 1.2 Flash, Grok Bot usage-saving tips, Meta Muse Voice & Grok Bot phone call demos, Claude/Codex limit changes, and Perplexity Teammates.",
+      "practical_takeaways": [
+        "Jump to 7:11 ('Save Grok Bot Usage') and 11:54 ('Muse Voice Demo') for immediately actionable tactics."
+      ],
+      "tools_mentioned": [
+        "ChatGPT Images 2.6",
+        "Gemini Omni 1.2",
+        "Grok Bot",
+        "Meta Muse",
+        "Perplexity Teammates"
+      ]
+    },
+    {
+      "video_id": "oBaT-wo9RTY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "google-gemini",
+        "app-and-web-building",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "23-minute beginner-friendly full tutorial for Google Antigravity: installation/settings, project folders, model selection, building and reviewing a web app, building a game, generating images with code, and motion graphics—including Paul's visual polish prompt.",
+      "practical_takeaways": [
+        "Copy the 'Visual Quality Is a Top Priority' art-director polish prompt straight from the video description.",
+        "Great starter companion to QjbubjsKqYc (Antigravity for Knowledge Work)."
+      ],
+      "tools_mentioned": [
+        "Google Antigravity",
+        "Fish Audio API"
+      ]
+    },
+    {
+      "video_id": "J55M-rnX-hY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 0
+      },
+      "practical_summary": "29-minute mobile workflow walkthrough comparing Grok Bot, Viktor, ChatGPT, NotebookLM, Claude, Gemini, and Meta Muse on iPhone Duo split-screen to manage agents on the go.",
+      "practical_takeaways": [
+        "Jump to 19:30 ('My AI Workflows') for the practical split-screen mobile agent tier list."
+      ],
+      "tools_mentioned": [
+        "Grok Bot",
+        "Viktor",
+        "ChatGPT",
+        "NotebookLM",
+        "Claude",
+        "Gemini",
+        "Meta Muse"
+      ]
+    },
+    {
+      "video_id": "lXLmgsNP3MY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-news",
+        "chatgpt-openai",
+        "google-gemini",
+        "ai-agents"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "26-minute weekly AI news roundup covering ChatGPT limit bumps, iMessage ChatGPT Dot texting, GPT-6.1 Terra, Gemini 4 Carbon, Dessa voice model, Claude Duet access, and Grok Bot/Gemini updates.",
+      "practical_takeaways": [
+        "Check 1:47 (Text Your ChatGPT Dot) and 14:57 (Claude Duet Access) for practical new access workflows."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "GPT-6.1 Terra",
+        "Gemini 4 Carbon",
+        "Claude Duet",
+        "Grok Bot"
+      ]
+    },
+    {
+      "video_id": "F3MEjYzc1OY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-business",
+        "app-and-web-building",
+        "ai-agents",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "16.5-minute end-to-end solo app launch workflow using The X Subscription (Grok for ideation/planning, Grok Imagine for design, Cursor for building, X launch assets, and Grok Bot for feedback automation).",
+      "practical_takeaways": [
+        "Shows a full idea-to-launch loop chaining Grok, Cursor, and Grok Bot in one integrated stack."
+      ],
+      "tools_mentioned": [
+        "Grok",
+        "Grok Imagine",
+        "Cursor",
+        "Grok Bot"
+      ]
+    }
+  ]
+}

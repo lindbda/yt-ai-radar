@@ -1,0 +1,29 @@
+{
+  "channel_slug": "JeffSu",
+  "videos": [
+    {
+      "video_id": "e0EGefCi7GE",
+      "source_basis": "Chapters + Description",
+      "tags": ["skills-and-prompts", "mcp-and-tools", "automation"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "15-minute zero-hype walkthrough of 8 everyday plugins and custom skills across ChatGPT, Claude, and Gemini—First-Party Data Plugin, Level Set Skill, Wispr Flow, Meeting Review Skill, FireCrawl, Excalidraw (editable diagrams), Brief Skill, and Supadata—with 3 free downloadable skills and honest caveats.",
+      "practical_takeaways": [
+        "Use the Excalidraw integration to generate editable architecture/workflow diagrams instead of static AI images.",
+        "Install the 3 free cross-platform Skills (Level Set, Meeting Review, Brief) and review Jeff's catches before enabling them."
+      ],
+      "tools_mentioned": ["ChatGPT", "Claude", "Gemini", "Wispr Flow", "FireCrawl", "Excalidraw", "Supadata"]
+    },
+    {
+      "video_id": "9Hwanevuhd8",
+      "source_basis": "Chapters + Description",
+      "tags": ["skills-and-prompts", "automation"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "18-minute evergreen AI productivity playbook covering 6 model-agnostic habits (with copy-paste prompts): Markdown Shortcut for dense PDFs, Folder Map context, Prompt Shortcuts, Intent Check before execution, Spare Key fallbacks, and Tool Rulebooks for email/calendar.",
+      "practical_takeaways": [
+        "Add an Intent Check step ('summarize your plan before acting') and Tool Rulebooks to stop AI from repeating email/calendar mistakes.",
+        "Convert bulky PDFs to Markdown first to slash token waste and improve retrieval accuracy."
+      ],
+      "tools_mentioned": ["ChatGPT", "Claude", "Gemini"]
+    }
+  ]
+}

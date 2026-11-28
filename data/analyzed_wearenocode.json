@@ -1,0 +1,274 @@
+{
+  "channel_slug": "wearenocode",
+  "videos": [
+    {
+      "video_id": "gwDGb9z_nHA",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "ai-business",
+        "mcp-and-tools",
+        "claude-code"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "practical_summary": "Shows how to pair Semrush MCP with Claude Code to run automated AEO (Answer Engine Optimization) and SEO workflows so ChatGPT and Claude recommend your business.",
+      "practical_takeaways": [
+        "Connect Semrush MCP inside Claude Code to automate keyword/entity research and AEO content optimization."
+      ],
+      "tools_mentioned": [
+        "Semrush MCP",
+        "Claude Code"
+      ]
+    },
+    {
+      "video_id": "0A3OMo4radM",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "ai-news",
+        "ai-business",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 0,
+        "shelf_life": 1
+      },
+      "practical_summary": "News and business commentary on Anthropic's latest native product updates and which categories of single-feature AI wrapper startups they threaten.",
+      "practical_takeaways": [
+        "Avoid building thin single-feature AI wrappers that overlap directly with native Claude features."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Lovable",
+        "Base44"
+      ]
+    },
+    {
+      "video_id": "_nmeHCVkgzM",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "claude-code",
+        "ai-news"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Quick 6.5-minute reaction and overview of Claude Code's new Code Mode release and its implications for no-code/AI builders.",
+      "practical_takeaways": [
+        "Understand what Code Mode unlocks; for a deeper technical benchmark, pair with RoboNuggets or Nate Herk's tests."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Code Mode"
+      ]
+    },
+    {
+      "video_id": "ahd8i70p5Hw",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "claude-code",
+        "ai-news",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 0,
+        "shelf_life": 1
+      },
+      "practical_summary": "High-level 7.5-minute breakdown of Anthropic's 'Claude Ship' release and what it changes for software development and no-code builders.",
+      "practical_takeaways": [
+        "Track Claude Ship as part of the shift from code generation to full deployment workflows."
+      ],
+      "tools_mentioned": [
+        "Claude Ship",
+        "Claude Code"
+      ]
+    },
+    {
+      "video_id": "JgKbqkn-vc0",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "creative-media",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "Roundup of top Claude-powered video editing tools and workflows tested across 100+ options to speed up creator production.",
+      "practical_takeaways": [
+        "Shortlist the top Claude video-editing integrations rather than testing dozens of ad-hoc tools."
+      ],
+      "tools_mentioned": [
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "vOSONsETBzQ",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "model-benchmarks",
+        "chatgpt-openai",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "10-minute head-to-head comparison between OpenAI's newly released ChatGPT Astra 6.2 and Anthropic's Claude Fable 5.2.",
+      "practical_takeaways": [
+        "Compare Astra 6.2 vs. Fable 5.2 strengths before choosing a primary frontier model."
+      ],
+      "tools_mentioned": [
+        "ChatGPT Astra 6.2",
+        "Claude Fable 5.2"
+      ]
+    },
+    {
+      "video_id": "PoE2FEwjjbY",
+      "source_basis": "Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "ai-business",
+        "mcp-and-tools",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "practical_summary": "7-day real-money experiment using the Viktor AI employee inside Slack—connecting competitor research, Webflow landing page builds, email launches, and Bond MCP outreach—with an honest review of time saved and final revenue.",
+      "practical_takeaways": [
+        "See how Slack-native AI agents coordinate Webflow, email, and Bond MCP outbound campaigns end-to-end.",
+        "Review the 9:10 honest review section to weigh agent autonomy vs. manual closing."
+      ],
+      "tools_mentioned": [
+        "Viktor",
+        "Slack",
+        "Webflow",
+        "Bond MCP"
+      ]
+    },
+    {
+      "video_id": "IjHdgHDYCvI",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "model-benchmarks",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "practical_summary": "16-minute build experiment asking Claude Fable 5.2 to construct the exact same application across every reasoning effort level so you can see where extra compute actually improves output.",
+      "practical_takeaways": [
+        "Match Claude effort levels to app complexity instead of defaulting to max effort on every task."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2"
+      ]
+    },
+    {
+      "video_id": "gkuiSAR_DDw",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "ai-news",
+        "model-benchmarks"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 1,
+        "demo_proof": 1,
+        "shelf_life": 0
+      },
+      "practical_summary": "9-minute announcement coverage of Claude's Fable 5.2 launch and initial impressions.",
+      "practical_takeaways": [
+        "Quick launch overview; refer to the effort-level test (IjHdgHDYCvI) for more practical detail."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2"
+      ]
+    },
+    {
+      "video_id": "IxpB4kjK620",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "ai-business",
+        "claude-code"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 1,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "10.5-minute catalog of 12 practical monetization and service-business use cases built around Claude Code.",
+      "practical_takeaways": [
+        "Pick one concrete B2B deliverable from the 12 use cases to productize with Claude Code."
+      ],
+      "tools_mentioned": [
+        "Claude Code"
+      ]
+    },
+    {
+      "video_id": "izSnNPynvps",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "skills-and-prompts",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 1,
+        "demo_proof": 1,
+        "shelf_life": 1
+      },
+      "practical_summary": "10-minute rapid optimization guide covering practical workflow and configuration tweaks to get dramatically better outputs from Claude.",
+      "practical_takeaways": [
+        "Apply structured setup and prompting defaults rather than starting from blank chats."
+      ],
+      "tools_mentioned": [
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "_MvXiFkj4l0",
+      "source_basis": "Title + Resource Links",
+      "tags": [
+        "ai-news",
+        "claude-workspace"
+      ],
+      "rubric": {
+        "actionability": 1,
+        "signal": 2,
+        "demo_proof": 0,
+        "shelf_life": 1
+      },
+      "practical_summary": "11-minute overview of the 'Claude 2.0' wave of feature releases and what no-code founders should adopt first.",
+      "practical_takeaways": [
+        "Broad orientation on the new Claude suite; pair with Nate Herk's 25-concept breakdown for deeper detail."
+      ],
+      "tools_mentioned": [
+        "Claude"
+      ]
+    }
+  ]
+}

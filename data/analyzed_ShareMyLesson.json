@@ -1,0 +1,93 @@
+{
+  "channel_slug": "ShareMyLesson",
+  "videos": [
+    {
+      "video_id": "5XKY4_tbB3Q",
+      "source_basis": "Chapters + Description",
+      "tags": ["education", "ai-news"],
+      "rubric": {"actionability": 1, "signal": 2, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "6-minute November 2026 AI Educator News Update with Common Sense Education—covering AI teddy bear safety concerns, robot workers, and Google Search/Gemini controls in schools.",
+      "practical_takeaways": [
+        "Quick policy/safety pulse for educators tracking how Google Search and AI toys affect school guidelines."
+      ],
+      "tools_mentioned": ["Gemini", "Google Search"]
+    },
+    {
+      "video_id": "YdC1lreKV2c",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education", "ai-news"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 0, "shelf_life": 2},
+      "practical_summary": "66-minute EdBrAIn / AI Educator Brain webinar with Common Sense Education on how teachers and parents should respond when students treat AI chatbots as friends or emotional companions.",
+      "practical_takeaways": [
+        "Use the conversation scripts and non-shaming guidance for addressing student emotional reliance on AI chatbots."
+      ],
+      "tools_mentioned": ["AI Chatbots"]
+    },
+    {
+      "video_id": "U3QAcJn3L8A",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 0},
+      "practical_summary": "Non-AI public health / school health webinar covering flu, COVID-19, and RSV vaccines and insurance coverage.",
+      "practical_takeaways": [
+        "Off-topic for AI workflows (general school health PD webinar)."
+      ],
+      "tools_mentioned": []
+    },
+    {
+      "video_id": "enZfuNd_hbM",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "Non-AI 3-minute classroom STEM history spotlight on Cherokee aerospace engineer Mary Golda Ross with linked lesson worksheets.",
+      "practical_takeaways": [
+        "Off-topic for AI workflows (STEM history teaching clip)."
+      ],
+      "tools_mentioned": []
+    },
+    {
+      "video_id": "z_36L7XhwoY",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "Non-AI 2-minute Social-Emotional Learning classroom breathing activity using four visual cues.",
+      "practical_takeaways": [
+        "Off-topic for AI workflows (classroom SEL mindfulness clip)."
+      ],
+      "tools_mentioned": []
+    },
+    {
+      "video_id": "pVnspVhZ2HU",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "Non-AI 55-minute K-8 Social-Emotional Learning and film-based classroom strategies webinar.",
+      "practical_takeaways": [
+        "Off-topic for AI workflows (general K-8 SEL PD webinar)."
+      ],
+      "tools_mentioned": []
+    },
+    {
+      "video_id": "Cp56Jas3kDM",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "Non-AI 55-minute AFT Book Club conversation with Anand Giridharadas on civic education and empathy.",
+      "practical_takeaways": [
+        "Off-topic for AI workflows (book club webinar)."
+      ],
+      "tools_mentioned": []
+    },
+    {
+      "video_id": "FINK3JULYCg",
+      "source_basis": "Title + Resource Links",
+      "tags": ["education"],
+      "rubric": {"actionability": 1, "signal": 1, "demo_proof": 0, "shelf_life": 1},
+      "practical_summary": "Non-AI 56-minute special education webinar on practical autism inclusion strategies in K-12 classrooms.",
+      "practical_takeaways": [
+        "Off-topic for AI workflows (special education inclusion panel)."
+      ],
+      "tools_mentioned": []
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "channel_slug": "jamesnocode",
+  "videos": [
+    {
+      "video_id": "KUtFranDRaw",
+      "source_basis": "Chapters + Description",
+      "tags": ["antigravity", "ai-agents", "app-and-web-building", "automation"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "21-minute comprehensive tour and live build ('Fridge Chef') in the redesigned Google Antigravity: Software Engineering vs. Knowledge Work layouts, Gemini 4 Carbon/Hydrogen/Neon, Orchestrator, Swarm, Marketplace plugins, /schedule automations, Voice Mode, Remote Control, and built-in browser testing with real cost breakdown.",
+      "practical_takeaways": [
+        "Switch between Software Engineering and Knowledge Work layouts depending on your task, and use /schedule + Marketplace plugins for recurring work.",
+        "Watch Part 3 (14:10) to see Swarm, /btw side questions, and automated browser self-testing in one complete build."
+      ],
+      "tools_mentioned": ["Google Antigravity", "Gemini 4 Carbon", "Gemini 4 Hydrogen", "Gemini 4 Neon"]
+    },
+    {
+      "video_id": "Pp6aTBoD0DM",
+      "source_basis": "Chapters + Description",
+      "tags": ["app-and-web-building", "mcp-and-tools", "ai-agents"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "23-minute end-to-end Supabase tutorial connecting a real coding agent to build 'Gift Stash'—covering Postgres tables, SQL Editor, Auth/Logins, Row Level Security, Storage, Realtime updates, and Edge Functions.",
+      "practical_takeaways": [
+        "Never skip Row Level Security (8:24) when letting AI coding agents scaffold Supabase databases and user logins."
+      ],
+      "tools_mentioned": ["Supabase", "AI Coding Agents"]
+    },
+    {
+      "video_id": "fVBpYMZzN-0",
+      "source_basis": "Chapters + Description",
+      "tags": ["antigravity", "app-and-web-building", "mcp-and-tools"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "24-minute deep guide to Google AI Studio's Playground and Build mode: system rules, Search + structured JSON outputs, side-by-side model testing, Google Maps/Firebase integration, two-way GitHub sync, exporting straight to Google Antigravity, and real API cost/usage logs.",
+      "practical_takeaways": [
+        "Prototype with Search grounding and strict JSON schemas in Google AI Studio, then sync to GitHub and open in Antigravity (20:43) to finish.",
+        "Check Usage & Logs (22:06) before deploying to avoid surprise Gemini API bills."
+      ],
+      "tools_mentioned": ["Google AI Studio", "Gemini API", "Google Antigravity", "Firebase", "GitHub"]
+    },
+    {
+      "video_id": "WY5-O853Xsg",
+      "source_basis": "Chapters + Description",
+      "tags": ["model-benchmarks", "app-and-web-building"],
+      "rubric": {"actionability": 2, "signal": 3, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.",
+      "practical_takeaways": [
+        "Use the Round 2/3 scores (7:33–14:31) to pick the best free/low-cost fallback model for editing existing codebases."
+      ],
+      "tools_mentioned": ["OpenCode", "DeepSeek", "GLM", "Beam", "MiMo"]
+    },
+    {
+      "video_id": "Szq0P5vEoAs",
+      "source_basis": "Chapters + Description",
+      "tags": ["ai-agents", "app-and-web-building", "skills-and-prompts"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.",
+      "practical_takeaways": [
+        "Solid step-by-step orientation if evaluating DeepSeek Harness alongside Claude Code or OpenCode."
+      ],
+      "tools_mentioned": ["DeepSeek Harness"]
+    },
+    {
+      "video_id": "KlpTiPmidpk",
+      "source_basis": "Chapters + Description",
+      "tags": ["app-and-web-building", "ai-agents", "skills-and-prompts"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "18-minute practical guide to OpenAI Codex: AGENTS.md setup, plan-first builds, git worktrees for risky edits, subagents, automated code review, custom skills, and scheduled tasks.",
+      "practical_takeaways": [
+        "Use AGENTS.md + isolated git worktrees (10:26) and automated review panels before merging agent changes."
+      ],
+      "tools_mentioned": ["OpenAI Codex", "AGENTS.md"]
+    },
+    {
+      "video_id": "aLeDrIRbTC8",
+      "source_basis": "Chapters + Description",
+      "tags": ["app-and-web-building", "mcp-and-tools", "skills-and-prompts"],
+      "rubric": {"actionability": 3, "signal": 3, "demo_proof": 2, "shelf_life": 2},
+      "practical_summary": "51-minute full beginner course on OpenCode 2.0 across 12 lessons—installation, Plan/Build, undo/redo, subagents, skills, MCP servers, free models, custom rules/commands, and permissions (with config files).",
+      "practical_takeaways": [
+        "Bookmark as a complete open-source agentic coding reference—especially Lessons 5–7 (subagents, skills, MCP) and Lesson 11 (permissions)."
+      ],
+      "tools_mentioned": ["OpenCode 2.0", "MCP"]
+    },
+    {
+      "video_id": "Tw_5H6d4PRU",
+      "source_basis": "Chapters + Description",
+      "tags": ["app-and-web-building"],
+      "rubric": {"actionability": 2, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "28-minute beginner Lovable walkthrough building and publishing a live quiz app with leaderboards, Lovable Cloud backend, security scan, and credit cost breakdown.",
+      "practical_takeaways": [
+        "Run Lovable's security scan (22:58) and review credit burn before publishing AI-built web apps."
+      ],
+      "tools_mentioned": ["Lovable", "Lovable Cloud"]
+    }
+  ]
+}

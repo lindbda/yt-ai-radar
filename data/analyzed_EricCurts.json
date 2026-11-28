@@ -1,0 +1,16 @@
+{
+  "channel_slug": "EricCurts",
+  "videos": [
+    {
+      "video_id": "0ZvYc-ztsnQ",
+      "source_basis": "Chapters + Description",
+      "tags": ["education", "skills-and-prompts", "ai-news"],
+      "rubric": {"actionability": 3, "signal": 2, "demo_proof": 2, "shelf_life": 1},
+      "practical_summary": "Nearly 2-hour November 2026 Ohio Google Educator Group (GEG) session with full timestamped agenda and linked Google Doc—covering Gemini Skills, Student Hub, SynthID, publishing Gemini apps to Google Sites, editing files in Gemini, Gemini 4 Hydrogen, NotebookLM/Gemini Notebook updates, and Google Classroom/Workspace AI updates.",
+      "practical_takeaways": [
+        "Use the timestamped chapters (e.g., 18:48 Gemini Skills, 40:27 Publish apps to Sites, 1:15:39 Google Classroom updates) plus the linked agenda Google Doc instead of watching straight through."
+      ],
+      "tools_mentioned": ["Gemini", "Gemini Skills", "Google Classroom", "Google Sites", "NotebookLM", "Google Workspace"]
+    }
+  ]
+}

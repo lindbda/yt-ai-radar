@@ -1,0 +1,60 @@
+name: Daily YT-AI Radar (5:00 PM PT)
+
+on:
+  schedule:
+    # 5:00 PM America/Los_Angeles = 00:00 UTC (PDT) or 01:00 UTC (PST)
+    - cron: "0 0 * * *"
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check 5:00 PM PT gate on scheduled runs
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          PT_HOUR=$(TZ=America/Los_Angeles date +%H)
+          echo "Current America/Los_Angeles hour: $PT_HOUR"
+          if [ "$PT_HOUR" = "17" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run daily delta fetch, Gemini scoring, and dashboard build
+        if: steps.gate.outputs.run == 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python daily_update.py --skip-transcripts
+
+      - name: Commit and push updated dashboard & summaries
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ Channels/ Summaries/ index.html channels.json
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "chore: daily YT-AI radar update ($(TZ=America/Los_Angeles date +%Y-%m-%d))"
+            git push
+          fi
