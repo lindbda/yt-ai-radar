@@ -44,6 +44,90 @@ def normalize_tags(raw_tags: list[str], title: str, summary: str, tools: list[st
     return ordered
 
 
+GOAL_RULES = [
+    ("save-time", "Save Time at Work", {"automation", "ai-agents", "claude-workspace", "mcp-and-tools"}),
+    ("build-simple", "Build Without Coding", {"app-and-web-building", "claude-code", "antigravity"}),
+    ("prompts", "Everyday Prompts", {"skills-and-prompts", "tutorials"}),
+    ("ai-news", "AI News Explained", {"ai-news", "model-benchmarks"}),
+    ("business", "Small Business & Side Hustles", {"ai-business", "creative-media"}),
+    ("learning", "Learning & School", {"education"}),
+]
+
+
+def goals_for(tags: list[str]) -> list[str]:
+    tag_set = set(tags)
+    found = [slug for slug, _, triggers in GOAL_RULES if tag_set & triggers]
+    return found or ["ai-news"]
+
+
+def infer_demo_start(video: dict[str, Any], analysis: dict[str, Any]) -> int | None:
+    dur = int(video.get("duration_seconds") or 0)
+    explicit = analysis.get("demo_start_time")
+    basis = analysis.get("source_basis", "")
+    if isinstance(explicit, int) and ("Video" in basis or "Chapters" in basis) and 15 <= explicit < max(30, dur - 15):
+        return explicit
+    chapters = video.get("chapters") or []
+    if len(chapters) >= 2 and ("Chapters" in basis or "Video" in basis):
+        for ch in chapters:
+            t = int(ch.get("start_time") or 0)
+            title = str(ch.get("title") or "").lower()
+            if 15 <= t < max(30, dur - 15) and not re.search(r"\b(intro|introduction|welcome|hook|overview|agenda|recap|sponsor)\b", title):
+                return t
+    return None
+
+
+LAUNCH_PATTERNS = [
+    ("claude-sonnet-opus", re.compile(r"\bclaude\s*(4(\.\d)?|5(\.\d)?|sonnet|opus)\b", re.I)),
+    ("google-antigravity", re.compile(r"\bantigravity\b", re.I)),
+    ("openai-gpt5-codex", re.compile(r"\b(gpt-?5|openai\s+codex|chatgpt\s+agent)\b", re.I)),
+    ("gemini-3", re.compile(r"\bgemini\s*(3|2\.5|flash|pro)\b", re.I)),
+    ("notebooklm", re.compile(r"\bnotebooklm\b", re.I)),
+    ("grok", re.compile(r"\bgrok\s*[0-9]?\b", re.I)),
+    ("claude-skills", re.compile(r"\bclaude\s+skills?\b", re.I)),
+]
+
+
+def assign_launch_clusters(videos: list[dict[str, Any]]) -> None:
+    """Group 2+ videos covering the same major launch/topic within 48 hours."""
+    by_topic: dict[str, list[dict[str, Any]]] = {}
+    for v in videos:
+        text = f"{v['title']} {v['practical_summary']}"
+        for key, pat in LAUNCH_PATTERNS:
+            if pat.search(text):
+                by_topic.setdefault(key, []).append(v)
+                break
+
+    for key, group in by_topic.items():
+        if len(group) < 2:
+            continue
+        group.sort(key=lambda x: x.get("published_at", x["upload_date"]), reverse=True)
+        bucket_idx = 0
+        prev_dt: dt.datetime | None = None
+        cur_bucket: list[dict[str, Any]] = []
+        for item in group:
+            try:
+                cur_dt = dt.datetime.fromisoformat(str(item.get("published_at", item["upload_date"])).replace("Z", "+00:00"))
+                if cur_dt.tzinfo is None:
+                    cur_dt = cur_dt.replace(tzinfo=dt.timezone.utc)
+            except Exception:
+                continue
+            if prev_dt is None or (prev_dt - cur_dt).total_seconds() <= 48 * 3600:
+                cur_bucket.append(item)
+                prev_dt = prev_dt or cur_dt
+            else:
+                if len(cur_bucket) >= 2:
+                    cid = f"{key}-{bucket_idx}"
+                    for b in cur_bucket:
+                        b["cluster_id"] = cid
+                bucket_idx += 1
+                cur_bucket = [item]
+                prev_dt = cur_dt
+        if len(cur_bucket) >= 2:
+            cid = f"{key}-{bucket_idx}"
+            for b in cur_bucket:
+                b["cluster_id"] = cid
+
+
 def verdict_for(score: int) -> str:
     if score >= 8:
         return "Must-Watch"
@@ -102,6 +186,9 @@ def merge_data() -> dict[str, Any]:
                 "chapters": v.get("chapters", []),
                 "source_basis": a["source_basis"],
                 "tags": tags,
+                "goals": goals_for(tags),
+                "demo_start_time": infer_demo_start(v, a),
+                "cluster_id": None,
                 "rubric": rubric,
                 "score": score,
                 "verdict": verdict_for(score),
@@ -122,6 +209,7 @@ def merge_data() -> dict[str, Any]:
         ch_meta["top_tags"] = [t for t, _ in tag_counts.most_common(5)]
         merged_channels.append({"channel": ch_meta, "videos": ch_videos})
 
+    assign_launch_clusters(all_videos)
     all_videos.sort(key=lambda x: (x["score"], x["published_at"]), reverse=True)
     global_avg = sum(v["score"] for v in all_videos) / max(1, len(all_videos))
     prior_m = 5.0
@@ -135,11 +223,16 @@ def merge_data() -> dict[str, Any]:
         reverse=True,
     )
 
+    podcast_path = DATA_DIR / "podcast.json"
+    podcast_meta = json.loads(podcast_path.read_text(encoding="utf-8")) if podcast_path.exists() else None
+
     canonical = {
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "cutoff_date": raw["cutoff_date"],
         "days": raw["days"],
         "total_videos": len(all_videos),
+        "goals_catalog": [{"slug": s, "label": l} for s, l, _ in GOAL_RULES],
+        "podcast": podcast_meta,
         "channels": merged_channels,
         "videos": all_videos,
     }
@@ -260,6 +353,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zl47yyvamd");
+  </script>
   <style>
     :root {
       --bg: #faf8f5;
@@ -662,6 +762,63 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .chap-btn:hover { border-color: var(--accent); color: var(--accent); }
     .chap-time { font-family: var(--mono); font-size: 0.7rem; color: var(--accent); margin-right: 4px; }
 
+    /* Saturday Two-Host Podcast Bar */
+    .podcast-bar {
+      margin: 22px 0 4px; padding: 18px 20px; background: var(--paper);
+      border: 1px solid var(--accent-line); border-radius: 18px; box-shadow: var(--shadow);
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: center;
+    }
+    .podcast-bar[hidden] { display: none; }
+    @media (max-width: 820px) { .podcast-bar { grid-template-columns: 1fr; } }
+    .podcast-kicker {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 4px;
+    }
+    .podcast-title { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; margin: 0 0 4px; }
+    .podcast-desc { font-size: 0.85rem; color: var(--muted); margin: 0; }
+    .podcast-controls { display: flex; flex-direction: column; gap: 8px; }
+    .podcast-controls audio { width: 100%; height: 40px; border-radius: 999px; }
+    .podcast-script { font-size: 0.79rem; color: var(--muted); }
+    .podcast-script summary { cursor: pointer; font-weight: 600; }
+    .podcast-lines {
+      margin-top: 8px; max-height: 170px; overflow-y: auto; padding: 10px 12px;
+      background: var(--tint); border-radius: 10px; border: 1px solid var(--line);
+      line-height: 1.5;
+    }
+
+    /* Card Action Chips & Launch Clusters */
+    .action-btns-left { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .action-btns-right { display: flex; gap: 6px; align-items: center; }
+    .demo-btn {
+      background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-line);
+      padding: 5px 10px; border-radius: 999px; font-family: inherit; font-size: 0.76rem;
+      font-weight: 600; cursor: pointer;
+    }
+    .demo-btn:hover { background: var(--accent); color: var(--accent-ink); }
+    .mini-icon-btn {
+      background: var(--bg); color: var(--muted); border: 1px solid var(--line);
+      padding: 5px 10px; border-radius: 999px; font-family: inherit; font-size: 0.75rem;
+      font-weight: 600; cursor: pointer;
+    }
+    .mini-icon-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+    .mini-icon-btn.saved {
+      background: var(--accent-soft); color: var(--accent); border-color: var(--accent-line);
+    }
+    .cluster-details {
+      margin-top: 4px; background: var(--tint); border: 1px solid var(--line);
+      border-radius: 10px; padding: 6px 10px; font-size: 0.78rem;
+    }
+    .cluster-details summary { cursor: pointer; font-weight: 600; color: var(--ink-soft); }
+    .cluster-list { display: flex; flex-direction: column; gap: 5px; margin-top: 7px; }
+    .cluster-item {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 8px;
+      padding: 6px 9px; text-align: left; cursor: pointer; font-family: inherit;
+      font-size: 0.77rem; color: var(--ink);
+    }
+    .cluster-item:hover { border-color: var(--accent); }
+    .load-more-wrap { display: flex; justify-content: center; margin-top: 24px; }
+
     /* Inline Video & Chapter Player Modal */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 1000;
@@ -761,6 +918,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   <section class="stats-strip" id="statsStrip" aria-label="Live Library Statistics"></section>
 
+  <section class="podcast-bar" id="podcastBar" hidden></section>
+
   <section class="section-block">
     <div class="section-head">
       <div>
@@ -781,21 +940,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <button class="tier-btn active" data-tier="all" type="button">All Videos</button>
         <button class="tier-btn tier-top" data-tier="top" type="button">★ Top Picks</button>
         <button class="tier-btn" data-tier="worth" type="button">Worth a Look</button>
-        <button class="tier-btn" data-tier="light" type="button">Light / Skip</button>
+        <button class="tier-btn" data-tier="saved" id="savedTabBtn" type="button">Saved (0)</button>
       </div>
       <div class="search-wrap">
         <input type="search" id="searchInput" placeholder="Search topics, AI tools, or tutorials..." />
         <kbd class="kbd-hint mono">/</kbd>
       </div>
       <select id="sortSelect" aria-label="Sort videos">
+        <option value="newest" selected>Sort: Newest First</option>
         <option value="picks">Sort: Top Picks First</option>
-        <option value="newest">Sort: Newest First</option>
         <option value="views">Sort: Most Popular</option>
         <option value="shortest">Sort: Quickest Watch</option>
       </select>
       <button class="drawer-btn" id="drawerToggleBtn" type="button" aria-expanded="false">Topics &amp; Dates ▾</button>
     </div>
     <div class="filter-drawer" id="filterDrawer">
+      <div class="pill-bar" id="goalBar"></div>
       <div class="pill-bar" id="windowBar"></div>
       <div class="pill-bar" id="platformBar"></div>
       <div class="pill-bar" id="tagBar"></div>
@@ -811,6 +971,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   </div>
 
   <section class="cards" id="cardsGrid"></section>
+  <div class="load-more-wrap" id="loadMoreWrap"></div>
 
   <footer class="editorial-footer">
     <div>
@@ -829,6 +990,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="modal-header">
       <div class="modal-header-left" id="modalMeta"></div>
       <div class="modal-header-right">
+        <button class="btn btn-subtle" id="modalSaveBtn" type="button">☆ Save</button>
+        <button class="btn btn-subtle" id="modalShareBtn" type="button">Copy link</button>
         <a class="btn btn-subtle" id="modalYtLink" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close video player">×</button>
       </div>
@@ -862,13 +1025,17 @@ const DATA = JSON.parse(document.getElementById("ytData").textContent);
 const state = {
   channel: "all",
   tags: new Set(),
+  goal: "all",
   search: "",
   tier: "all",
-  sort: "picks",
-  window: "all"
+  sort: "newest",
+  window: "all",
+  visibleLimit: 12
 };
 
+const savedIds = new Set(JSON.parse(localStorage.getItem("dailycut-saved") || "[]"));
 let activeModalVideo = null;
+let activeModalStart = 0;
 let spotlightVideo = null;
 
 function ptDateStr(d) {
@@ -938,6 +1105,51 @@ function videoById(id) {
   return DATA.videos.find(v => v.video_id === id);
 }
 
+function updateSavedTab() {
+  const btn = document.getElementById("savedTabBtn");
+  if (btn) btn.textContent = `Saved (${savedIds.size})`;
+}
+
+function toggleSave(vid) {
+  if (savedIds.has(vid)) savedIds.delete(vid);
+  else savedIds.add(vid);
+  localStorage.setItem("dailycut-saved", JSON.stringify([...savedIds]));
+  updateSavedTab();
+  syncModalSaveBtn();
+  renderCards();
+}
+
+function syncModalSaveBtn() {
+  const btn = document.getElementById("modalSaveBtn");
+  if (!btn || !activeModalVideo) return;
+  const isSaved = savedIds.has(activeModalVideo.video_id);
+  btn.textContent = isSaved ? "★ Saved" : "☆ Save";
+}
+
+function shareUrlFor(vid, sec = 0) {
+  const u = new URL(window.location.href);
+  u.search = "";
+  u.hash = "";
+  u.searchParams.set("v", vid);
+  if (sec > 0) u.searchParams.set("t", String(Math.floor(sec)));
+  return u.toString();
+}
+
+function copyShareLink(vid, sec, btnEl) {
+  const link = shareUrlFor(vid, sec);
+  const done = () => {
+    if (!btnEl) return;
+    const orig = btnEl.textContent;
+    btnEl.textContent = "Copied!";
+    setTimeout(() => { btnEl.textContent = orig; }, 1600);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(link).then(done).catch(done);
+  } else {
+    done();
+  }
+}
+
 function openPlayer(videoId, startSec = 0) {
   const v = videoById(videoId);
   if (!v) return;
@@ -957,6 +1169,7 @@ function openPlayer(videoId, startSec = 0) {
   document.getElementById("modalTakeaways").innerHTML =
     v.practical_takeaways.map(t => `<li>${esc(t)}</li>`).join("");
 
+  syncModalSaveBtn();
   setPlayerStart(startSec);
 
   const chaps = v.chapters || [];
@@ -989,10 +1202,18 @@ function openPlayer(videoId, startSec = 0) {
 function setPlayerStart(sec) {
   if (!activeModalVideo) return;
   const start = Math.max(0, Math.floor(sec || 0));
+  activeModalStart = start;
   const frame = document.getElementById("playerFrame");
   frame.src = `https://www.youtube.com/embed/${encodeURIComponent(activeModalVideo.video_id)}?start=${start}&autoplay=1&rel=0`;
   const ytUrl = start > 0 ? `${activeModalVideo.url}&t=${start}s` : activeModalVideo.url;
   document.getElementById("modalYtLink").href = ytUrl;
+  try {
+    const u = new URL(window.location.href);
+    u.searchParams.set("v", activeModalVideo.video_id);
+    if (start > 0) u.searchParams.set("t", String(start));
+    else u.searchParams.delete("t");
+    history.replaceState(null, "", u.pathname + u.search);
+  } catch (_) {}
 }
 
 function closePlayer() {
@@ -1000,6 +1221,13 @@ function closePlayer() {
   document.getElementById("playerFrame").src = "";
   document.body.style.overflow = "";
   activeModalVideo = null;
+  activeModalStart = 0;
+  try {
+    const u = new URL(window.location.href);
+    u.searchParams.delete("v");
+    u.searchParams.delete("t");
+    history.replaceState(null, "", u.pathname + u.search);
+  } catch (_) {}
 }
 
 function formatLastUpdated(iso) {
@@ -1121,6 +1349,52 @@ const WINDOWS = [
   ["14d", "Last 2 Weeks"]
 ];
 
+function renderPodcastBar() {
+  const bar = document.getElementById("podcastBar");
+  const pod = DATA.podcast;
+  if (!pod || !pod.audio_path) {
+    bar.hidden = true;
+    return;
+  }
+  bar.hidden = false;
+  const dur = fmtTime(pod.duration_seconds || 0);
+  const linesHtml = (pod.script_lines || []).map(line => `<div style="margin-bottom:5px;">${esc(line)}</div>`).join("");
+  bar.innerHTML = `
+    <div>
+      <div class="podcast-kicker">Saturday Audio Recap · ${esc((pod.hosts || ["Maya", "Sam"]).join(" & "))} · ${dur}</div>
+      <h2 class="podcast-title">${esc(pod.episode_title || "Weekend AI Recap")}</h2>
+      <p class="podcast-desc">${esc(pod.episode_summary || "")}</p>
+    </div>
+    <div class="podcast-controls">
+      <audio controls preload="none" src="${esc(pod.audio_path)}"></audio>
+      ${linesHtml ? `<details class="podcast-script"><summary>Read episode script</summary><div class="podcast-lines">${linesHtml}</div></details>` : ""}
+    </div>
+  `;
+}
+
+function renderGoals() {
+  const bar = document.getElementById("goalBar");
+  const catalog = DATA.goals_catalog || [];
+  if (!catalog.length) { bar.innerHTML = ""; return; }
+  const counts = {};
+  DATA.videos.forEach(v => (v.goals || []).forEach(g => counts[g] = (counts[g] || 0) + 1));
+  bar.innerHTML = `<span class="bar-label">Your Goal</span>` +
+    catalog.filter(g => counts[g.slug]).map(g => {
+      const active = state.goal === g.slug ? "active" : "";
+      return `<button class="pill ${active}" data-goal="${esc(g.slug)}" type="button">${esc(g.label)} (${counts[g.slug]})</button>`;
+    }).join("");
+
+  bar.querySelectorAll(".pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const g = btn.dataset.goal;
+      state.goal = state.goal === g ? "all" : g;
+      state.visibleLimit = 12;
+      renderGoals();
+      renderCards();
+    });
+  });
+}
+
 function renderWindowBar() {
   const bar = document.getElementById("windowBar");
   bar.innerHTML = `<span class="bar-label">Published</span>` +
@@ -1133,6 +1407,7 @@ function renderWindowBar() {
   bar.querySelectorAll(".pill").forEach(btn => {
     btn.addEventListener("click", () => {
       state.window = btn.dataset.win;
+      state.visibleLimit = 12;
       renderWindowBar();
       renderCards();
     });
@@ -1168,6 +1443,7 @@ function renderTags() {
         const t = btn.dataset.tag;
         if (state.tags.has(t)) state.tags.delete(t);
         else state.tags.add(t);
+        state.visibleLimit = 12;
         renderTags();
         renderCards();
       });
@@ -1180,7 +1456,12 @@ function renderCards() {
   let list = DATA.videos.filter(v => {
     if (!inTimeWindow(v, state.window)) return false;
     if (state.channel !== "all" && v.channel_slug !== state.channel) return false;
-    if (state.tier !== "all" && tierFor(v).key !== state.tier) return false;
+    if (state.goal !== "all" && !(v.goals || []).includes(state.goal)) return false;
+    if (state.tier === "saved") {
+      if (!savedIds.has(v.video_id)) return false;
+    } else if (state.tier !== "all" && tierFor(v).key !== state.tier) {
+      return false;
+    }
     if (state.tags.size > 0 && ![...state.tags].every(t => v.tags.includes(t))) return false;
     if (q) {
       const hay = [v.title, v.channel_handle, v.practical_summary, ...v.practical_takeaways, ...v.tools_mentioned, ...v.tags].join(" ").toLowerCase();
@@ -1194,9 +1475,27 @@ function renderCards() {
   else if (state.sort === "views") list.sort((a, b) => b.view_count - a.view_count);
   else if (state.sort === "shortest") list.sort((a, b) => a.duration_seconds - b.duration_seconds);
 
-  document.getElementById("resultsCount").textContent = `Showing ${list.length} of ${DATA.total_videos} videos`;
+  // Cluster duplicate 48h launch coverage when browsing the full stream without creator/search/saved focus
+  const siblingsByLead = {};
+  const shouldCluster = state.channel === "all" && state.tier !== "saved" && !q && (state.sort === "newest" || state.sort === "picks");
+  if (shouldCluster) {
+    const clusterGroups = {};
+    list.forEach(v => {
+      if (v.cluster_id) (clusterGroups[v.cluster_id] ||= []).push(v);
+    });
+    const dropIds = new Set();
+    Object.values(clusterGroups).forEach(group => {
+      if (group.length < 2) return;
+      const sorted = [...group].sort((a, b) => b.score - a.score || b.published_at.localeCompare(a.published_at));
+      const lead = sorted[0];
+      const others = sorted.slice(1);
+      siblingsByLead[lead.video_id] = others;
+      others.forEach(o => dropIds.add(o.video_id));
+    });
+    list = list.filter(v => !dropIds.has(v.video_id));
+  }
 
-  const drawerCount = state.tags.size + (state.window !== "all" ? 1 : 0);
+  const drawerCount = state.tags.size + (state.window !== "all" ? 1 : 0) + (state.goal !== "all" ? 1 : 0);
   const drawerBtn = document.getElementById("drawerToggleBtn");
   const isDrawerOpen = document.getElementById("filterDrawer").classList.contains("open");
   drawerBtn.classList.toggle("has-active", drawerCount > 0);
@@ -1204,18 +1503,26 @@ function renderCards() {
     ? `Topics & Dates (${drawerCount}) ${isDrawerOpen ? "▴" : "▾"}`
     : `Topics & Dates ${isDrawerOpen ? "▴" : "▾"}`;
 
-  const hasFilters = state.channel !== "all" || state.tier !== "all" || state.window !== "all" || state.tags.size > 0 || q !== "";
+  const hasFilters = state.channel !== "all" || state.tier !== "all" || state.goal !== "all" || state.window !== "all" || state.tags.size > 0 || q !== "";
   document.getElementById("resetBtn").hidden = !hasFilters;
 
+  const shown = list.slice(0, state.visibleLimit);
+  document.getElementById("resultsCount").textContent = list.length > shown.length
+    ? `Showing ${shown.length} of ${list.length} videos`
+    : `Showing ${list.length} of ${DATA.total_videos} videos`;
+
   const grid = document.getElementById("cardsGrid");
+  const loadWrap = document.getElementById("loadMoreWrap");
   if (list.length === 0) {
-    grid.innerHTML = `<div class="empty-state">No videos match these filters yet. Try clearing a topic or changing the timeframe.</div>`;
+    grid.innerHTML = `<div class="empty-state">${state.tier === "saved" ? "No saved videos yet. Click ☆ Save on any card to build your weekend watchlist." : "No videos match these filters yet. Try clearing a topic or changing the timeframe."}</div>`;
+    loadWrap.innerHTML = "";
     return;
   }
 
-  grid.innerHTML = list.map(v => {
+  grid.innerHTML = shown.map(v => {
     const tier = tierFor(v);
     const isSponsored = v.tags.includes("sponsored-tool");
+    const isSaved = savedIds.has(v.video_id);
     const chaps = v.chapters || [];
     const previewChaps = chaps.slice(0, 3);
     const chapsHtml = previewChaps.length ? `
@@ -1226,6 +1533,22 @@ function renderCards() {
           </button>
         `).join("")}
       </div>` : "";
+    const demoBtnHtml = v.demo_start_time
+      ? `<button class="demo-btn" data-vid="${esc(v.video_id)}" data-start="${v.demo_start_time}" type="button" title="Skip intro and jump straight to demo">⚡ Jump to Demo (${fmtTime(v.demo_start_time)})</button>`
+      : "";
+    const sibs = siblingsByLead[v.video_id] || [];
+    const clusterHtml = sibs.length ? `
+      <details class="cluster-details">
+        <summary>+ ${sibs.length} more creator${sibs.length > 1 ? "s" : ""} covering this release</summary>
+        <div class="cluster-list">
+          ${sibs.map(s => `
+            <button class="cluster-item" data-vid="${esc(s.video_id)}" data-start="0" type="button">
+              <span><strong>${esc(s.channel_handle)}</strong> · ${esc(s.title)}</span>
+              <span class="mono" style="color:var(--muted);flex-shrink:0;">${fmtTime(s.duration_seconds)}</span>
+            </button>
+          `).join("")}
+        </div>
+      </details>` : "";
 
     return `
       <article class="card">
@@ -1258,17 +1581,37 @@ function renderCards() {
           </div>
           <div class="card-actions">
             <div class="card-action-row">
-              <button class="watch-inline-btn" data-vid="${esc(v.video_id)}" data-start="0" type="button">
-                ▶ Watch Here${chaps.length ? ` (${chaps.length} chapters)` : ''}
-              </button>
-              <a class="yt-ext-link" href="${esc(v.url)}" target="_blank" rel="noopener">Open on YouTube ↗</a>
+              <div class="action-btns-left">
+                <button class="watch-inline-btn" data-vid="${esc(v.video_id)}" data-start="0" type="button">
+                  ▶ Watch Here${chaps.length ? ` (${chaps.length})` : ''}
+                </button>
+                ${demoBtnHtml}
+              </div>
+              <div class="action-btns-right">
+                <button class="mini-icon-btn ${isSaved ? 'saved' : ''}" data-save-vid="${esc(v.video_id)}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                <button class="mini-icon-btn" data-share-vid="${esc(v.video_id)}" type="button">Share</button>
+                <a class="yt-ext-link" href="${esc(v.url)}" target="_blank" rel="noopener">YouTube ↗</a>
+              </div>
             </div>
             ${chapsHtml}
+            ${clusterHtml}
           </div>
         </div>
       </article>
     `;
   }).join("");
+
+  const remaining = list.length - shown.length;
+  loadWrap.innerHTML = remaining > 0
+    ? `<button class="btn" id="loadMoreBtn" type="button">Show ${Math.min(12, remaining)} more (${remaining} left)</button>`
+    : "";
+  const lmBtn = document.getElementById("loadMoreBtn");
+  if (lmBtn) {
+    lmBtn.addEventListener("click", () => {
+      state.visibleLimit += 12;
+      renderCards();
+    });
+  }
 
   grid.querySelectorAll("[data-vid]").forEach(btn => {
     btn.addEventListener("click", () => {
@@ -1276,11 +1619,20 @@ function renderCards() {
     });
   });
 
+  grid.querySelectorAll("[data-save-vid]").forEach(btn => {
+    btn.addEventListener("click", () => toggleSave(btn.dataset.saveVid));
+  });
+
+  grid.querySelectorAll("[data-share-vid]").forEach(btn => {
+    btn.addEventListener("click", () => copyShareLink(btn.dataset.shareVid, 0, btn));
+  });
+
   grid.querySelectorAll(".tag").forEach(el => {
     el.addEventListener("click", () => {
       const t = el.dataset.tag;
       if (state.tags.has(t)) state.tags.delete(t);
       else state.tags.add(t);
+      state.visibleLimit = 12;
       renderTags();
       renderCards();
     });
@@ -1291,6 +1643,7 @@ function renderCards() {
 document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(btn => {
   btn.addEventListener("click", () => {
     state.tier = btn.dataset.tier;
+    state.visibleLimit = 12;
     document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(b => b.classList.remove("active"));
     btn.classList.add("active");
     renderCards();
@@ -1299,8 +1652,8 @@ document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(btn =>
 
 // Controls
 const searchEl = document.getElementById("searchInput");
-searchEl.addEventListener("input", e => { state.search = e.target.value; renderCards(); });
-document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderCards(); });
+searchEl.addEventListener("input", e => { state.search = e.target.value; state.visibleLimit = 12; renderCards(); });
+document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; state.visibleLimit = 12; renderCards(); });
 document.getElementById("drawerToggleBtn").addEventListener("click", () => {
   const drawer = document.getElementById("filterDrawer");
   const open = drawer.classList.toggle("open");
@@ -1308,13 +1661,20 @@ document.getElementById("drawerToggleBtn").addEventListener("click", () => {
   renderCards();
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  state.channel = "all"; state.tags.clear(); state.search = ""; state.tier = "all"; state.sort = "picks"; state.window = "all";
+  state.channel = "all"; state.tags.clear(); state.goal = "all"; state.search = ""; state.tier = "all"; state.sort = "newest"; state.window = "all"; state.visibleLimit = 12;
   searchEl.value = "";
-  document.getElementById("sortSelect").value = "picks";
+  document.getElementById("sortSelect").value = "newest";
   document.getElementById("tierTabs").querySelectorAll(".tier-btn").forEach(b => {
     b.classList.toggle("active", b.dataset.tier === "all");
   });
-  renderChannels(); renderWindowBar(); renderTags(); renderCards();
+  renderChannels(); renderGoals(); renderWindowBar(); renderTags(); renderCards();
+});
+
+document.getElementById("modalSaveBtn").addEventListener("click", () => {
+  if (activeModalVideo) toggleSave(activeModalVideo.video_id);
+});
+document.getElementById("modalShareBtn").addEventListener("click", e => {
+  if (activeModalVideo) copyShareLink(activeModalVideo.video_id, activeModalStart, e.currentTarget);
 });
 
 // Theme toggle (Warm Paper Editorial vs Charcoal & Gold)
@@ -1374,10 +1734,21 @@ document.addEventListener("keydown", e => {
 });
 
 renderHeroAndStats();
+renderPodcastBar();
 renderChannels();
+renderGoals();
 renderWindowBar();
 renderTags();
+updateSavedTab();
 renderCards();
+
+// Open shared ?v=VIDEO_ID deep links cleanly on load
+try {
+  const params = new URLSearchParams(window.location.search);
+  const deepVid = params.get("v");
+  const deepStart = Number(params.get("t") || 0);
+  if (deepVid && videoById(deepVid)) openPlayer(deepVid, deepStart);
+} catch (_) {}
 </script>
 </body>
 </html>

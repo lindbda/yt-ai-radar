@@ -1,0 +1,51 @@
+{
+  "episode_title": "Saturday Cut: Simple AI Habits That Actually Save Time",
+  "episode_summary": "In our premiere weekend briefing, we break down the shift from complex AI agents to modular skills, explore Google's new Antigravity workspace, and share how to track your AI spending in real-time.",
+  "published_at": "2026-11-29T07:24:08+00:00",
+  "duration_seconds": 224,
+  "audio_path": "audio/weekly-recap.mp3",
+  "hosts": [
+    "Maya",
+    "Sam"
+  ],
+  "featured_video_ids": [
+    "KUtFranDRaw",
+    "7cX9Jqgi7_I",
+    "pULHlDNvmd4",
+    "e0EGefCi7GE",
+    "IMSYKloMFrE",
+    "fBSI3HLoxWc",
+    "gwDGb9z_nHA"
+  ],
+  "script_lines": [
+    "Maya: Welcome to our very first Saturday briefing! I’m Maya, and I’m so glad you’re here for our premiere episode.",
+    "Sam: And I’m Sam. We know your YouTube feed is probably exploding with 'insane' AI breakthroughs and 'game-changing' tutorials, so we spent our week watching all of them so you don't have to.",
+    "Maya: That is exactly why this site exists. We’re here to cut through the hype and show you what actually works for regular people. If you see something today that sparks an idea, just click any card or chapter below to jump straight to the demos yourself.",
+    "Sam: Let’s get into it. I’m seeing a lot of buzz about something called 'Antigravity.' Is Google launching a space program?",
+    "Maya: Not quite! (James No-Code) did a fantastic twenty-minute tour of the new Google Antigravity. It’s a massive redesign of their AI workspace that lets you toggle between a 'Software Engineering' layout and a 'Knowledge Work' layout.",
+    "Sam: I like that. I don't need a bunch of coding sidebars if I'm just trying to organize a project or write a newsletter.",
+    "Maya: Exactly. He builds a 'Fridge Chef' app live to show off a feature called 'Swarm,' where multiple AI models work together on different parts of a task. He also shows how to use simple slash-commands like '/schedule' to automate your recurring work.",
+    "Sam: Okay, that sounds powerful, but what about the 'Agents' everyone was talking about last month? Are we still building those?",
+    "Maya: Actually, the trend is shifting. (Robo-Nuggets) and (We Are No-Code) are both highlighting that Anthropic’s own engineers are moving away from building complex, one-off 'Agents.'",
+    "Sam: Wait, if they aren't building agents, what are they building instead?",
+    "Maya: They’re building 'Skills.' Think of a Skill as a modular folder of instructions. Instead of one giant, brittle robot, you give the AI a digital toolbelt of specific procedures it can grab whenever it needs them.",
+    "Sam: That sounds way more practical. How do I actually start building one of these 'Skills'?",
+    "Maya: (Robo-Nuggets) has a great five-minute walkthrough. You can actually turn the Claude desktop app into a personal assistant by using a shortcut—Control plus D—to start a voice interview.",
+    "Sam: So I just talk to it?",
+    "Maya: Precisely. You 'voice-dump' your preferences and how you like to work, and Claude builds its own memory file. (We Are No-Code) adds that the secret is separating 'Projects'—which is what the AI needs to know—from 'Skills,' which is how the AI needs to do things.",
+    "Sam: I love the idea of a digital toolbelt, but (Jeff Soo) mentioned some 'boring' plugins that caught my eye. Boring is usually good for my productivity.",
+    "Maya: (Jeff Soo) is great because he’s zero-hype. He recommends eight plugins, including one called Excalidraw that lets the AI create editable diagrams instead of just flat images. He also loves 'Wispr Flow' for incredibly fast voice-to-text.",
+    "Sam: My only worry with all these 'Skills' and 'Swarms' running in the background is the cost. Is my credit card going to melt?",
+    "Maya: That’s a valid fear, but (Ben A. I.) found a brilliant fix. He demonstrates a custom 'Budget Mod' you can install. It shows you the live dollar cost of every task while the AI is thinking.",
+    "Sam: Now that is a shortcut I can get behind. I want to see the price tag before the work is finished, not after.",
+    "Maya: He even shows how to set a 'spending cap' that pauses the AI if a task starts getting too expensive. It’s all about staying in control.",
+    "Sam: Before we wrap up, I saw something about 'AI Engine Optimization.' Is that like SEO for robots?",
+    "Maya: Spot on. (We Are No-Code) explains that if you own a business, you need to make sure ChatGPT and Claude actually know who you are when people ask for recommendations. They use a tool called the Semrush MCP to audit your website specifically for AI crawlers.",
+    "Sam: So it makes sure the AI doesn't get confused about what you sell. That's clever.",
+    "Maya: It’s the new frontier of marketing. They even show you how to use Claude to rewrite your FAQs so they’re easier for AI models to categorize.",
+    "Sam: Alright, Maya, give me one quick thing I can actually try this weekend without feeling overwhelmed.",
+    "Maya: Here is your weekend challenge: Try the (Robo-Nuggets) trick. Open Claude, hit Control plus D, and spend five minutes talking about your biggest work headache. Let it interview you to build your very first 'Skill' folder.",
+    "Sam: Five minutes I can do. Thanks for joining us for our first Saturday Cut. We’ll be back next week to sift through the noise for you.",
+    "Maya: See you then!"
+  ]
+}

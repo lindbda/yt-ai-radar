@@ -1,60 +1,105 @@
-name: Daily YT-AI Radar (5:00 PM PT)
+name: Daily Video Sync & Saturday Podcast
 
 on:
   schedule:
-    # 5:00 PM America/Los_Angeles = 00:00 UTC (PDT) or 01:00 UTC (PST)
-    - cron: "0 0 * * *"
-    - cron: "0 1 * * *"
+    # Twice daily: ~7:30 AM PT (14/15 UTC) and ~2:00 PM PT (21/22 UTC), plus ~5:00 AM PT Saturday podcast
+    - cron: "0 12,13,14,15,21,22 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update-radar:
     runs-on: ubuntu-latest
     steps:
-      - name: Check 5:00 PM PT gate on scheduled runs
+      - name: Check PT schedule window (7 AM & 2 PM daily; 5 AM Sat podcast)
         id: gate
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "run_daily=true" >> "$GITHUB_OUTPUT"
+            echo "run_podcast=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           PT_HOUR=$(TZ=America/Los_Angeles date +%H)
-          echo "Current America/Los_Angeles hour: $PT_HOUR"
-          if [ "$PT_HOUR" = "17" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
+          PT_DOW=$(TZ=America/Los_Angeles date +%u)
+          echo "America/Los_Angeles hour=$PT_HOUR dow=$PT_DOW"
+          if [ "$PT_HOUR" = "07" ] || [ "$PT_HOUR" = "14" ]; then
+            echo "run_daily=true" >> "$GITHUB_OUTPUT"
           else
-            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "run_daily=false" >> "$GITHUB_OUTPUT"
+          fi
+          if [ "$PT_DOW" = "6" ] && [ "$PT_HOUR" = "05" ]; then
+            echo "run_podcast=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run_podcast=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Checkout repository
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_podcast == 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_podcast == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Run daily delta fetch, Gemini scoring, and dashboard build
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run_daily == 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python daily_update.py --skip-transcripts
 
-      - name: Commit and push updated dashboard & summaries
-        if: steps.gate.outputs.run == 'true'
+      - name: Generate Saturday 2-host podcast recap and rebuild dashboard
+        if: steps.gate.outputs.run_podcast == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python generate_podcast.py --days 7
+          python build_outputs.py
+
+      - name: Commit and push updated dashboard & audio
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_podcast == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ Channels/ Summaries/ index.html channels.json
+          git add data/ Channels/ Summaries/ audio/ index.html channels.json
           if git diff --cached --quiet; then
             echo "No new changes to commit."
           else
-            git commit -m "chore: daily YT-AI radar update ($(TZ=America/Los_Angeles date +%Y-%m-%d))"
+            git commit -m "chore: automated update ($(TZ=America/Los_Angeles date +%Y-%m-%d_%H%M))"
             git push
           fi
+
+      - name: Open alert issue if scheduled sync fails
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'Automated Daily Sync Failed — Action Needed';
+            const body = `The scheduled GitHub Action failed on run ${context.runId}.\n\nInspect logs: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 20,
+            });
+            const existing = issues.find(i => i.title === title);
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+              });
+            }

@@ -1,8 +1,85 @@
 {
-  "generated_at": "2026-11-28T20:51:33+00:00",
+  "generated_at": "2026-11-29T07:24:21+00:00",
   "cutoff_date": "2026-10-29",
   "days": 30,
   "total_videos": 142,
+  "goals_catalog": [
+    {
+      "slug": "save-time",
+      "label": "Save Time at Work"
+    },
+    {
+      "slug": "build-simple",
+      "label": "Build Without Coding"
+    },
+    {
+      "slug": "prompts",
+      "label": "Everyday Prompts"
+    },
+    {
+      "slug": "ai-news",
+      "label": "AI News Explained"
+    },
+    {
+      "slug": "business",
+      "label": "Small Business & Side Hustles"
+    },
+    {
+      "slug": "learning",
+      "label": "Learning & School"
+    }
+  ],
+  "podcast": {
+    "episode_title": "Saturday Cut: Simple AI Habits That Actually Save Time",
+    "episode_summary": "In our premiere weekend briefing, we break down the shift from complex AI agents to modular skills, explore Google's new Antigravity workspace, and share how to track your AI spending in real-time.",
+    "published_at": "2026-11-29T07:24:08+00:00",
+    "duration_seconds": 224,
+    "audio_path": "audio/weekly-recap.mp3",
+    "hosts": [
+      "Maya",
+      "Sam"
+    ],
+    "featured_video_ids": [
+      "KUtFranDRaw",
+      "7cX9Jqgi7_I",
+      "pULHlDNvmd4",
+      "e0EGefCi7GE",
+      "IMSYKloMFrE",
+      "fBSI3HLoxWc",
+      "gwDGb9z_nHA"
+    ],
+    "script_lines": [
+      "Maya: Welcome to our very first Saturday briefing! I’m Maya, and I’m so glad you’re here for our premiere episode.",
+      "Sam: And I’m Sam. We know your YouTube feed is probably exploding with 'insane' AI breakthroughs and 'game-changing' tutorials, so we spent our week watching all of them so you don't have to.",
+      "Maya: That is exactly why this site exists. We’re here to cut through the hype and show you what actually works for regular people. If you see something today that sparks an idea, just click any card or chapter below to jump straight to the demos yourself.",
+      "Sam: Let’s get into it. I’m seeing a lot of buzz about something called 'Antigravity.' Is Google launching a space program?",
+      "Maya: Not quite! (James No-Code) did a fantastic twenty-minute tour of the new Google Antigravity. It’s a massive redesign of their AI workspace that lets you toggle between a 'Software Engineering' layout and a 'Knowledge Work' layout.",
+      "Sam: I like that. I don't need a bunch of coding sidebars if I'm just trying to organize a project or write a newsletter.",
+      "Maya: Exactly. He builds a 'Fridge Chef' app live to show off a feature called 'Swarm,' where multiple AI models work together on different parts of a task. He also shows how to use simple slash-commands like '/schedule' to automate your recurring work.",
+      "Sam: Okay, that sounds powerful, but what about the 'Agents' everyone was talking about last month? Are we still building those?",
+      "Maya: Actually, the trend is shifting. (Robo-Nuggets) and (We Are No-Code) are both highlighting that Anthropic’s own engineers are moving away from building complex, one-off 'Agents.'",
+      "Sam: Wait, if they aren't building agents, what are they building instead?",
+      "Maya: They’re building 'Skills.' Think of a Skill as a modular folder of instructions. Instead of one giant, brittle robot, you give the AI a digital toolbelt of specific procedures it can grab whenever it needs them.",
+      "Sam: That sounds way more practical. How do I actually start building one of these 'Skills'?",
+      "Maya: (Robo-Nuggets) has a great five-minute walkthrough. You can actually turn the Claude desktop app into a personal assistant by using a shortcut—Control plus D—to start a voice interview.",
+      "Sam: So I just talk to it?",
+      "Maya: Precisely. You 'voice-dump' your preferences and how you like to work, and Claude builds its own memory file. (We Are No-Code) adds that the secret is separating 'Projects'—which is what the AI needs to know—from 'Skills,' which is how the AI needs to do things.",
+      "Sam: I love the idea of a digital toolbelt, but (Jeff Soo) mentioned some 'boring' plugins that caught my eye. Boring is usually good for my productivity.",
+      "Maya: (Jeff Soo) is great because he’s zero-hype. He recommends eight plugins, including one called Excalidraw that lets the AI create editable diagrams instead of just flat images. He also loves 'Wispr Flow' for incredibly fast voice-to-text.",
+      "Sam: My only worry with all these 'Skills' and 'Swarms' running in the background is the cost. Is my credit card going to melt?",
+      "Maya: That’s a valid fear, but (Ben A. I.) found a brilliant fix. He demonstrates a custom 'Budget Mod' you can install. It shows you the live dollar cost of every task while the AI is thinking.",
+      "Sam: Now that is a shortcut I can get behind. I want to see the price tag before the work is finished, not after.",
+      "Maya: He even shows how to set a 'spending cap' that pauses the AI if a task starts getting too expensive. It’s all about staying in control.",
+      "Sam: Before we wrap up, I saw something about 'AI Engine Optimization.' Is that like SEO for robots?",
+      "Maya: Spot on. (We Are No-Code) explains that if you own a business, you need to make sure ChatGPT and Claude actually know who you are when people ask for recommendations. They use a tool called the Semrush MCP to audit your website specifically for AI crawlers.",
+      "Sam: So it makes sure the AI doesn't get confused about what you sell. That's clever.",
+      "Maya: It’s the new frontier of marketing. They even show you how to use Claude to rewrite your FAQs so they’re easier for AI models to categorize.",
+      "Sam: Alright, Maya, give me one quick thing I can actually try this weekend without feeling overwhelmed.",
+      "Maya: Here is your weekend challenge: Try the (Robo-Nuggets) trick. Open Claude, hit Control plus D, and spend five minutes talking about your biggest work headache. Let it interview you to build your very first 'Skill' folder.",
+      "Sam: Five minutes I can do. Thanks for joining us for our first Saturday Cut. We’ll be back next week to sift through the noise for you.",
+      "Maya: See you then!"
+    ]
+  },
   "channels": [
     {
       "channel": {
@@ -74,6 +151,13 @@
             "skills-and-prompts",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 40,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -154,6 +238,13 @@
             "automation",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 52,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -227,6 +318,13 @@
             "ai-agents",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 47,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -292,6 +390,12 @@
             "skills-and-prompts",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 132,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -395,6 +499,13 @@
             "skills-and-prompts",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 55,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -458,6 +569,12 @@
             "automation",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 163,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -543,6 +660,13 @@
             "automation",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 56,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -617,6 +741,12 @@
             "app-and-web-building",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 49,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -705,6 +835,12 @@
             "automation",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 50,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -776,6 +912,12 @@
             "automation",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 106,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -857,6 +999,12 @@
             "mcp-and-tools",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 42,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -936,6 +1084,12 @@
             "mcp-and-tools",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 68,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -1044,6 +1198,12 @@
             "skills-and-prompts",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 69,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1123,6 +1283,12 @@
             "mcp-and-tools",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": 46,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1194,6 +1360,13 @@
             "ai-business",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1235,6 +1408,13 @@
             "automation",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1279,6 +1459,14 @@
             "ai-business",
             "education"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business",
+            "learning"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "claude-skills-0",
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1321,6 +1509,13 @@
             "automation",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1362,6 +1557,12 @@
             "automation",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1409,6 +1610,13 @@
             "automation",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1451,6 +1659,14 @@
             "ai-business",
             "education"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business",
+            "learning"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1496,6 +1712,13 @@
             "automation",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1537,6 +1760,13 @@
             "model-benchmarks",
             "ai-business"
           ],
+          "goals": [
+            "prompts",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1579,6 +1809,12 @@
             "skills-and-prompts",
             "ai-business"
           ],
+          "goals": [
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -1620,6 +1856,13 @@
             "automation",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1662,6 +1905,13 @@
             "skills-and-prompts",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1703,6 +1953,12 @@
             "ai-agents",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -1747,6 +2003,12 @@
             "ai-agents",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -1790,6 +2052,13 @@
             "claude-workspace",
             "education"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "learning"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -1957,6 +2226,12 @@
             "app-and-web-building",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 26,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -2103,6 +2378,12 @@
             "mcp-and-tools",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 26,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -2235,6 +2516,12 @@
             "app-and-web-building",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 88,
+          "cluster_id": "google-antigravity-2",
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -2309,6 +2596,12 @@
             "model-benchmarks",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 69,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -2448,6 +2741,13 @@
             "app-and-web-building",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 91,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -2583,6 +2883,13 @@
             "ai-agents",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 78,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -2678,6 +2985,13 @@
             "mcp-and-tools",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 109,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -2795,6 +3109,11 @@
           "tags": [
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple"
+          ],
+          "demo_start_time": 41,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -2897,6 +3216,12 @@
             "mcp-and-tools",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 19,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -2976,6 +3301,12 @@
             "skills-and-prompts",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 28,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -3083,6 +3414,13 @@
             "skills-and-prompts",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 15,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -3159,6 +3497,12 @@
             "claude-code",
             "skills-and-prompts"
           ],
+          "goals": [
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 60,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -3247,6 +3591,13 @@
             "skills-and-prompts",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 80,
+          "cluster_id": "claude-skills-0",
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -3330,6 +3681,12 @@
             "mcp-and-tools",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 55,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -3414,6 +3771,13 @@
             "mcp-and-tools",
             "model-benchmarks"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 78,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -3500,6 +3864,12 @@
             "model-benchmarks",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 67,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -3576,6 +3946,12 @@
             "claude-workspace",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 49,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -3777,6 +4153,11 @@
             "automation",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time"
+          ],
+          "demo_start_time": 42,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -3875,6 +4256,13 @@
             "ai-news",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 45,
+          "cluster_id": "grok-4",
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -3937,6 +4325,12 @@
             "ai-business",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -3976,6 +4370,12 @@
             "skills-and-prompts",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -4016,6 +4416,13 @@
             "ai-business",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -4056,6 +4463,13 @@
             "ai-agents",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "grok-1",
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -4128,6 +4542,13 @@
             "ai-business",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": 100,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -4213,6 +4634,13 @@
             "ai-business",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 46,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -4251,6 +4679,12 @@
             "ai-business",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -4314,6 +4748,12 @@
             "skills-and-prompts",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "prompts"
+          ],
+          "demo_start_time": 85,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -4379,6 +4819,13 @@
             "skills-and-prompts",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -4423,6 +4870,12 @@
             "mcp-and-tools",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -4469,6 +4922,13 @@
             "app-and-web-building",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -4515,6 +4975,13 @@
             "automation",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -4559,6 +5026,12 @@
             "automation",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -4602,6 +5075,13 @@
             "creative-media",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -4651,6 +5131,13 @@
             "claude-code",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -4743,6 +5230,12 @@
             "mcp-and-tools",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": 89,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -4786,6 +5279,13 @@
             "model-benchmarks",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -4829,6 +5329,12 @@
             "automation",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -4873,6 +5379,13 @@
             "app-and-web-building",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -4918,6 +5431,13 @@
             "automation",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -4960,6 +5480,13 @@
             "creative-media",
             "skills-and-prompts"
           ],
+          "goals": [
+            "prompts",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 1,
@@ -5119,6 +5646,13 @@
             "skills-and-prompts",
             "ai-news"
           ],
+          "goals": [
+            "prompts",
+            "ai-news",
+            "learning"
+          ],
+          "demo_start_time": 355,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -5187,6 +5721,13 @@
             "mcp-and-tools",
             "education"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "learning"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "google-antigravity-2",
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -5231,6 +5772,12 @@
             "automation",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "google-antigravity-2",
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -5272,6 +5819,12 @@
             "automation",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -5315,6 +5868,12 @@
             "mcp-and-tools",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "google-antigravity-4",
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -5357,6 +5916,13 @@
             "mcp-and-tools",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "google-antigravity-5",
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -5402,6 +5968,12 @@
             "mcp-and-tools",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": null,
+          "cluster_id": "google-antigravity-5",
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -5504,6 +6076,11 @@
             "model-benchmarks",
             "ai-news"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": 44,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -5570,6 +6147,12 @@
             "model-benchmarks",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 49,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -5637,6 +6220,11 @@
             "ai-news",
             "model-benchmarks"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": 86,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 3,
@@ -5742,6 +6330,12 @@
             "app-and-web-building",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 27,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -5805,6 +6399,12 @@
             "ai-news",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 55,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -5915,6 +6515,12 @@
             "ai-business",
             "ai-news"
           ],
+          "goals": [
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 34,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -5994,6 +6600,12 @@
             "model-benchmarks",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 57,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -6031,6 +6643,12 @@
             "ai-news",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 1,
@@ -6142,6 +6760,11 @@
           "tags": [
             "ai-news"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": 53,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -6228,6 +6851,12 @@
             "ai-business",
             "skills-and-prompts"
           ],
+          "goals": [
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 64,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -6303,6 +6932,12 @@
             "ai-news",
             "ai-business"
           ],
+          "goals": [
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 32,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -6412,6 +7047,13 @@
             "creative-media",
             "model-benchmarks"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 54,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -6514,6 +7156,12 @@
             "app-and-web-building",
             "creative-media"
           ],
+          "goals": [
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": 20,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -6584,6 +7232,12 @@
             "model-benchmarks",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 80,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -6683,6 +7337,13 @@
             "automation",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 51,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -6762,6 +7423,12 @@
             "skills-and-prompts",
             "claude-code"
           ],
+          "goals": [
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 44,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -6934,6 +7601,12 @@
             "automation",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 29,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -6974,6 +7647,13 @@
             "ai-agents",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -7053,6 +7733,12 @@
             "ai-business",
             "sponsored-tool"
           ],
+          "goals": [
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 50,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -7156,6 +7842,12 @@
             "model-benchmarks",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 18,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -7231,6 +7923,12 @@
             "automation",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": 90,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -7327,6 +8025,13 @@
             "automation",
             "skills-and-prompts"
           ],
+          "goals": [
+            "save-time",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 34,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -7436,6 +8141,13 @@
             "creative-media",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": 122,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -7529,6 +8241,13 @@
             "model-benchmarks",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 15,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -7610,6 +8329,13 @@
             "app-and-web-building",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": 21,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -7674,6 +8400,12 @@
             "claude-code",
             "model-benchmarks"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 21,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -7742,6 +8474,13 @@
             "claude-code",
             "skills-and-prompts"
           ],
+          "goals": [
+            "build-simple",
+            "prompts",
+            "ai-news"
+          ],
+          "demo_start_time": 25,
+          "cluster_id": "claude-skills-0",
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -7810,6 +8549,12 @@
             "claude-code",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 22,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -7876,6 +8621,12 @@
             "automation",
             "ai-business"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": 28,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -7950,6 +8701,12 @@
             "claude-code",
             "skills-and-prompts"
           ],
+          "goals": [
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 22,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -8017,6 +8774,11 @@
             "gemini",
             "model-benchmarks"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": 20,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -8084,6 +8846,12 @@
             "ai-news",
             "ai-business"
           ],
+          "goals": [
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 30,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -8166,6 +8934,12 @@
             "ai-business",
             "skills-and-prompts"
           ],
+          "goals": [
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 38,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -8242,6 +9016,12 @@
             "ai-agents",
             "creative-media"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": 29,
+          "cluster_id": "grok-1",
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -8343,6 +9123,12 @@
             "automation",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 27,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -8383,6 +9169,11 @@
             "sponsored-tool",
             "ai-agents"
           ],
+          "goals": [
+            "save-time"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 1,
@@ -8453,6 +9244,12 @@
             "model-benchmarks",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 45,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -8550,6 +9347,12 @@
             "claude-code",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 48,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -8623,6 +9426,11 @@
             "claude",
             "ai-news"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": 26,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -8690,6 +9498,13 @@
             "skills-and-prompts",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 26,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -8770,6 +9585,13 @@
             "claude-workspace",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": 23,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -8840,6 +9662,12 @@
             "ai-business",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "business"
+          ],
+          "demo_start_time": 36,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -8919,6 +9747,13 @@
             "creative-media",
             "skills-and-prompts"
           ],
+          "goals": [
+            "build-simple",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 24,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -8996,6 +9831,11 @@
           "tags": [
             "ai-business"
           ],
+          "goals": [
+            "business"
+          ],
+          "demo_start_time": 60,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -9068,6 +9908,13 @@
             "skills-and-prompts",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "prompts"
+          ],
+          "demo_start_time": 34,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -9147,6 +9994,12 @@
             "claude-code",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 57,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -9257,6 +10110,12 @@
             "ai-news",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 40,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -9330,6 +10189,12 @@
             "mcp-and-tools",
             "app-and-web-building"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 36,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -9410,6 +10275,12 @@
             "ai-agents",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 110,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -9497,6 +10368,13 @@
             "mcp-and-tools",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 57,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -9583,6 +10461,11 @@
             "ai-news",
             "model-benchmarks"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": 55,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -9661,6 +10544,11 @@
             "ai-agents",
             "automation"
           ],
+          "goals": [
+            "save-time"
+          ],
+          "demo_start_time": 31,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -9701,6 +10589,12 @@
             "model-benchmarks",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -9784,6 +10678,13 @@
             "creative-media",
             "skills-and-prompts"
           ],
+          "goals": [
+            "build-simple",
+            "prompts",
+            "business"
+          ],
+          "demo_start_time": 32,
+          "cluster_id": null,
           "rubric": {
             "actionability": 3,
             "signal": 2,
@@ -9863,6 +10764,11 @@
             "automation",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time"
+          ],
+          "demo_start_time": 57,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -9950,6 +10856,12 @@
             "model-benchmarks",
             "claude-workspace"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 59,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -9996,6 +10908,13 @@
             "creative-media",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -10078,6 +10997,13 @@
             "model-benchmarks",
             "creative-media"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news",
+            "business"
+          ],
+          "demo_start_time": 67,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -10153,6 +11079,12 @@
             "model-benchmarks",
             "app-and-web-building"
           ],
+          "goals": [
+            "build-simple",
+            "ai-news"
+          ],
+          "demo_start_time": 26,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -10193,6 +11125,11 @@
             "model-benchmarks",
             "sponsored-tool"
           ],
+          "goals": [
+            "ai-news"
+          ],
+          "demo_start_time": null,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -10265,6 +11202,12 @@
             "app-and-web-building",
             "automation"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 52,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 3,
@@ -10378,6 +11321,12 @@
             "ai-news",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 31,
+          "cluster_id": null,
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -10457,6 +11406,12 @@
             "app-and-web-building",
             "mcp-and-tools"
           ],
+          "goals": [
+            "save-time",
+            "build-simple"
+          ],
+          "demo_start_time": 186,
+          "cluster_id": "google-antigravity-4",
           "rubric": {
             "actionability": 3,
             "signal": 3,
@@ -10537,6 +11492,11 @@
             "automation",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time"
+          ],
+          "demo_start_time": 87,
+          "cluster_id": null,
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -10640,6 +11600,12 @@
             "ai-news",
             "ai-agents"
           ],
+          "goals": [
+            "save-time",
+            "ai-news"
+          ],
+          "demo_start_time": 38,
+          "cluster_id": "grok-4",
           "rubric": {
             "actionability": 1,
             "signal": 2,
@@ -10720,6 +11686,13 @@
             "ai-agents",
             "sponsored-tool"
           ],
+          "goals": [
+            "save-time",
+            "build-simple",
+            "business"
+          ],
+          "demo_start_time": 55,
+          "cluster_id": "grok-4",
           "rubric": {
             "actionability": 2,
             "signal": 2,
@@ -10867,6 +11840,12 @@
         "app-and-web-building",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 26,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -10951,6 +11930,13 @@
         "skills-and-prompts",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 15,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11029,6 +12015,13 @@
         "automation",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 52,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11111,6 +12104,12 @@
         "mcp-and-tools",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 19,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11205,6 +12204,13 @@
         "skills-and-prompts",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 80,
+      "cluster_id": "claude-skills-0",
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11277,6 +12283,13 @@
         "ai-agents",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 47,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11423,6 +12436,12 @@
         "mcp-and-tools",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 26,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11523,6 +12542,12 @@
         "automation",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 27,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11588,6 +12613,12 @@
         "skills-and-prompts",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 132,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11634,6 +12665,13 @@
         "automation",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11767,6 +12805,12 @@
         "app-and-web-building",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 88,
+      "cluster_id": "google-antigravity-2",
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11868,6 +12912,13 @@
         "skills-and-prompts",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 55,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11909,6 +12960,13 @@
         "model-benchmarks",
         "ai-business"
       ],
+      "goals": [
+        "prompts",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -11993,6 +13051,12 @@
         "automation",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 50,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12069,6 +13133,12 @@
         "skills-and-prompts",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 28,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12139,6 +13209,12 @@
         "automation",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 106,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12183,6 +13259,13 @@
         "automation",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12266,6 +13349,13 @@
         "ai-business",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 46,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12367,6 +13457,13 @@
         "automation",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 51,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12472,6 +13569,12 @@
         "skills-and-prompts",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 69,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12610,6 +13713,13 @@
         "ai-agents",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 78,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12782,6 +13892,12 @@
         "automation",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 29,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12877,6 +13993,13 @@
         "mcp-and-tools",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 109,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12917,6 +14040,13 @@
         "ai-agents",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -12998,6 +14128,12 @@
         "mcp-and-tools",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": 46,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13046,6 +14182,13 @@
         "claude-workspace",
         "education"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "learning"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13089,6 +14232,13 @@
         "skills-and-prompts",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13133,6 +14283,12 @@
         "mcp-and-tools",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -13179,6 +14335,13 @@
         "ai-business",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13220,6 +14383,13 @@
         "automation",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13314,6 +14484,13 @@
         "model-benchmarks",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 15,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13355,6 +14532,13 @@
         "automation",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13397,6 +14581,12 @@
         "skills-and-prompts",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13440,6 +14630,14 @@
         "ai-business",
         "education"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business",
+        "learning"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "claude-skills-0",
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13522,6 +14720,12 @@
         "mcp-and-tools",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 55,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13566,6 +14770,13 @@
         "automation",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13647,6 +14858,13 @@
         "mcp-and-tools",
         "model-benchmarks"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 78,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13690,6 +14908,12 @@
         "automation",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13794,6 +15018,12 @@
         "claude-code",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 48,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13838,6 +15068,14 @@
         "ai-business",
         "education"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business",
+        "learning"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13883,6 +15121,13 @@
         "automation",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -13966,6 +15211,13 @@
         "automation",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 56,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14011,6 +15263,13 @@
         "model-benchmarks",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14086,6 +15345,13 @@
         "ai-business",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": 100,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14130,6 +15396,13 @@
         "skills-and-prompts",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14204,6 +15477,12 @@
         "mcp-and-tools",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 68,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -14283,6 +15562,12 @@
         "app-and-web-building",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 186,
+      "cluster_id": "google-antigravity-4",
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14363,6 +15648,12 @@
         "skills-and-prompts",
         "claude-code"
       ],
+      "goals": [
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 44,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14403,6 +15694,13 @@
         "mcp-and-tools",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "google-antigravity-5",
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -14504,6 +15802,13 @@
         "automation",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 34,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 3,
@@ -14567,6 +15872,12 @@
         "skills-and-prompts",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 85,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -14632,6 +15943,13 @@
         "skills-and-prompts",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 40,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -14724,6 +16042,13 @@
         "creative-media",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": 122,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -14763,6 +16088,12 @@
         "ai-business",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -14804,6 +16135,13 @@
         "app-and-web-building",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -14890,6 +16228,12 @@
         "app-and-web-building",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 27,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -14963,6 +16307,12 @@
         "mcp-and-tools",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 36,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15043,6 +16393,12 @@
         "ai-agents",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 110,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -15108,6 +16464,12 @@
         "claude-code",
         "model-benchmarks"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 21,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15148,6 +16510,12 @@
         "automation",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15191,6 +16559,13 @@
         "creative-media",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15272,6 +16647,11 @@
         "model-benchmarks",
         "ai-news"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": 44,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15349,6 +16729,11 @@
         "ai-agents",
         "automation"
       ],
+      "goals": [
+        "save-time"
+      ],
+      "demo_start_time": 31,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -15481,6 +16866,13 @@
         "skills-and-prompts",
         "ai-news"
       ],
+      "goals": [
+        "prompts",
+        "ai-news",
+        "learning"
+      ],
+      "demo_start_time": 355,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -15526,6 +16918,13 @@
         "claude-code",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15609,6 +17008,12 @@
         "model-benchmarks",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 57,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15686,6 +17091,13 @@
         "creative-media",
         "skills-and-prompts"
       ],
+      "goals": [
+        "build-simple",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 32,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -15756,6 +17168,13 @@
         "skills-and-prompts",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 26,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -15796,6 +17215,12 @@
         "automation",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "google-antigravity-2",
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15858,6 +17283,12 @@
         "automation",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": 163,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -15932,6 +17363,12 @@
         "model-benchmarks",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 69,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -15975,6 +17412,12 @@
         "automation",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -16017,6 +17460,12 @@
         "skills-and-prompts",
         "ai-business"
       ],
+      "goals": [
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -16082,6 +17531,12 @@
         "model-benchmarks",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 49,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -16124,6 +17579,12 @@
         "automation",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -16195,6 +17656,12 @@
         "app-and-web-building",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 52,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -16274,6 +17741,13 @@
         "creative-media",
         "skills-and-prompts"
       ],
+      "goals": [
+        "build-simple",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 24,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -16351,6 +17825,12 @@
         "mcp-and-tools",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 42,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -16397,6 +17877,13 @@
         "app-and-web-building",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -16442,6 +17929,13 @@
         "automation",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -16520,6 +18014,12 @@
         "claude-workspace",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 49,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -16560,6 +18060,12 @@
         "ai-agents",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -16763,6 +18269,11 @@
         "automation",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time"
+      ],
+      "demo_start_time": 42,
+      "cluster_id": null,
       "rubric": {
         "actionability": 3,
         "signal": 2,
@@ -16807,6 +18318,12 @@
         "ai-agents",
         "mcp-and-tools"
       ],
+      "goals": [
+        "save-time",
+        "prompts"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -16882,6 +18399,13 @@
         "skills-and-prompts",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 34,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -16989,6 +18513,12 @@
         "model-benchmarks",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 18,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -17069,6 +18599,13 @@
         "app-and-web-building",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": 21,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17141,6 +18678,12 @@
         "claude-code",
         "skills-and-prompts"
       ],
+      "goals": [
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 60,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -17226,6 +18769,13 @@
         "mcp-and-tools",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 57,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17295,6 +18845,12 @@
         "claude-code",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 22,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17361,6 +18917,12 @@
         "automation",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": 28,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17435,6 +18997,12 @@
         "claude-code",
         "skills-and-prompts"
       ],
+      "goals": [
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 22,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 3,
@@ -17502,6 +19070,11 @@
         "gemini",
         "model-benchmarks"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": 20,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17541,6 +19114,13 @@
         "ai-business",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17617,6 +19197,12 @@
         "ai-agents",
         "creative-media"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": 29,
+      "cluster_id": "grok-1",
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17658,6 +19244,13 @@
         "ai-agents",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "grok-1",
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17698,6 +19291,12 @@
         "model-benchmarks",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17773,6 +19372,12 @@
         "model-benchmarks",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 45,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17861,6 +19466,12 @@
         "mcp-and-tools",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": 89,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -17950,6 +19561,12 @@
         "ai-business",
         "skills-and-prompts"
       ],
+      "goals": [
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 64,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18018,6 +19635,12 @@
         "app-and-web-building",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": 49,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18108,6 +19731,12 @@
         "model-benchmarks",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 67,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18185,6 +19814,13 @@
         "model-benchmarks",
         "creative-media"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 67,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18293,6 +19929,13 @@
         "creative-media",
         "model-benchmarks"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 54,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18395,6 +20038,12 @@
         "app-and-web-building",
         "creative-media"
       ],
+      "goals": [
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": 20,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18469,6 +20118,12 @@
         "model-benchmarks",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 26,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18604,6 +20259,13 @@
         "app-and-web-building",
         "skills-and-prompts"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "prompts"
+      ],
+      "demo_start_time": 91,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18674,6 +20336,12 @@
         "model-benchmarks",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 80,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18713,6 +20381,12 @@
         "mcp-and-tools",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "google-antigravity-4",
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18755,6 +20429,12 @@
         "mcp-and-tools",
         "automation"
       ],
+      "goals": [
+        "save-time",
+        "build-simple"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "google-antigravity-5",
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18877,6 +20557,11 @@
       "tags": [
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple"
+      ],
+      "demo_start_time": 41,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -18952,6 +20637,12 @@
         "automation",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": 90,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19028,6 +20719,12 @@
         "claude-code",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news"
+      ],
+      "demo_start_time": 57,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19112,6 +20809,12 @@
         "ai-business",
         "skills-and-prompts"
       ],
+      "goals": [
+        "prompts",
+        "business"
+      ],
+      "demo_start_time": 38,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19223,6 +20926,12 @@
         "ai-business",
         "ai-news"
       ],
+      "goals": [
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 34,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19263,6 +20972,13 @@
         "mcp-and-tools",
         "education"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "learning"
+      ],
+      "demo_start_time": null,
+      "cluster_id": "google-antigravity-2",
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -19347,6 +21063,13 @@
         "claude-workspace",
         "app-and-web-building"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": 23,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19390,6 +21113,13 @@
         "creative-media",
         "app-and-web-building"
       ],
+      "goals": [
+        "build-simple",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -19473,6 +21203,11 @@
       "tags": [
         "ai-business"
       ],
+      "goals": [
+        "business"
+      ],
+      "demo_start_time": 60,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19509,6 +21244,12 @@
         "ai-business",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -19574,6 +21315,11 @@
         "ai-news",
         "model-benchmarks"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": 86,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 3,
@@ -19654,6 +21400,11 @@
         "automation",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time"
+      ],
+      "demo_start_time": 87,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19734,6 +21485,12 @@
         "ai-business",
         "sponsored-tool"
       ],
+      "goals": [
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 50,
+      "cluster_id": null,
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19810,6 +21567,13 @@
         "ai-agents",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time",
+        "build-simple",
+        "business"
+      ],
+      "demo_start_time": 55,
+      "cluster_id": "grok-4",
       "rubric": {
         "actionability": 2,
         "signal": 2,
@@ -19897,6 +21661,12 @@
         "ai-news",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 40,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -19966,6 +21736,13 @@
         "claude-code",
         "skills-and-prompts"
       ],
+      "goals": [
+        "build-simple",
+        "prompts",
+        "ai-news"
+      ],
+      "demo_start_time": 25,
+      "cluster_id": "claude-skills-0",
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20051,6 +21828,11 @@
         "ai-news",
         "model-benchmarks"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": 55,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20163,6 +21945,11 @@
       "tags": [
         "ai-news"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": 53,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20249,6 +22036,12 @@
         "model-benchmarks",
         "claude-workspace"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 59,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20322,6 +22115,12 @@
         "ai-business",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "business"
+      ],
+      "demo_start_time": 36,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20362,6 +22161,11 @@
         "model-benchmarks",
         "sponsored-tool"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20481,6 +22285,12 @@
         "ai-news",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 31,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20580,6 +22390,13 @@
         "ai-news",
         "ai-business"
       ],
+      "goals": [
+        "save-time",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 45,
+      "cluster_id": "grok-4",
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20678,6 +22495,12 @@
         "ai-news",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 38,
+      "cluster_id": "grok-4",
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20743,6 +22566,12 @@
         "ai-news",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": 55,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20809,6 +22638,12 @@
         "ai-news",
         "ai-business"
       ],
+      "goals": [
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 30,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20845,6 +22680,11 @@
         "sponsored-tool",
         "ai-agents"
       ],
+      "goals": [
+        "save-time"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 1,
@@ -20916,6 +22756,11 @@
         "claude",
         "ai-news"
       ],
+      "goals": [
+        "ai-news"
+      ],
+      "demo_start_time": 26,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -20992,6 +22837,11 @@
         "automation",
         "sponsored-tool"
       ],
+      "goals": [
+        "save-time"
+      ],
+      "demo_start_time": 57,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,
@@ -21032,6 +22882,13 @@
         "creative-media",
         "skills-and-prompts"
       ],
+      "goals": [
+        "prompts",
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 1,
@@ -21073,6 +22930,12 @@
         "ai-news",
         "ai-agents"
       ],
+      "goals": [
+        "save-time",
+        "ai-news"
+      ],
+      "demo_start_time": null,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 1,
@@ -21151,6 +23014,12 @@
         "ai-news",
         "ai-business"
       ],
+      "goals": [
+        "ai-news",
+        "business"
+      ],
+      "demo_start_time": 32,
+      "cluster_id": null,
       "rubric": {
         "actionability": 1,
         "signal": 2,

@@ -49,7 +49,7 @@ PREFERRED_FLASH_MODELS = [
     "gemini-3.8-flash",
 ]
 
-RUBRIC_PROMPT = """You are scoring and summarizing a newly uploaded AI YouTube video for a practical, zero-fluff daily radar dashboard.
+RUBRIC_PROMPT = """You are scoring and summarizing a newly uploaded AI YouTube video for a plain-English, everyday AI video guide.
 
 Use this STRICT tightened 4-part rubric (total 1–10):
 1. actionability (0-3):
@@ -82,12 +82,15 @@ Choose 1 to 4 concise tags from this list (do NOT invent random tags; platform t
 Include "sponsored-tool" if the video description indicates a paid sponsor or #ad.
 Include "education" if relevant to teachers, students, or schools.
 
-Return valid JSON matching the schema with:
-- practical_summary: 1-2 crisp, specific sentences focusing on what the viewer actually learns or gets (no clickbait phrasing).
-- practical_takeaways: 1-2 short, concrete bullet strings (with chapter timestamps like "(4:19)" when available).
-- tools_mentioned: list of specific AI models/tools/platforms featured.
-- tags: list of 1-4 tags from the allowed list.
-- rubric: object with integer keys actionability (0-3), signal (0-3), demo_proof (0-2), shelf_life (0-2).
+Plain-English Writing Rules:
+- Write for a smart, curious everyday person (not a software engineer). Avoid unexplained developer acronyms like MCP, CLI, JSON, or agent harnesses—if mentioned, explain in plain words what it actually helps someone do (e.g., "connects your assistant directly to your calendar").
+- Return valid JSON matching the schema with:
+  - practical_summary: 1-2 crisp, specific sentences focusing on what the viewer actually learns or gets (no clickbait phrasing).
+  - practical_takeaways: 1-2 short, concrete bullet strings (with chapter timestamps like "(4:19)" when available).
+  - tools_mentioned: list of specific AI models/tools/platforms featured.
+  - tags: list of 1-4 tags from the allowed list.
+  - demo_start_time: integer seconds where the actual live demo or main practical walkthrough begins (0 or null if no clear timestamp / metadata-only).
+  - rubric: object with integer keys actionability (0-3), signal (0-3), demo_proof (0-2), shelf_life (0-2).
 """
 
 RESPONSE_SCHEMA = {
@@ -107,16 +110,18 @@ RESPONSE_SCHEMA = {
         "practical_summary": {"type": "STRING"},
         "practical_takeaways": {"type": "ARRAY", "items": {"type": "STRING"}},
         "tools_mentioned": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "demo_start_time": {"type": "INTEGER", "nullable": True},
     },
     "required": ["tags", "rubric", "practical_summary", "practical_takeaways", "tools_mentioned"],
 }
 
 
-def resolve_gemini_model(api_key: str) -> str:
-    """Return configured GEMINI_MODEL or auto-pick the best active Flash model."""
+def resolve_gemini_model_chain(api_key: str) -> list[str]:
+    """Return an ordered failover chain of active Flash models."""
     override = os.environ.get("GEMINI_MODEL", "").strip()
     if override:
-        return override.removeprefix("models/")
+        base = [override.removeprefix("models/")]
+        return base + [m for m in PREFERRED_FLASH_MODELS if m not in base]
 
     url = f"https://generativelanguage.googleapis.com/v1beta/models?{urllib.parse.urlencode({'key': api_key})}"
     try:
@@ -128,18 +133,21 @@ def resolve_gemini_model(api_key: str) -> str:
             for m in data.get("models", [])
             if "generateContent" in (m.get("supportedGenerationMethods") or [])
         }
-        for candidate in PREFERRED_FLASH_MODELS:
-            if candidate in available:
-                return candidate
-        flash_models = sorted(
-            [m for m in available if "flash" in m and "tts" not in m and "image" not in m and "live" not in m],
+        ordered = [m for m in PREFERRED_FLASH_MODELS if m in available]
+        extras = sorted(
+            [
+                m for m in available
+                if "flash" in m and m not in ordered
+                and "tts" not in m and "image" not in m and "live" not in m
+            ],
             reverse=True,
         )
-        if flash_models:
-            return flash_models[0]
+        chain = ordered + extras
+        if chain:
+            return chain
     except Exception as exc:
-        print(f"Warning: could not list Gemini models ({exc}); falling back to gemini-2.5-flash")
-    return "gemini-2.5-flash"
+        print(f"Warning: could not list Gemini models ({exc}); using default fallback chain")
+    return list(PREFERRED_FLASH_MODELS)
 
 
 def _call_gemini(payload: dict[str, Any], api_key: str, model: str, timeout: int = 120) -> dict[str, Any]:
@@ -248,11 +256,18 @@ def analyze_video_with_gemini(
         "shelf_life": max(0, min(2, int(r["shelf_life"]))),
     }
     tags = [t for t in parsed.get("tags", []) if t in ALLOWED_TOPICS] or ["ai-news"]
+    dur_s = int(video.get("duration_seconds") or 0)
+    raw_demo = parsed.get("demo_start_time")
+    demo_start: int | None = None
+    if ("Video" in source_basis or "Chapters" in source_basis) and isinstance(raw_demo, int):
+        if 15 <= raw_demo < max(30, dur_s - 15):
+            demo_start = raw_demo
     return {
         "video_id": video["video_id"],
         "source_basis": source_basis,
         "tags": tags[:4],
         "rubric": rubric,
+        "demo_start_time": demo_start,
         "practical_summary": str(parsed["practical_summary"]).strip(),
         "practical_takeaways": [str(x).strip() for x in parsed.get("practical_takeaways", [])[:3] if str(x).strip()],
         "tools_mentioned": [str(x).strip() for x in parsed.get("tools_mentioned", [])[:8] if str(x).strip()],
@@ -349,10 +364,9 @@ def main() -> None:
             )
 
     if target_videos:
-        primary_model = resolve_gemini_model(gemini_key)
-        fallback_models = [primary_model] + [m for m in PREFERRED_FLASH_MODELS if m != primary_model]
+        fallback_models = resolve_gemini_model_chain(gemini_key)
         model_idx = 0
-        print(f"Analyzing {len(target_videos)} video(s) using Gemini model: {fallback_models[model_idx]}")
+        print(f"Analyzing {len(target_videos)} video(s) using Gemini model: {fallback_models[model_idx]} (chain: {', '.join(fallback_models[:4])})")
         for idx, (slug, v) in enumerate(target_videos, 1):
             print(f"  [{idx}/{len(target_videos)}] {v['channel_handle']} — {v['title'][:70]}", flush=True)
             entry = None
@@ -363,7 +377,7 @@ def main() -> None:
                     break
                 except Exception as exc:
                     err_s = str(exc)
-                    if any(k in err_s for k in ("HTTP 429", "HTTP 404", "HTTP 503", "timed out", "TimeoutError")) and model_idx + 1 < len(fallback_models):
+                    if any(k in err_s for k in ("HTTP 400", "HTTP 404", "HTTP 429", "HTTP 503", "timed out", "TimeoutError")) and model_idx + 1 < len(fallback_models):
                         model_idx += 1
                         print(f"    Switching from {cur_model} ({err_s[:45]}) -> {fallback_models[model_idx]}", flush=True)
                         continue
