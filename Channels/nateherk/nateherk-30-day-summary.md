@@ -1,15 +1,30 @@
 # @nateherk (Nate Herk | AI Automation) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
-- **Videos Analyzed:** 24 *(skipped 33 Shorts <= 90s)*
-- **Average Usefulness Score:** 6.83 / 10 | **Must-Watch (8–10):** 8
-- **Top Tags:** `#claude`, `#claude-code`, `#ai-business`, `#model-benchmarks`, `#automation`
+- **Window:** 2026-10-30 to 2026-11-29 (30 days)
+- **Videos Analyzed:** 24 *(skipped 34 Shorts <= 90s)*
+- **Average Usefulness Score:** 6.96 / 10 | **Must-Watch (8–10):** 9
+- **Top Tags:** `#claude`, `#claude-code`, `#ai-business`, `#skills-and-prompts`, `#automation`
+
+---
+
+## [I Tried to Make Claude Go Rogue 100 Times](https://www.youtube.com/watch?v=5Yco9lHkNG8)
+**Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
+**Date:** 2026-11-28 · **Duration:** 8m 41s · **Views:** 12,189 · **Basis:** Gemini Video + Chapters + Description  
+**Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#automation` `#sponsored-tool`
+
+**Practical Summary:** Discover how certain 'lazy' instructions can lead AI to make mistakes, like deleting data. This video provides five simple rules to keep your AI assistant safe and reliable while it works on its own.
+
+**Key Takeaways:**
+- Instead of telling the AI 'don't ask questions,' tell it to keep asking until it is 95% sure it understands your goal to prevent dangerous mistakes (5:52).
+- Use a saved instruction note to strictly forbid the AI from deleting your data or skipping security steps without asking you first (6:39).
+
+**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=5Yco9lHkNG8&t=0s) · [0:24 The 100 Job Test](https://www.youtube.com/watch?v=5Yco9lHkNG8&t=24s) · [2:11 What Claude Did When It Went Rogue](https://www.youtube.com/watch?v=5Yco9lHkNG8&t=131s) · [3:01 The Sentence](https://www.youtube.com/watch?v=5Yco9lHkNG8&t=181s) · [6:12 Five Guardrails](https://www.youtube.com/watch?v=5Yco9lHkNG8&t=372s) · [8:00 What I'd Change](https://www.youtube.com/watch?v=5Yco9lHkNG8&t=480s)
 
 ---
 
 ## [I Grew a Faceless Instagram With Claude (Real Results)](https://www.youtube.com/watch?v=9gZXj1dqp40)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-27 · **Duration:** 13m 42s · **Views:** 26,841 · **Basis:** Chapters + Description  
+**Date:** 2026-11-27 · **Duration:** 13m 42s · **Views:** 47,129 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#automation` `#claude-code` `#creative-media` `#ai-business`
 
 **Practical Summary:** 14-minute end-to-end case study growing a faceless Instagram account from 0 to 3,500 followers in 60 days using Claude Code + Blotato: live run from headline to carousel, account warmup, comment-to-DM automations, weekly self-improving analytics feedback loop, and monetization.
@@ -24,13 +39,13 @@
 
 ## [I Tested 9 Ways to Use Claude Code for Free (3 are worth it)](https://www.youtube.com/watch?v=YHRCFtHD5yo)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 11m 56s · **Views:** 32,143 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 11m 56s · **Views:** 35,228 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#model-benchmarks` `#mcp-and-tools`
 
-**Practical Summary:** 12-minute systematic test of 9 free/low-cost ways to run Claude Code workflows across 5 everyday jobs against paid Claude—concluding the 3 worthwhile options are OpenCode (free harness), DeepSeek inside Claude Code, and local models if you already own the hardware.
+**Practical Summary:** This 12-minute test compares 9 different ways to run AI coding tasks cheaply. It identifies the best free and low-cost alternatives to the standard paid version for everyday jobs.
 
 **Key Takeaways:**
-- Treat Claude Code as a swappable harness: test OpenCode or DeepSeek API routing to slash costs on routine tasks.
+- Think of the AI tool as a customizable setup where you can swap in cheaper app links to save money on routine tasks.
 
 **Key Chapters:** [0:00 Nine Setups, Five Jobs](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=0s) · [0:15 Claude Code Is Just a Harness](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=15s) · [1:19 What I Didn't Test](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=79s) · [1:54 The Test](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=114s) · [2:44 Sponsor: Hostinger](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=164s) · [3:42 The Ones That Struggled](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=222s) · [4:58 The Cheap Models](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=298s) · [5:42 What Paid Claude Got Right](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=342s) · [6:48 A Different Harness: OpenCode](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=408s) · [8:09 Running It on Your Own Computer](https://www.youtube.com/watch?v=YHRCFtHD5yo&t=489s)
 
@@ -38,7 +53,7 @@
 
 ## [Claude Artifacts Just Got a Huge Upgrade](https://www.youtube.com/watch?v=O_-QoxNBDX0)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 10m 31s · **Views:** 118,333 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 10m 31s · **Views:** 122,250 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building` `#ai-business`
 
 **Practical Summary:** 10.5-minute walkthrough of Claude's new installable Artifact Apps for Mac/Windows—how they work, 'pages that do things', what internal SaaS tools they can replace for a team, and lock-in trade-offs to weigh.
@@ -53,7 +68,7 @@
 
 ## [Claude Code Just Silently Released a Cheaper Mode](https://www.youtube.com/watch?v=80fV5H-Wc_4)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 7m 05s · **Views:** 70,617 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 7m 05s · **Views:** 71,757 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#model-benchmarks`
 
 **Practical Summary:** 7-minute focused benchmark of Claude Code's new Code Mode (writing one small script instead of sequential tool calls) across 4 real tasks—showing ~35% fewer input tokens at the cost of slightly slower runtime.
@@ -67,13 +82,13 @@
 
 ## [Jensen is back](https://www.youtube.com/watch?v=RFfaZMSWG6w)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 7m 01s · **Views:** 18,571 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 7m 01s · **Views:** 18,783 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-news` `#claude-code` `#skills-and-prompts`
 
-**Practical Summary:** 7-minute news analysis on NVIDIA rehiring Jensen Huang 11 days after resigning and what it signals for Nvidia, Anthropic, and operators—plus a link to Nate's free open-source `grill-me` Claude Skill on GitHub.
+**Practical Summary:** This news update discusses major leadership changes at NVIDIA and what they mean for the AI industry. It also includes a link to a free tool that helps you test and improve your AI's logic.
 
 **Key Takeaways:**
-- Grab the free `grill-me` Claude Skill from Nate's GitHub repo linked in the description.
+- Download the free 'grill-me' tool from the video description to help improve how your AI handles complex tasks.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=0s) · [0:25 The Wildest 11 Days in Tech](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=25s) · [2:27 What It Means for Nvidia](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=147s) · [3:30 What It Means for AI](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=210s) · [3:55 What It Means for Anthropic and Claude](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=235s) · [4:55 What It Means for You](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=295s) · [6:33 My Two Predictions](https://www.youtube.com/watch?v=RFfaZMSWG6w&t=393s)
 
@@ -81,7 +96,7 @@
 
 ## [I Paid Claude $1, $10, $100, and $1,000 to Build a Video Game](https://www.youtube.com/watch?v=TqsT28sRag8)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 8m 33s · **Views:** 37,931 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 8m 33s · **Views:** 39,257 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#claude-code` `#app-and-web-building`
 
 **Practical Summary:** 8.5-minute spend-ladder experiment giving Claude $1 (Haiku), $10 (Sonnet), $100 (Opus + 3 agents), and $1,000 (Fable + 8 agents) to build the same 3D open-world driving game—showing exactly where diminishing returns hit.
@@ -95,7 +110,7 @@
 
 ## [30 Grok Bot Use Cases That Feel Like Cheating Life](https://www.youtube.com/watch?v=sVrmhD99BJk)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-23 · **Duration:** 13m 54s · **Views:** 65,032 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 13m 54s · **Views:** 69,446 · **Basis:** Chapters + Description  
 **Tags:** `#grok` `#ai-agents` `#automation` `#ai-business`
 
 **Practical Summary:** 14-minute catalog of 30 practical Grok Bot use cases organized across 4 difficulty/autonomy levels—from personal errands (cutting a cable bill, car negotiation, catching 4 years of tax mistakes) to business ops—ending with the top 3 to try first.
@@ -109,7 +124,7 @@
 
 ## [Anthropic Engineer Explains: How to Stop Hitting Claude's Token Limit](https://www.youtube.com/watch?v=0RF9ml43ups)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 12m 09s · **Views:** 87,168 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 12m 09s · **Views:** 93,854 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts`
 
 **Practical Summary:** 12-minute breakdown of an Anthropic Claude Code engineer's explanation for why users burn through token limits—covering the 'Lego problem', why cheaper models can cost more, warm vs. cold caches, the one-session trap, and loading context only when needed.
@@ -124,7 +139,7 @@
 
 ## [Google Is BACK (Gemini 4 Neon Tested)](https://www.youtube.com/watch?v=NLNoZrzXrvU)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 9m 14s · **Views:** 135,625 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 9m 14s · **Views:** 139,761 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#gemini` `#model-benchmarks`
 
 **Practical Summary:** 9-minute structured evaluation of Google's Gemini 4 Neon—reviewing top community builds, where it excels vs. where it breaks, and Nate's direct head-to-head test against Claude Opus 5.5 to answer whether to switch.
@@ -138,7 +153,7 @@
 
 ## [Anthropic's IPO Clearly Explained in 7 Minutes](https://www.youtube.com/watch?v=Xt_pAY0Mg4Q)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 0/2  
-**Date:** 2026-11-21 · **Duration:** 7m 10s · **Views:** 51,225 · **Basis:** Chapters + Description  
+**Date:** 2026-11-21 · **Duration:** 7m 10s · **Views:** 51,490 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-news` `#ai-business`
 
 **Practical Summary:** 7-minute financial breakdown of Anthropic's $1.8T IPO filing ($900B spending commitments vs. $6B debt) and what it implies for Claude subscription pricing and the broader AI market.
@@ -152,7 +167,7 @@
 
 ## [How I’d Become a Forward Deployed Engineer in 2027 (no code)](https://www.youtube.com/watch?v=ypvVi0oITFw)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 13m 55s · **Views:** 64,082 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 13m 55s · **Views:** 65,219 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#skills-and-prompts`
 
 **Practical Summary:** 14-minute 5-step career roadmap for breaking into Forward Deployed Engineer / AI implementation roles without a traditional coding background—covering the build stack, customer discovery skills, building a proof project, and where to apply.
@@ -166,7 +181,7 @@
 
 ## [Instead of Playing GTA 6, Build a Clipping Factory (Full Guide)](https://www.youtube.com/watch?v=aaTqimE1J9w)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 12m 28s · **Views:** 52,836 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 12m 28s · **Views:** 53,628 · **Basis:** Chapters + Description  
 **Tags:** `#grok` `#automation` `#ai-agents` `#creative-media`
 
 **Practical Summary:** 12.5-minute walkthrough of an automated TikTok/Instagram Reels clipping factory powered by Grok Bot ('Kenji') running every 2 hours—covering editing, posting, account warmup/view jail avoidance, feedback learning loops, guardrails, and startup cost.
@@ -180,7 +195,7 @@
 
 ## [How to Put Claude Code on a VPS in 10 Minutes](https://www.youtube.com/watch?v=DMdqpLr2DlQ)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-19 · **Duration:** 10m 37s · **Views:** 38,136 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 10m 37s · **Views:** 38,973 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** 10.5-minute exact step-by-step deployment guide to run Claude Code 24/7 on a Hostinger VPS and control your whole AI OS remotely via a locked-down Telegram bot (installing bun/tmux, reboot persistence, and 400k auto-compact).
@@ -194,7 +209,7 @@
 
 ## [Run AI Agents Locally on the MSI Prestige N16 Flip AI+](https://www.youtube.com/watch?v=cMPisrqH1eQ)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 1/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 1m 59s · **Views:** 23,276 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-19 · **Duration:** 1m 59s · **Views:** 23,440 · **Basis:** Gemini Video + Description  
 **Tags:** `#sponsored-tool` `#ai-agents`
 
 **Practical Summary:** Overview of the MSI Prestige N16 Flip AI+ laptop, detailing its NVIDIA RTX Spark processor and 128GB unified memory for executing AI models and agents entirely offline.
@@ -207,7 +222,7 @@
 
 ## [Claude and GPT Get Nerfed After Launch (They Admitted It)](https://www.youtube.com/watch?v=BqFimJpU1g8)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 10m 06s · **Views:** 42,209 · **Basis:** Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 10m 06s · **Views:** 42,281 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-news` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 10-minute investigation into why Claude and GPT models appear degraded post-launch—reviewing official postmortems, quantization/routing 'four dials', daily benchmark trackers, and how to test whether your workflow actually regressed.
@@ -221,7 +236,7 @@
 
 ## [I Tested Astra 6.2 vs. Fable 5.2. What You Need to Know.](https://www.youtube.com/watch?v=e5b4lgf2jXE)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 29m 39s · **Views:** 133,243 · **Basis:** Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 29m 39s · **Views:** 134,343 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#model-benchmarks` `#claude-code` `#app-and-web-building`
 
 **Practical Summary:** 30-minute comprehensive 12-task shootout between Claude Fable 5.2 (in Claude Code) and GPT-6.2 Astra (in Codex) across web design, slide decks, Canva painting, video editing, 3D summit, trip planning, financial modeling, and browser games—plus final score & costs.
@@ -235,7 +250,7 @@
 
 ## [AI Didn’t Hack the Banks (Here’s What Did)](https://www.youtube.com/watch?v=WkVxf22JLHI)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 0/2  
-**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 42,582 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 42,710 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-news`
 
 **Practical Summary:** 4.5-minute myth-busting breakdown of recent Microsoft, aviation, and Chase outages—separating X rumors from official root causes while noting Claude Mythos's discovery of 10,000+ security flaws and the race to patch legacy systems.
@@ -249,7 +264,7 @@
 
 ## [Anthropic Just Released the New Rules of Claude Code](https://www.youtube.com/watch?v=8Pg6G5h05hk)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 9m 41s · **Views:** 238,989 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 9m 41s · **Views:** 239,728 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** 10-minute distillation of Lydia Hallie's Anthropic talk on how Anthropic scaled from 2,500 to 30,000+ daily code changes—covering Auto mode, deny rules & sandboxes, tests/hooks/CI verification loops, and Claude Code Projects.
@@ -263,7 +278,7 @@
 
 ## [The SIMPLEST Way To Make Money Online With Claude AI in 2026](https://www.youtube.com/watch?v=XSehihyKFqw)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 18m 18s · **Views:** 206,258 · **Basis:** Chapters + Description  
+**Date:** 2026-11-16 · **Duration:** 18m 18s · **Views:** 211,421 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#claude-workspace` `#app-and-web-building`
 
 **Practical Summary:** 18-minute practical 4-step monetization playbook: pick one real paying niche, build a working 15-minute prototype before pitching, avoid the localhost trap by deploying a live demo link, and close your first sale—with free Scrollcraft site skill.
@@ -277,7 +292,7 @@
 
 ## [Everything Alex Hormozi Said About Learning AI for 2027](https://www.youtube.com/watch?v=dlkZr61G6vA)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-11 · **Duration:** 11m 47s · **Views:** 84,927 · **Basis:** Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 11m 47s · **Views:** 85,177 · **Basis:** Chapters + Description  
 **Tags:** `#ai-business` `#ai-agents`
 
 **Practical Summary:** 12-minute synthesis of 200+ Alex Hormozi clips on practical business AI: why he capped AI budgets, his $350,000 over-automation mistake, AI vs. human sales, and what AI still can't replicate (trust and distribution).
@@ -291,7 +306,7 @@
 
 ## [I Studied 10,000 AI Websites… Here’s what I learned](https://www.youtube.com/watch?v=mImbbszCjCI)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 11m 19s · **Views:** 83,749 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 11m 19s · **Views:** 84,173 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#creative-media` `#skills-and-prompts`
 
 **Practical Summary:** 11-minute design teardown of 10,000 AI-generated websites—identifying why most look cheap ('highlighter happy', missing 60-30-10 color balance, weak typography/motion) and sharing 3 concrete rules + the free Scrollcraft Website Design Skill.
@@ -305,7 +320,7 @@
 
 ## [Every AI Business Ranked from Worst to Best](https://www.youtube.com/watch?v=O3g_m2i2IGU)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-05 · **Duration:** 14m 40s · **Views:** 115,230 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 14m 40s · **Views:** 115,700 · **Basis:** Chapters + Description  
 **Tags:** `#ai-business`
 
 **Practical Summary:** 15-minute ranking of 13 AI business models from worst to best—highlighting overhyped traps, best beginner entry offers, 'AI SEO', sticky recurring retainers, and why selling judgment beats selling raw tool setup.
@@ -319,7 +334,7 @@
 
 ## [Every Claude 2.0 Concept Explained for Normal People](https://www.youtube.com/watch?v=tcb5q_6jwvY)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-10-30 · **Duration:** 21m 40s · **Views:** 370,776 · **Basis:** Chapters + Description  
+**Date:** 2026-10-30 · **Duration:** 21m 40s · **Views:** 377,160 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#claude-code` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** 22-minute plain-English map of 25 'Claude 2.0' concepts organized into 5 parts—models ('The Brain'), surfaces ('Where You Use Claude'), outputs ('What Claude Makes'), context/memory ('What Claude Knows'), and autonomy ('Letting Claude Work' + Scheduled Tasks).
@@ -328,19 +343,5 @@
 - Bookmark this as the cleanest single reference map if Anthropic's rapid feature releases (Duet, Projects, Skills, Scheduled Tasks, Docs/Slides) feel overwhelming.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=0s) · [0:34 Part 1: The Brain](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=34s) · [5:46 Part 2: Where You Use Claude](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=346s) · [9:33 Part 3: What Claude Makes](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=573s) · [12:08 Part 4: What Claude Knows](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=728s) · [17:39 Part 5: Letting Claude Work](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=1059s) · [20:22 Bonus: Scheduled Tasks](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=1222s) · [20:58 Where to Start](https://www.youtube.com/watch?v=tcb5q_6jwvY&t=1258s)
-
----
-
-## [I Told Claude to "Make it better" 100 Times (It Went Too Far)](https://www.youtube.com/watch?v=DByAR5Su1Yw)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-10-30 · **Duration:** 13m 51s · **Views:** 930,830 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#model-benchmarks` `#claude-code` `#app-and-web-building`
-
-**Practical Summary:** 14-minute controlled experiment running Claude Code with 'Make it better' 100 times in a row on a bad coffee-shop website using Sonnet 5.5 vs. Opus 5.5—showing Sonnet's surgical edits vs. Opus ballooning to 21,000 lines of feature bloat.
-
-**Key Takeaways:**
-- Never run unbounded 'make it better' loops with Opus; define clear stopping criteria and use Sonnet for incremental UI polish.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=0s) · [0:57 Why I Ran This Experiment](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=57s) · [1:58 Sonnet's 100 Rounds](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=118s) · [5:24 Sonnet's Final Site](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=324s) · [7:35 Opus's 100 Rounds](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=455s) · [10:39 Opus's Final Site](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=639s) · [12:03 Final Stats](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=723s) · [12:33 No Web Search](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=753s) · [13:12 Final Thoughts](https://www.youtube.com/watch?v=DByAR5Su1Yw&t=792s)
 
 ---

@@ -1,0 +1,173 @@
+{
+  "channel_slug": "SkillLeapAI",
+  "videos": [
+    {
+      "video_id": "m787D6i0hbU",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-workspace",
+        "automation",
+        "mcp-and-tools",
+        "creative-media"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 325,
+      "practical_summary": "You can now have Claude create full 3D animated commercials for you without ever having to learn complicated design software. Just give it a website link or a simple idea, and it will handle everything from the script to the final video.",
+      "practical_takeaways": [
+        "To get started, you'll need the Claude desktop app, a paid plan, and the Blender design software installed on your computer (3:25).",
+        "Claude can automatically turn a simple concept into a full 3D video, including the storyboard and final animation (9:37)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Blender",
+        "ElevenLabs",
+        "Futurepedia"
+      ]
+    },
+    {
+      "video_id": "05u-fDAC014",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 41,
+      "practical_summary": "This video walks through how to use Claude's built-in office tools to turn messy text prompts into visual whiteboards, functional spreadsheets with active formulas, presentation slides, and animated data reports.",
+      "practical_takeaways": [
+        "Use Claude Whiteboards to automatically turn unformatted meeting notes into structured project timelines with assigned owners (0:41).",
+        "Convert whiteboards directly into working spreadsheets with custom dropdowns, automated formulas, and slide decks within the same conversation (2:46)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Sheets",
+        "Claude Whiteboards",
+        "Claude Data",
+        "Claude Slides"
+      ]
+    },
+    {
+      "video_id": "B3KSjklvg-I",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "claude-code",
+        "skills-and-prompts",
+        "creative-media"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 37,
+      "practical_summary": "Explore 10 practical projects built using Claude Fable 5.2, ranging from interactive 3D web applications and desktop apps to 3D-printable files. Learn how to structure detailed prompts for complex web artifacts and leverage Claude Code for automated deployment.",
+      "practical_takeaways": [
+        "Build interactive 3D websites and desktop applications by framing detailed structural and visual prompts in Claude Code (1:41).",
+        "Generate 3D-printable STL files and interactive 3D learning courses directly inside Claude artifacts using targeted prompts (8:10)."
+      ],
+      "tools_mentioned": [
+        "Claude Fable 5.2",
+        "Claude Code",
+        "Unreal Engine",
+        "Cloudflare"
+      ]
+    },
+    {
+      "video_id": "9FtoFKfzkv0",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "creative-media",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 51,
+      "practical_summary": "Learn how to use ChatGPT Images 2.6 to generate animated GIFs, maintain character consistency across chats with saved image references, and edit product scenes without altering branding text.",
+      "practical_takeaways": [
+        "Use the @ tag feature in ChatGPT to save custom image references (like mascots or product shots) once and reuse them in new scenes or animated GIFs (3:32).",
+        "Turn static product images into looping video ads or change background environments while locking the original product label and text intact (5:01)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "ChatGPT Images 2.6"
+      ]
+    },
+    {
+      "video_id": "6m9Wihe9sJ8",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "claude-code",
+        "app-and-web-building",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 204,
+      "practical_summary": "Learn how to generate and launch interactive websites without writing code by feeding detailed style prompts into the Claude Code desktop app.",
+      "practical_takeaways": [
+        "Link Claude Code to a local project folder so it can generate, edit, and save your site's complete design files directly onto your computer (04:10).",
+        "Publish your finished site to the web for free by dragging its project folder into Netlify's web hosting platform (13:19)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude",
+        "Netlify",
+        "Unsplash"
+      ]
+    },
+    {
+      "video_id": "ZdXXv-0aPfI",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "ai-agents",
+        "claude-workspace",
+        "automation",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 174,
+      "practical_summary": "Anthropic's Claude Duet introduces proactive AI agents that message you first, running tasks in the background on cloud servers. This guide demonstrates how to set up automated morning briefs, manage project launches, and configure rules for proactive notifications.",
+      "practical_takeaways": [
+        "Organize background AI tasks into dedicated channels and set initial prompt priorities so the assistant can continuously monitor your connected email or calendar without requiring direct prompts (3:47).",
+        "Control notification frequency by prompting the assistant to send urgent items in real time while batching non-urgent task recaps into a single daily summary (11:16)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Duet",
+        "Gmail",
+        "Google Calendar",
+        "Google Drive",
+        "Canva"
+      ]
+    }
+  ]
+}

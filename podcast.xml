@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>First Pour AI — Saturday Morning Recap</title>
+    <link>https://lindbda.github.io/yt-ai-radar/</link>
+    <description>A cozy 4-minute two-host weekend catch-up on the week's most practical AI tutorials, without tech jargon or hype.</description>
+    <language>en-us</language>
+    <atom:link href="https://lindbda.github.io/yt-ai-radar/podcast.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>First Pour AI (Maya &amp; Sam)</itunes:author>
+    <itunes:summary>A cozy 4-minute two-host weekend catch-up on the week's most practical AI tutorials, without tech jargon or hype.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://lindbda.github.io/yt-ai-radar/assets/podcast-cover.jpg" />
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <item>
+      <title>Antigravity Workspace, Claude Budget Hacks, and Simple Weekend Skills</title>
+      <description>Maya and Sam break down the newest AI tutorials, featuring Google Antigravity builds, Claude cost control, and simple everyday skills you can set up over coffee.</description>
+      <itunes:summary>Maya and Sam break down the newest AI tutorials, featuring Google Antigravity builds, Claude cost control, and simple everyday skills you can set up over coffee.</itunes:summary>
+      <link>https://lindbda.github.io/yt-ai-radar/</link>
+      <guid isPermaLink="false">first-pour-ai-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 08:56:49 +0000</pubDate>
+      <enclosure url="https://lindbda.github.io/yt-ai-radar/audio/2026-11-29.mp3" length="2087180" type="audio/mpeg" />
+      <itunes:duration>174</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

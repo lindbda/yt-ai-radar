@@ -1,34 +1,57 @@
-name: Daily Video Sync & Saturday Podcast
+name: Automated Sync, Discovery & Podcast
 
 on:
   schedule:
-    # Twice daily: ~7:30 AM PT (14/15 UTC) and ~2:00 PM PT (21/22 UTC), plus ~5:00 AM PT Saturday podcast
+    # Twice daily: ~7:30 AM PT (14/15 UTC) & ~2:00 PM PT (21/22 UTC)
+    # Tuesday ~6:00 AM PT (13/14 UTC) discovery scan; Saturday ~5:00 AM PT (12/13 UTC) podcast
     - cron: "0 12,13,14,15,21,22 * * *"
   workflow_dispatch:
+    inputs:
+      run_daily:
+        description: "Run video fetch + Gemini scoring"
+        required: false
+        default: "true"
+        type: string
+      run_discover:
+        description: "Run weekly outside-channel discovery"
+        required: false
+        default: "false"
+        type: string
+      run_podcast:
+        description: "Generate Saturday 2-host podcast episode"
+        required: false
+        default: "false"
+        type: string
 
 permissions:
   contents: write
   issues: write
 
 jobs:
-  update-radar:
+  sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Check PT schedule window (7 AM & 2 PM daily; 5 AM Sat podcast)
+      - name: Determine PT schedule window
         id: gate
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "run_daily=true" >> "$GITHUB_OUTPUT"
-            echo "run_podcast=false" >> "$GITHUB_OUTPUT"
+            echo "run_daily=${{ github.event.inputs.run_daily || 'true' }}" >> "$GITHUB_OUTPUT"
+            echo "run_discover=${{ github.event.inputs.run_discover || 'false' }}" >> "$GITHUB_OUTPUT"
+            echo "run_podcast=${{ github.event.inputs.run_podcast || 'false' }}" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           PT_HOUR=$(TZ=America/Los_Angeles date +%H)
-          PT_DOW=$(TZ=America/Los_Angeles date +%u)
+          PT_DOW=$(TZ=America/Los_Angeles date +%u) # 2=Tue, 6=Sat
           echo "America/Los_Angeles hour=$PT_HOUR dow=$PT_DOW"
           if [ "$PT_HOUR" = "07" ] || [ "$PT_HOUR" = "14" ]; then
             echo "run_daily=true" >> "$GITHUB_OUTPUT"
           else
             echo "run_daily=false" >> "$GITHUB_OUTPUT"
+          fi
+          if [ "$PT_DOW" = "2" ] && [ "$PT_HOUR" = "06" ]; then
+            echo "run_discover=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run_discover=false" >> "$GITHUB_OUTPUT"
           fi
           if [ "$PT_DOW" = "6" ] && [ "$PT_HOUR" = "05" ]; then
             echo "run_podcast=true" >> "$GITHUB_OUTPUT"
@@ -37,36 +60,52 @@ jobs:
           fi
 
       - name: Checkout repository
-        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_podcast == 'true'
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_discover == 'true' || steps.gate.outputs.run_podcast == 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python
-        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_podcast == 'true'
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_discover == 'true' || steps.gate.outputs.run_podcast == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Run daily delta fetch, Gemini scoring, and dashboard build
+      - name: Ensure ffmpeg for MP3 podcast encoding
+        if: steps.gate.outputs.run_podcast == 'true'
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Run daily delta fetch & Gemini scoring
         if: steps.gate.outputs.run_daily == 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python daily_update.py --skip-transcripts
 
-      - name: Generate Saturday 2-host podcast recap and rebuild dashboard
+      - name: Run weekly Worth Discovering outside scan
+        if: steps.gate.outputs.run_discover == 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python discover_weekly.py
+
+      - name: Generate Saturday 2-host podcast & RSS feed
         if: steps.gate.outputs.run_podcast == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          python generate_podcast.py --days 7
-          python build_outputs.py
+        run: python generate_podcast.py --days 7
 
-      - name: Commit and push updated dashboard & audio
-        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_podcast == 'true'
+      - name: Rebuild static dashboard & split feed JSON
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_discover == 'true' || steps.gate.outputs.run_podcast == 'true'
+        run: python build_outputs.py
+
+      - name: Commit and push updated outputs
+        if: steps.gate.outputs.run_daily == 'true' || steps.gate.outputs.run_discover == 'true' || steps.gate.outputs.run_podcast == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ Channels/ Summaries/ audio/ index.html channels.json
+          git add data/ Channels/ Summaries/ audio/ assets/ index.html podcast.xml site_config.json channels.json
           if git diff --cached --quiet; then
             echo "No new changes to commit."
           else

@@ -93,9 +93,9 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Controlled creative benchmark comparing Claude Fable 5.2 (~2x cost) vs. Opus 5.5 when driving Higgsfield MCP across 5 tasks: image ads, a UGC video ad, open creative direction, a full website, and a 3D animated story ad.",
+      "practical_summary": "This video compares two powerful AI models to see which one creates better ads, videos, and websites when connected to creative plug-ins. It helps you decide if the more expensive version is actually worth the extra cost for design work.",
       "practical_takeaways": [
-        "See whether Fable 5.2's extra prompt-planning intelligence actually justifies double the cost when connected to MCP creative tools."
+        "Watch to see if the smarter, more expensive AI model justifies its double price tag when using creative direct tool connections."
       ],
       "tools_mentioned": [
         "Claude Fable 5.2",
@@ -197,9 +197,9 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "15-minute practical tutorial with free downloadable Claude Code Animation & Style Skills (on Google Drive) plus copy-paste prompts—walking through 3D animation generation, Gemini API voiceover/music (Lyria) integration, and human-animation limits.",
+      "practical_summary": "Learn how to create 3D animations and add AI-generated voices and music using free downloadable templates. This tutorial provides everything you need to start making professional-looking videos with simple text prompts.",
       "practical_takeaways": [
-        "Download the free Animation Skill + Bonus Style Skill directly from the description and pair with Gemini/Lyria audio at 11:09."
+        "Download the free animation and style templates from the video description and combine them with AI audio tools at 11:09."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -247,9 +247,9 @@
         "demo_proof": 1,
         "shelf_life": 1
       },
-      "practical_summary": "27-minute weekly roundup covering NVIDIA CEO resignation news, Claude Fable 5.2 & Gemini 4 Carbon/Hydrogen model selection rules, Kortex MCP for NotebookLM, Claude Office Suite, Grok Bot 1.0, and Apple Watch AI workflows.",
+      "practical_summary": "Stay updated with the latest AI news, including tips on choosing the right AI model for your needs and a look at the new Claude Office Suite. This weekly roundup covers everything from business tools to AI on your Apple Watch.",
       "practical_takeaways": [
-        "Jump to 6:48 ('Choosing Your AI') and 10:54 ('Claude Office Suite') for practical model routing and workspace tips."
+        "Skip to 6:48 for advice on picking the best AI model and 10:54 for tips on using the Claude Office Suite."
       ],
       "tools_mentioned": [
         "Claude Fable 5.2",
@@ -487,32 +487,6 @@
         "GPT-6.1 Terra",
         "Gemini 4 Carbon",
         "Claude Duet",
-        "Grok Bot"
-      ]
-    },
-    {
-      "video_id": "F3MEjYzc1OY",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-business",
-        "app-and-web-building",
-        "ai-agents",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "16.5-minute end-to-end solo app launch workflow using The X Subscription (Grok for ideation/planning, Grok Imagine for design, Cursor for building, X launch assets, and Grok Bot for feedback automation).",
-      "practical_takeaways": [
-        "Shows a full idea-to-launch loop chaining Grok, Cursor, and Grok Bot in one integrated stack."
-      ],
-      "tools_mentioned": [
-        "Grok",
-        "Grok Imagine",
-        "Cursor",
         "Grok Bot"
       ]
     }

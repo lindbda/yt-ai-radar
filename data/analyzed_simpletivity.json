@@ -1,0 +1,107 @@
+{
+  "channel_slug": "simpletivity",
+  "videos": [
+    {
+      "video_id": "z5cSKYwaD4I",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 70,
+      "practical_summary": "Learn how to create custom 'Skills' in Google Gemini to automate repetitive tasks like summarizing meeting notes or generating specific reports with consistent formatting.",
+      "practical_takeaways": [
+        "Access the 'Customize' menu to create new skills either through a chat-based setup or by manually writing instructions (1:10).",
+        "Trigger your custom skills in any chat by typing the '@' symbol and selecting the skill from the list (6:44)."
+      ],
+      "tools_mentioned": [
+        "Google Gemini"
+      ]
+    },
+    {
+      "video_id": "2ZsgJzOKR9w",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-business",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 57,
+      "practical_summary": "This guide demonstrates how to use AI-powered email features to prioritize client inquiries and automate follow-up reminders so you never lose a potential lead.",
+      "practical_takeaways": [
+        "Use an AI Inbox to automatically filter and group messages that require a response, allowing you to batch-reply to important questions (1:54).",
+        "Set Follow-Up Reminders when sending an email to automatically bring the thread back to your attention if the recipient doesn't reply by your chosen deadline (3:55)."
+      ],
+      "tools_mentioned": [
+        "Neo Mail",
+        "Gmail",
+        "Outlook"
+      ]
+    },
+    {
+      "video_id": "ilGGTkm2Yy8",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "sponsored-tool",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 113,
+      "practical_summary": "Learn how to use Viktor, an AI assistant that lives in Slack or Microsoft Teams, to automate business tasks like tracking client follow-ups and drafting personalized emails.",
+      "practical_takeaways": [
+        "Connect your team's chat app to Google Sheets and Gmail to let the AI identify overdue tasks and draft responses automatically (2:47).",
+        "Review and approve the AI's work directly within the chat interface before it sends emails or updates your records (5:31)."
+      ],
+      "tools_mentioned": [
+        "Viktor",
+        "Slack",
+        "Microsoft Teams",
+        "Google Sheets",
+        "Gmail"
+      ]
+    },
+    {
+      "video_id": "FiF3Lb3virw",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "ai-business",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 91,
+      "practical_summary": "Learn how to modernize an outdated website using an AI-powered builder that generates a professional layout from simple text descriptions.",
+      "practical_takeaways": [
+        "Use a chat-based setup to define your business type, target audience, and desired features like booking forms or newsletters (1:31).",
+        "Refine your site by either clicking directly on elements to change text and images or by asking the AI assistant to update global styles like brand colors (5:35)."
+      ],
+      "tools_mentioned": [
+        "Hostinger AI Builder"
+      ]
+    }
+  ]
+}

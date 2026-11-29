@@ -1,6 +1,6 @@
 # @RoboNuggets (Jay E | RoboNuggets) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-30 to 2026-11-29 (30 days)
 - **Videos Analyzed:** 9 *(skipped 12 Shorts <= 90s)*
 - **Average Usefulness Score:** 8.11 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#claude`, `#claude-code`, `#ai-agents`, `#skills-and-prompts`, `#claude-workspace`
@@ -9,15 +9,14 @@
 
 ## [Build your FIRST AI Agent with Claude (in 5 mins)](https://www.youtube.com/watch?v=7cX9Jqgi7_I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 69,372 · **Basis:** Transcript + Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 5m 47s · **Views:** 78,857 · **Basis:** Transcript + Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#ai-agents` `#skills-and-prompts` `#automation`
 
-**Practical Summary:** Step-by-step non-technical walkthrough for turning Claude Desktop's Code tab into a persistent to-do agent: create a dedicated home folder, pick Opus 5.5 at medium effort with Auto mode, build a CLAUDE.md memory file by voice-interviewing Claude (Ctrl+D), connect task apps or build an installable Artifact to-do app, enable Remote Control from your phone, schedule routine runs, and convert repeated sessions into reusable Skills.
+**Practical Summary:** Turn Claude into your personal assistant that manages your to-do list and runs tasks automatically. You'll learn how to set up a home for your AI on your computer and even control it from your phone.
 
 **Key Takeaways:**
-- Set Claude Code to Opus 5.5 (medium effort) + Auto mode for steady autonomous execution without burning usage limits.
-- Voice-dump your preferences (Ctrl+D) and let Claude interview you to populate your workspace memory file.
-- Install generated Artifacts as standalone desktop apps and save successful workflows as reusable Skill subfolders.
+- Set Claude to 'medium effort' and 'Auto' mode to let it work on its own without hitting usage limits.
+- Use the voice shortcut (Ctrl+D) to tell Claude your preferences so it can build a saved instruction note for your workspace.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=0s) · [0:15 What an AI agent actually is](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=15s) · [0:33 Set up Claude Code](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=33s) · [0:46 Pick the model and the mode](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=46s) · [1:36 Give your agent a memory](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=96s) · [2:25 Make it a to-do list agent](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=145s) · [2:59 Command it from your phone](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=179s) · [3:25 Build your own to-do app](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=205s) · [4:19 Put it on a routine](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=259s) · [4:53 Turn it into a reusable skill](https://www.youtube.com/watch?v=7cX9Jqgi7_I&t=293s)
 
@@ -25,7 +24,7 @@
 
 ## [Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins)](https://www.youtube.com/watch?v=nT_oMAIZ3P4)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 3/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 108,609 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 11m 50s · **Views:** 112,600 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts`
 
 **Practical Summary:** Distills Anthropic's updated Claude Code best practices (from Lydia Hallie's engineering talk) into five operational habits: steering the model, knowing when to auto-approve vs. deny risky actions, verifying outputs systematically, and structuring fresh sessions.
@@ -40,14 +39,14 @@
 
 ## [Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://www.youtube.com/watch?v=IMSYKloMFrE)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 923,369 · **Basis:** Chapters + Description  
+**Date:** 2026-11-23 · **Duration:** 16m 34s · **Views:** 1,007,808 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#skills-and-prompts` `#ai-agents`
 
-**Practical Summary:** Explains why Anthropic's internal engineers shifted from building brittle custom agent harnesses to modular Claude Skills, walking through a 7-level maturity ladder (Level 0 manual skills, Skill Creator, Skillify, screen-recording-to-skill, higher-order skills, borrowed skills, and smarter-model adaptation).
+**Practical Summary:** Discover why experts are moving away from complex, one-off AI setups in favor of simple, reusable 'skills.' This video explains how to turn your repetitive daily tasks into a library of automated actions.
 
 **Key Takeaways:**
-- Invest in portable Skill folders instead of one-off complex agent orchestration.
-- Use Skillify and screen recordings to turn existing repetitive workflows into repeatable Skills.
+- Focus on building a library of portable skill folders rather than complicated, one-time custom bot setups.
+- Use screen recordings of your work to teach the AI how to turn those actions into repeatable skills.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=IMSYKloMFrE&t=0s) · [1:20 Agents vs Skills](https://www.youtube.com/watch?v=IMSYKloMFrE&t=80s) · [4:37 How they changed in a year](https://www.youtube.com/watch?v=IMSYKloMFrE&t=277s) · [5:31 Level 0 - By hand](https://www.youtube.com/watch?v=IMSYKloMFrE&t=331s) · [5:43 Level 1 - Skill Creator](https://www.youtube.com/watch?v=IMSYKloMFrE&t=343s) · [6:38 Free PDF guide: every prompt in this video](https://www.youtube.com/watch?v=IMSYKloMFrE&t=398s) · [6:51 Level 2 - Skillify](https://www.youtube.com/watch?v=IMSYKloMFrE&t=411s) · [9:11 Level 3 - Screen recording](https://www.youtube.com/watch?v=IMSYKloMFrE&t=551s) · [10:21 Level 4 - Beyond steps](https://www.youtube.com/watch?v=IMSYKloMFrE&t=621s) · [12:26 Level 5 - Borrowed skills](https://www.youtube.com/watch?v=IMSYKloMFrE&t=746s)
 
@@ -55,7 +54,7 @@
 
 ## [Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins)](https://www.youtube.com/watch?v=OMfU5iq8Eik)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 877,225 · **Basis:** Chapters + Description  
+**Date:** 2026-11-22 · **Duration:** 15m 24s · **Views:** 897,886 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** Hands-on walkthrough of 7 new Claude workspace capabilities—Meets, Whiteboards, Sheets, Data, Interactive Connectors, Themes, and Advisor—showing practical prompts to run spreadsheets, visual strategy boards, and connected workflows directly inside Claude.
@@ -70,14 +69,14 @@
 
 ## [Anthropic Just Shipped Claude's BIGGEST Harness Change Yet (Code Mode)](https://www.youtube.com/watch?v=Qf0EzOEall8)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 121,391 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 11m 19s · **Views:** 121,932 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#mcp-and-tools` `#model-benchmarks`
 
-**Practical Summary:** Breaks down Claude Code's new 'Code Mode' harness (where the model writes compact code to batch tool calls instead of invoking tools one-by-one), compares it to Cloudflare's Code Mode, shows how to toggle it on, and shares A/B test results alongside Anthropic, Datadog, and Browser Use findings.
+**Practical Summary:** Learn about a new feature that lets Claude work faster and more efficiently by grouping several tasks together. This 'Code Mode' helps the AI handle complex tool connections while saving you money on usage costs.
 
 **Key Takeaways:**
-- Enable Code Mode for multi-step tool chains to cut redundant token overhead.
-- Evaluate trade-offs using on-vs-off benchmarks before making it your default.
+- Turn on Code Mode when you need the AI to use multiple tools in a row to reduce costs and repetitive steps.
+- Check the performance results in the video to see if this faster mode is right for your specific tasks.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=Qf0EzOEall8&t=0s) · [1:18 Where Code Mode came from](https://www.youtube.com/watch?v=Qf0EzOEall8&t=78s) · [1:54 What Code Mode is, explained simply](https://www.youtube.com/watch?v=Qf0EzOEall8&t=114s) · [3:55 Cloudflare's version of Code Mode](https://www.youtube.com/watch?v=Qf0EzOEall8&t=235s) · [5:48 How Claude Code's version is different](https://www.youtube.com/watch?v=Qf0EzOEall8&t=348s) · [6:17 How to turn on Code Mode](https://www.youtube.com/watch?v=Qf0EzOEall8&t=377s) · [7:24 My own test: Code Mode on vs off](https://www.youtube.com/watch?v=Qf0EzOEall8&t=444s) · [7:58 What Anthropic, Datadog and Browser Use found](https://www.youtube.com/watch?v=Qf0EzOEall8&t=478s) · [9:02 Should you use it?](https://www.youtube.com/watch?v=Qf0EzOEall8&t=542s) · [9:45 Where Claude Code is heading](https://www.youtube.com/watch?v=Qf0EzOEall8&t=585s)
 
@@ -85,7 +84,7 @@
 
 ## [The NEW Claude Fable 5.2 - No Hype Tests and 7 Great Use Cases](https://www.youtube.com/watch?v=QCSavlDtZOE)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-12 · **Duration:** 17m 12s · **Views:** 48,929 · **Basis:** Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 17m 12s · **Views:** 49,070 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** No-hype evaluation of Claude Fable 5.2 compared against Opus 5.5 across 7 real business/creative use cases, showing where the heavier Fable 5.2 model justifies its higher cost and where Opus 5.5 remains the smarter daily default.
@@ -100,7 +99,7 @@
 
 ## [Anthropic Just Launched Claude DASHBOARDS (Master it in 14 mins)](https://www.youtube.com/watch?v=9RPUZLJ4v7Q)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-05 · **Duration:** 14m 48s · **Views:** 169,264 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 14m 48s · **Views:** 169,762 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building`
 
 **Practical Summary:** 14-minute practical guide to Claude Dashboards organized around 5 core pillars for turning business files, metrics, and workflows into live interactive dashboards inside Claude.
@@ -115,7 +114,7 @@
 
 ## [The ONLY Grok Bot Tutorial You'll Ever Need (ALL 38 Features Explained Simply)](https://www.youtube.com/watch?v=nIgKOAe3dxs)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-04 · **Duration:** 28m 17s · **Views:** 215,247 · **Basis:** Chapters + Description  
+**Date:** 2026-11-04 · **Duration:** 28m 17s · **Views:** 219,520 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#grok` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Comprehensive 28-minute reference covering 38 practical Grok Bot features—memory import, sub-bot hiring, inbox-first workflows, voice memo replies, reusable skills, event triggers, passive routines, PC/1Password/X/phone-call integrations, Claude Code bridge, and backlog management.
@@ -130,7 +129,7 @@
 
 ## [The NEW Grok Bot is Here (Biggest Updates Explained in 11 mins)](https://www.youtube.com/watch?v=P_hvEpI0twQ)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-10-30 · **Duration:** 11m 44s · **Views:** 367,185 · **Basis:** Chapters + Description  
+**Date:** 2026-10-30 · **Duration:** 11m 44s · **Views:** 367,518 · **Basis:** Chapters + Description  
 **Tags:** `#grok` `#ai-agents` `#ai-news` `#ai-business`
 
 **Practical Summary:** 11-minute breakdown of 10 major Grok Bot updates, pricing/getting-started details, and practical implications for automating business workflows.

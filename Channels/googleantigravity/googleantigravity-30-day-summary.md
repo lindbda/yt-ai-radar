@@ -1,6 +1,6 @@
 # @googleantigravity (Google Antigravity) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
+- **Window:** 2026-10-30 to 2026-11-29 (30 days)
 - **Videos Analyzed:** 6 *(skipped 3 Shorts <= 90s)*
 - **Average Usefulness Score:** 7.5 / 10 | **Must-Watch (8–10):** 3
 - **Top Tags:** `#gemini`, `#antigravity`, `#ai-agents`, `#mcp-and-tools`, `#automation`
@@ -9,20 +9,20 @@
 
 ## [Building a real-time AI language tutor](https://www.youtube.com/watch?v=Li3fV7uA8Ww)
 **Score:** 6/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 3m 03s · **Views:** 67,008 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-18 · **Duration:** 3m 03s · **Views:** 67,420 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#education`
 
-**Practical Summary:** Google engineers demonstrate how they built an offline, on-device AI language tutor (XR Language Teacher) using Google Antigravity, Figma MCP, and Gemma Nano for phone and smart glasses integration.
+**Practical Summary:** Google engineers demonstrate how they built a phone-based AI language tutor that works entirely offline. They use a mix of design tools and direct connections to make the AI work seamlessly with phones and smart glasses.
 
 **Key Takeaways:**
-- Uploading whiteboard system flowcharts directly to agentic environments like Google Antigravity allows models to generate implementation plans and architecture specs (0:55).
-- Connecting design tools via Figma MCP enables AI development agents to directly map UI components into codebase structures for rapid cross-functional prototyping (1:43).
+- You can upload a photo of a whiteboard drawing to the AI setup to have it automatically create a plan for building the system (0:55).
+- Connecting design tools like Figma directly to the AI allows it to turn your visual designs into actual code structures instantly (1:43).
 
 ---
 
 ## [Google Antigravity, Redesigned](https://www.youtube.com/watch?v=jYWQtG8BBSY)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 212,120 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 213,956 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Google Antigravity introduced a redesigned interface optimized for orchestrating multiple AI agents in parallel, featuring enhanced composer controls, live browser monitoring, and side-question threads.
@@ -35,7 +35,7 @@
 
 ## [Bug Triage with Gemini 4 Hydrogen and Gemini 4 Carbon](https://www.youtube.com/watch?v=3tacaSEZM9M)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 1m 51s · **Views:** 30,279 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 1m 51s · **Views:** 30,455 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Demonstrates a dual-agent open-source maintenance workflow using Google Antigravity, where specialized Gemini models automatically triage GitHub issues and execute pull requests.
@@ -48,20 +48,20 @@
 
 ## [Voice mode in Google Antigravity](https://www.youtube.com/watch?v=9Y-bOQkXh-I)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-06 · **Duration:** 3m 11s · **Views:** 24,449 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-06 · **Duration:** 3m 11s · **Views:** 24,557 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#app-and-web-building`
 
-**Practical Summary:** Google Antigravity introduces Voice Mode powered by Gemini Live, enabling developers to prompt code changes, approve terminal execution permissions, and steer development hands-free using voice.
+**Practical Summary:** Google's new voice feature lets you talk to your AI assistant to change code, approve tasks, and guide development hands-free. It makes building software feel as natural as having a conversation.
 
 **Key Takeaways:**
-- Voice Mode lets you choose custom voice profiles, steer UI updates, and approve code execution permissions verbally without typing (1:34).
-- Supports real-time interruptions, multi-language dialogue including Bangla, variable speech playback speed up to 2x, and image/PDF file attachments during active voice sessions (1:58).
+- Use your voice to pick different AI personalities, update your project's look, and give permission for the AI to run tasks without typing (1:34).
+- The system handles interruptions, speaks multiple languages, and even lets you attach images or PDFs while you talk (1:58).
 
 ---
 
 ## [Accelerating cheminformatics with Google Antigravity](https://www.youtube.com/watch?v=afQqqcmLUWw)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-03 · **Duration:** 4m 40s · **Views:** 9,995 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-03 · **Duration:** 4m 40s · **Views:** 10,028 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#skills-and-prompts`
 
 **Practical Summary:** Google DeepMind researchers demonstrate new cheminformatics skills for Google Antigravity that enable AI agents to automate literature mining, matched molecular pair analysis, predictive potency modeling, and de novo drug candidate design.
@@ -74,13 +74,13 @@
 
 ## [New Updates in Google Antigravity | Episode 9](https://www.youtube.com/watch?v=UO2mTQMlB-8)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-02 · **Duration:** 4m 50s · **Views:** 40,740 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-02 · **Duration:** 4m 50s · **Views:** 40,832 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#automation`
 
-**Practical Summary:** Google Antigravity Episode 9 highlights major platform updates powered by Gemini 4 Argon, including direct sub-agent messaging, CLI auto-approval modes, an expanded MCP marketplace, and SDK auto-policy controls.
+**Practical Summary:** This update for Google's AI platform introduces better ways for AI bots to talk to each other and new settings for automatically approving safe tasks. It’s designed to make your automated workflows much smoother and faster.
 
 **Key Takeaways:**
-- Toggle Auto Mode in the Antigravity CLI using shift+tab to automatically approve safe file edits, and run /compact on demand to clear context window bloat (02:35).
-- Configure policy.auto in the Antigravity Python SDK to execute safe read-only operations while intercepting high-risk system commands for human approval (03:10).
+- Use a simple keyboard shortcut in the command tool to automatically approve safe file changes and use a command to clear out old, unneeded chat data (02:35).
+- Set up the app link to automatically handle simple tasks while stopping to ask you for permission on risky system commands (03:10).
 
 ---

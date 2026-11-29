@@ -43,10 +43,10 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "Learn a 5-step workflow to optimize your business for AI search engines like ChatGPT and Claude using the Semrush MCP and Claude. The process covers technical accessibility, brand consistency, and targeting high-intent buyer questions to increase your AI visibility score.",
+      "practical_summary": "Learn how to make your business show up more often when people ask ChatGPT or Claude for recommendations. This 5-step plan uses professional tools to ensure AI models understand and recommend your services correctly.",
       "practical_takeaways": [
-        "Use the Semrush MCP inside Claude to run a site audit specifically for AI crawlers to identify and fix blocking issues like duplicate pages or restricted access (2:25).",
-        "Standardize your business description across all platforms and use Claude to rewrite site meta titles and FAQs to ensure AI models categorize your services accurately (5:33)."
+        "Use the Semrush plug-in inside Claude to check if your website is easy for AI 'crawlers' to read and fix any hidden issues (2:25).",
+        "Update your website's descriptions and frequently asked questions so AI models can accurately categorize and suggest your business (5:33)."
       ],
       "tools_mentioned": [
         "Semrush",
@@ -103,10 +103,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Enable Claude Code's 'Code Mode' to allow the AI to write and execute JavaScript for chaining tool calls, significantly reducing token costs and increasing accuracy for large-scale tasks.",
+      "practical_summary": "Unlock a powerful feature that lets Claude write its own mini-programs to handle complex tasks more accurately. This method helps the AI process large amounts of information while keeping your costs down.",
       "practical_takeaways": [
-        "Activate the experimental feature by running 'CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude' in your terminal (requires version 2.1.323+).",
-        "Press 'Ctrl + O' during an active session to inspect the JavaScript logic Claude is generating to handle complex data filtering or batch operations."
+        "Turn on this experimental feature by typing a specific command into your text window (requires the latest version of the app).",
+        "Press 'Ctrl + O' while the AI is working to see the structured logic it's using to organize and filter your data."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -131,10 +131,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Anthropic's 'Claude Ship' automates the software delivery pipeline using three specialized agents—Code Review, PR Steward, and Claude Approvals—to review, fix, and approve code changes based on team-defined policies.",
+      "practical_summary": "Anthropic's new 'Claude Ship' tool uses specialized AI assistants to automatically check and approve updates to your software projects. It helps teams move faster by handling the routine review work that usually requires a human.",
       "practical_takeaways": [
-        "Trigger the automated workflow using the `/ship` command within the Claude Code CLI to monitor PRs and push fixes for up to 7 days (3:52).",
-        "Define custom approval logic in a `.claude/approvals.yml` file to specify human review requirements (seats) for different file paths, such as requiring zero human reviews for documentation (5:59)."
+        "Use the '/ship' command in your command tool to start the automated review process and track updates for up to a week (3:52).",
+        "Set up specific rules to decide which updates need a human's eyes and which ones the AI can approve on its own (5:59)."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -158,11 +158,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "This video showcases 10+ open-source GitHub repositories that integrate with Claude Code to automate complex video editing tasks like 3D rendering, motion graphics, and automated cutting. Viewers learn how to leverage coding agents to perform professional-grade post-production without manual editing software.",
+      "practical_summary": "Explore over 10 free tools that let Claude handle professional video editing tasks like 3D animation and background removal. You can now use AI to perform high-quality video production without needing to master complex editing software.",
       "practical_takeaways": [
-        "Use 'Blender MCP' to generate 3D assets and 'EffectCraft' for automated motion graphics directly via Claude Code prompts.",
-        "Automate the 'first cut' of raw footage using 'video-use' and perform high-quality background removal with 'BiRefNet'.",
-        "Generate custom, code-based sound effects with 'earshot' and reverse-engineer existing video styles using 'rea-video'."
+        "Use specific plug-ins like 'Blender' for 3D objects and 'EffectCraft' for moving graphics directly through Claude.",
+        "Automate the first draft of your video edits and even generate custom sound effects using simple AI commands."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -218,10 +217,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "7-day real-money experiment using the Viktor AI employee inside Slack—connecting competitor research, Webflow landing page builds, email launches, and Bond MCP outreach—with an honest review of time saved and final revenue.",
+      "practical_summary": "Follow a 7-day experiment where an AI 'employee' inside Slack was tasked with researching competitors and launching a marketing campaign. This real-world test shows exactly how much time and money the AI saved compared to doing it manually.",
       "practical_takeaways": [
-        "See how Slack-native AI agents coordinate Webflow, email, and Bond MCP outbound campaigns end-to-end.",
-        "Review the 9:10 honest review section to weigh agent autonomy vs. manual closing."
+        "See how AI assistants inside Slack can coordinate website building, emails, and sales outreach from start to finish.",
+        "Check the honest review at 9:10 to see where the AI excelled and where it still needed a human touch to close deals."
       ],
       "tools_mentioned": [
         "Viktor",

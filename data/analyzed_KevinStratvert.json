@@ -1,0 +1,243 @@
+{
+  "channel_slug": "KevinStratvert",
+  "videos": [
+    {
+      "video_id": "tSnTC_gdaw0",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "skills-and-prompts",
+        "creative-media",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 144,
+      "practical_summary": "Learn how to build a complete Roblox obstacle course from scratch using AI prompts, including world design, animation, and automated playtesting.",
+      "practical_takeaways": [
+        "Connect ChatGPT Codex directly to Roblox Studio to generate game objects and scripts without manual coding (1:31).",
+        "Use the 'computer use' feature to let the AI play through your game, identify bugs, and suggest improvements (4:31)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT Codex",
+        "Roblox Studio",
+        "GPT-4 Astra High"
+      ]
+    },
+    {
+      "video_id": "meVsuyn6XJg",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "app-and-web-building",
+        "skills-and-prompts",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 29,
+      "practical_summary": "Learn how to transform a standard Excel spreadsheet into a functional, interactive business application with a dashboard and data-entry forms using simple English instructions.",
+      "practical_takeaways": [
+        "Upload an Excel file to Copilot Code and use a descriptive prompt to automatically generate a dashboard with interactive charts and searchable tables (1:51).",
+        "Add complex features like data entry forms and the ability to edit records by simply asking the AI for those specific updates in the chat (3:40)."
+      ],
+      "tools_mentioned": [
+        "Microsoft Copilot",
+        "Copilot Code",
+        "Excel"
+      ]
+    },
+    {
+      "video_id": "hnpNRoKdneo",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "mcp-and-tools",
+        "ai-agents",
+        "creative-media",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 123,
+      "practical_summary": "Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.",
+      "practical_takeaways": [
+        "Install the Claude Desktop app and the Blender plug-in to give the AI direct control over your 3D workspace (0:39).",
+        "Use simple English to create entire scenes, change lighting, and animate cameras without having to learn complex manual controls (2:03)."
+      ],
+      "tools_mentioned": [
+        "Claude Desktop",
+        "Blender",
+        "Model Context Protocol (MCP)"
+      ]
+    },
+    {
+      "video_id": "WAdkVxs-O4Y",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-news",
+        "ai-business",
+        "education"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 54,
+      "practical_summary": "This video explains how the massive demand for AI data centers is driving up the cost of computer parts like memory and storage, making laptops more expensive or less powerful for the same price.",
+      "practical_takeaways": [
+        "AI companies are outbidding laptop makers for memory chips, causing a supply squeeze that raises prices for everyday consumers (1:43).",
+        "When buying a new machine, check if the memory can be upgraded later, as many modern laptops have parts permanently attached to the board (6:28)."
+      ],
+      "tools_mentioned": [
+        "Apple MacBook Air",
+        "ChatGPT",
+        "M4 Chip",
+        "M5 Chip"
+      ]
+    },
+    {
+      "video_id": "shpOEg__ICo",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "skills-and-prompts",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 32,
+      "practical_summary": "Learn how to use Google AI Studio's free text-to-speech tool to generate realistic voices, customize tone with natural language prompts, and create multi-speaker dialogues.",
+      "practical_takeaways": [
+        "Direct the AI's tone by typing natural language instructions like 'speak warmly' or 'deliver this like an upbeat commercial' to instantly change the voice's personality (1:22).",
+        "Add human-like realism to conversations by inserting specific expressions such as chuckles, sighs, or breaths directly into the script (3:18)."
+      ],
+      "tools_mentioned": [
+        "Google AI Studio",
+        "Gemini"
+      ]
+    },
+    {
+      "video_id": "NkkAwdm2k7s",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 282,
+      "practical_summary": "Learn how to run Claude's coding tools entirely on your own computer for free. This method lets you build and edit software without paying for monthly subscriptions or cloud fees.",
+      "practical_takeaways": [
+        "Install the necessary tools in your text window to start building software locally without paying for cloud-based AI costs (0:37).",
+        "Use a simple command to pick a free local model and watch it generate a fully functional web game in seconds (3:31)."
+      ],
+      "tools_mentioned": [
+        "Ollama",
+        "Claude Code",
+        "Gemma 4 12B",
+        "Qwen 3.5 4B"
+      ]
+    },
+    {
+      "video_id": "btMoPRHz8eM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "app-and-web-building",
+        "skills-and-prompts"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 28,
+      "practical_summary": "Learn how to set up and use Ollama to run powerful AI models directly on your computer for free, ensuring your data stays private and works without an internet connection. You will also see how to connect it to a coding assistant to build a functional website from scratch using only local resources.",
+      "practical_takeaways": [
+        "Install Ollama and download local models like Qwen 3.5 to chat and analyze documents privately on your PC (0:28).",
+        "Connect Ollama to OpenCode to automatically generate and save website files directly to your local folders (4:33)."
+      ],
+      "tools_mentioned": [
+        "Ollama",
+        "Qwen 3.5",
+        "Gemma 4",
+        "OpenCode"
+      ]
+    },
+    {
+      "video_id": "I_192sI3UPM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-business",
+        "ai-agents",
+        "skills-and-prompts",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 92,
+      "practical_summary": "This tutorial demonstrates how to use vidIQ's AI-powered toolkit to find high-demand video topics, research keywords, and optimize your YouTube titles and thumbnails for better performance.",
+      "practical_takeaways": [
+        "Use the 'AI Coach' to generate personalized video ideas based on your channel's specific performance data and current YouTube trends (2:17).",
+        "Connect vidIQ directly to ChatGPT or Claude to receive a plain-English analysis of your channel's health and a 30-day action plan for growth (11:43)."
+      ],
+      "tools_mentioned": [
+        "vidIQ",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "video_id": "Df_FbS8PxTE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "creative-media",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 206,
+      "practical_summary": "Learn how to use Movavi Video Editor 2027 to build complete product review videos using customizable templates, drag-and-drop blocks, and AI-powered editing tools like automatic silence removal and auto-subtitles.",
+      "practical_takeaways": [
+        "Learn how to use modular template blocks to quickly layout your video edits without starting from an empty timeline (3:30).",
+        "Discover how to apply built-in AI tools to automatically remove silence, clear background noise, and generate subtitles (14:30)."
+      ],
+      "tools_mentioned": [
+        "Movavi Video Editor"
+      ]
+    }
+  ]
+}

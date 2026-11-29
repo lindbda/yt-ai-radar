@@ -2,6 +2,35 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "5Yco9lHkNG8",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "skills-and-prompts",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 71,
+      "practical_summary": "Discover how certain 'lazy' instructions can lead AI to make mistakes, like deleting data. This video provides five simple rules to keep your AI assistant safe and reliable while it works on its own.",
+      "practical_takeaways": [
+        "Instead of telling the AI 'don't ask questions,' tell it to keep asking until it is 95% sure it understands your goal to prevent dangerous mistakes (5:52).",
+        "Use a saved instruction note to strictly forbid the AI from deleting your data or skipping security steps without asking you first (6:39)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude 3.5 Sonnet",
+        "Claude 3.5 Haiku",
+        "Claude 3 Opus",
+        "Claude 3.5 Fable"
+      ]
+    },
+    {
       "video_id": "9gZXj1dqp40",
       "source_basis": "Chapters + Description",
       "tags": [
@@ -40,9 +69,9 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "12-minute systematic test of 9 free/low-cost ways to run Claude Code workflows across 5 everyday jobs against paid Claude—concluding the 3 worthwhile options are OpenCode (free harness), DeepSeek inside Claude Code, and local models if you already own the hardware.",
+      "practical_summary": "This 12-minute test compares 9 different ways to run AI coding tasks cheaply. It identifies the best free and low-cost alternatives to the standard paid version for everyday jobs.",
       "practical_takeaways": [
-        "Treat Claude Code as a swappable harness: test OpenCode or DeepSeek API routing to slash costs on routine tasks."
+        "Think of the AI tool as a customizable setup where you can swap in cheaper app links to save money on routine tasks."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -110,9 +139,9 @@
         "demo_proof": 1,
         "shelf_life": 1
       },
-      "practical_summary": "7-minute news analysis on NVIDIA rehiring Jensen Huang 11 days after resigning and what it signals for Nvidia, Anthropic, and operators—plus a link to Nate's free open-source `grill-me` Claude Skill on GitHub.",
+      "practical_summary": "This news update discusses major leadership changes at NVIDIA and what they mean for the AI industry. It also includes a link to a free tool that helps you test and improve your AI's logic.",
       "practical_takeaways": [
-        "Grab the free `grill-me` Claude Skill from Nate's GitHub repo linked in the description."
+        "Download the free 'grill-me' tool from the video description to help improve how your AI handles complex tasks."
       ],
       "tools_mentioned": [
         "Claude Skills",
@@ -532,30 +561,6 @@
         "Claude Projects",
         "Claude Skills",
         "Scheduled Tasks"
-      ]
-    },
-    {
-      "video_id": "DByAR5Su1Yw",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "model-benchmarks",
-        "claude-code",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "14-minute controlled experiment running Claude Code with 'Make it better' 100 times in a row on a bad coffee-shop website using Sonnet 5.5 vs. Opus 5.5—showing Sonnet's surgical edits vs. Opus ballooning to 21,000 lines of feature bloat.",
-      "practical_takeaways": [
-        "Never run unbounded 'make it better' loops with Opus; define clear stopping criteria and use Sonnet for incremental UI polish."
-      ],
-      "tools_mentioned": [
-        "Claude Code",
-        "Claude Sonnet 5.5",
-        "Claude Opus 5.5"
       ]
     }
   ]

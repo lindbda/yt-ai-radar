@@ -16,10 +16,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Google engineers demonstrate how they built an offline, on-device AI language tutor (XR Language Teacher) using Google Antigravity, Figma MCP, and Gemma Nano for phone and smart glasses integration.",
+      "practical_summary": "Google engineers demonstrate how they built a phone-based AI language tutor that works entirely offline. They use a mix of design tools and direct connections to make the AI work seamlessly with phones and smart glasses.",
       "practical_takeaways": [
-        "Uploading whiteboard system flowcharts directly to agentic environments like Google Antigravity allows models to generate implementation plans and architecture specs (0:55).",
-        "Connecting design tools via Figma MCP enables AI development agents to directly map UI components into codebase structures for rapid cross-functional prototyping (1:43)."
+        "You can upload a photo of a whiteboard drawing to the AI setup to have it automatically create a plan for building the system (0:55).",
+        "Connecting design tools like Figma directly to the AI allows it to turn your visual designs into actual code structures instantly (1:43)."
       ],
       "tools_mentioned": [
         "Google Antigravity",
@@ -96,10 +96,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Google Antigravity introduces Voice Mode powered by Gemini Live, enabling developers to prompt code changes, approve terminal execution permissions, and steer development hands-free using voice.",
+      "practical_summary": "Google's new voice feature lets you talk to your AI assistant to change code, approve tasks, and guide development hands-free. It makes building software feel as natural as having a conversation.",
       "practical_takeaways": [
-        "Voice Mode lets you choose custom voice profiles, steer UI updates, and approve code execution permissions verbally without typing (1:34).",
-        "Supports real-time interruptions, multi-language dialogue including Bangla, variable speech playback speed up to 2x, and image/PDF file attachments during active voice sessions (1:58)."
+        "Use your voice to pick different AI personalities, update your project's look, and give permission for the AI to run tasks without typing (1:34).",
+        "The system handles interruptions, speaks multiple languages, and even lets you attach images or PDFs while you talk (1:58)."
       ],
       "tools_mentioned": [
         "Google Antigravity",
@@ -151,10 +151,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Google Antigravity Episode 9 highlights major platform updates powered by Gemini 4 Argon, including direct sub-agent messaging, CLI auto-approval modes, an expanded MCP marketplace, and SDK auto-policy controls.",
+      "practical_summary": "This update for Google's AI platform introduces better ways for AI bots to talk to each other and new settings for automatically approving safe tasks. It’s designed to make your automated workflows much smoother and faster.",
       "practical_takeaways": [
-        "Toggle Auto Mode in the Antigravity CLI using shift+tab to automatically approve safe file edits, and run /compact on demand to clear context window bloat (02:35).",
-        "Configure policy.auto in the Antigravity Python SDK to execute safe read-only operations while intercepting high-risk system commands for human approval (03:10)."
+        "Use a simple keyboard shortcut in the command tool to automatically approve safe file changes and use a command to clear out old, unneeded chat data (02:35).",
+        "Set up the app link to automatically handle simple tasks while stopping to ask you for permission on risky system commands (03:10)."
       ],
       "tools_mentioned": [
         "Google Antigravity",

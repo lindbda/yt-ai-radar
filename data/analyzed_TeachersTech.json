@@ -1,0 +1,196 @@
+{
+  "channel_slug": "TeachersTech",
+  "videos": [
+    {
+      "video_id": "HsbJ5vjVdf4",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "app-and-web-building",
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 22,
+      "practical_summary": "Learn how to use a virtual private server and Claude Code to build, secure, and publish a web application online from simple text prompts.",
+      "practical_takeaways": [
+        "Set up a virtual private server and free custom domain using Hostinger (0:53)",
+        "Build a working database-backed order form application using a single plain English prompt (5:90)",
+        "Configure a web server and security firewall to take the app live with HTTPS (7:90)"
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Hostinger",
+        "Node.js",
+        "SQLite",
+        "Caddy"
+      ]
+    },
+    {
+      "video_id": "uYwE5e8LiN8",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 47,
+      "practical_summary": "Learn how to use all six Claude artifact types—documents, slide decks, designs, spreadsheets, dashboards, and whiteboards—to build, edit, and export real working projects alongside your chat.",
+      "practical_takeaways": [
+        "Use Claude Docs to generate text documents and launch plans directly inside a dedicated side-panel editor (2:22)",
+        "Convert a text document into a fully designed slide deck using Claude Slides and export it directly to PowerPoint or Google Slides (4:25)",
+        "Create visual marketing flyers using Claude Design and export as PNG or PDF files (7:26)"
+      ],
+      "tools_mentioned": [
+        "Claude AI"
+      ]
+    },
+    {
+      "video_id": "fMJPfCa8Uns",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "app-and-web-building",
+        "education"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 23,
+      "practical_summary": "Learn how to use Gemini Notebook's new feature to turn your documents, web links, or spreadsheets into interactive websites and dashboards using a single prompt.",
+      "practical_takeaways": [
+        "Type 'make me a site' in the Gemini Notebook chat box followed by a specific description of your desired sections, interactive sliders, and quizzes (1:43).",
+        "Access your generated website from the Studio panel on the right, open it in a new tab to test features, and share it with a link (3:00)."
+      ],
+      "tools_mentioned": [
+        "Gemini Notebook",
+        "NotebookLM",
+        "Google Sheets"
+      ]
+    },
+    {
+      "video_id": "rRD8ygiTXQQ",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 98,
+      "practical_summary": "This video tests Adobe Scan and Adobe Acrobat Pro for turning physical paper documents, contracts, and receipts into searchable PDFs and editable Microsoft Word files.",
+      "practical_takeaways": [
+        "(1:38) Use the free Adobe Scan mobile app to automatically detect edges and turn phone camera captures into multi-page PDFs.",
+        "(4:33) Use Adobe Acrobat Pro to automatically run text recognition (OCR) on scanned documents and export them to editable Word files while preserving formatting and tables."
+      ],
+      "tools_mentioned": [
+        "Adobe Scan",
+        "Adobe Acrobat Pro",
+        "Adobe Acrobat Studio",
+        "Microsoft Word"
+      ]
+    },
+    {
+      "video_id": "p_8qG98AtgY",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-workspace",
+        "ai-agents",
+        "automation",
+        "mcp-and-tools"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 217,
+      "practical_summary": "Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.",
+      "practical_takeaways": [
+        "Create a folder on your computer and a saved instruction note called CLAUDE.md to tell your AI assistant exactly what its rules and limits are (4:13).",
+        "Use 'Plan mode' to describe your goal, then save that routine as a skill you can trigger with a simple command like '/brew-it' (5:08)."
+      ],
+      "tools_mentioned": [
+        "Claude Code",
+        "Claude Desktop App",
+        "Gmail"
+      ]
+    },
+    {
+      "video_id": "ntVTAaHL5KM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "app-and-web-building"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 23,
+      "practical_summary": "This video provides a complete step-by-step walkthrough of the latest Google Gemini features including Notebooks, Skills, Tasks, and Scheduled Actions using a continuous small-business coffee roaster example.",
+      "practical_takeaways": [
+        "Learn how to use the new Gemini layout and switch between models like Flash, Pro, and Argon (0:22).",
+        "Discover how to create and edit images, generate short videos, and build formatted PDFs and slide decks directly inside chat (4:48).",
+        "Set up reusable custom instructions called 'Skills' and automate multi-step jobs across your Google apps using Task mode and Scheduled actions (12:26)."
+      ],
+      "tools_mentioned": [
+        "Google Gemini",
+        "Google Docs",
+        "Google Sheets",
+        "Gmail",
+        "Google Calendar",
+        "Google Drive"
+      ]
+    },
+    {
+      "video_id": "2_0rEfzXRSM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "automation",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 1
+      },
+      "demo_start_time": 207,
+      "practical_summary": "This video compares different eSignature plans in Adobe Acrobat by testing them against three common business contract scenarios. Viewers learn how to send, track, edit PDFs, and use AI to review contracts in a single app.",
+      "practical_takeaways": [
+        "Adobe Acrobat Standard ($14.99/mo) handles basic e-signatures, PDF editing, and tracking for freelancers (0:42).",
+        "Adobe Acrobat Studio ($24.99/mo) includes AI Assistant to summarize contract terms and compare agreements before signing (4:48)."
+      ],
+      "tools_mentioned": [
+        "Adobe Acrobat",
+        "Adobe Acrobat Standard",
+        "Adobe Acrobat Pro",
+        "Adobe Acrobat Studio",
+        "Adobe Acrobat Reader"
+      ]
+    }
+  ]
+}

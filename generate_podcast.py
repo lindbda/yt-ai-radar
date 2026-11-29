@@ -1,19 +1,20 @@
-"""Generate the weekly two-host Saturday audio recap via Free-tier Gemini + TTS."""
+"""Generate weekly two-host Saturday audio recap, dated MP3 archive, and Spotify/Apple podcast.xml."""
 
 from __future__ import annotations
 
 import argparse
 import base64
 import datetime as dt
+import email.utils
 import json
 import os
 import pathlib
 import shutil
 import subprocess
-import urllib.error
 import urllib.parse
 import urllib.request
 import wave
+import xml.etree.ElementTree as ET
 from typing import Any
 
 import daily_update
@@ -42,7 +43,25 @@ PHONETIC_NAMES = {
     "@EricCurts": "Eric Curts",
     "@aiexplained-official": "A. I. Explained",
     "@googleantigravity": "Google Antigravity",
+    "@simpletivity": "Scott Freeson at Simpletivity",
+    "@KevinStratvert": "Kevin Stratvert",
+    "@TeachersTech": "Jamie at Teachers Tech",
+    "@SkillLeapAI": "Skill Leap A. I.",
 }
+
+
+def load_site_config() -> dict[str, Any]:
+    cfg_path = BASE_DIR / "site_config.json"
+    if cfg_path.exists():
+        return json.loads(cfg_path.read_text(encoding="utf-8"))
+    return {
+        "brand_name": "First Pour AI",
+        "site_url": "https://lindbda.github.io/yt-ai-radar/",
+        "podcast_title": "First Pour AI — Saturday Morning Recap",
+        "podcast_description": "A cozy 4-minute weekend catch-up on practical AI tutorials, without tech jargon or hype.",
+        "podcast_author": "First Pour AI (Maya & Sam)",
+        "podcast_hosts": ["Maya", "Sam"],
+    }
 
 
 def pick_weekly_top_videos(days: int = 7, limit: int = 7) -> list[dict[str, Any]]:
@@ -57,11 +76,10 @@ def pick_weekly_top_videos(days: int = 7, limit: int = 7) -> list[dict[str, Any]
                 pub = pub.replace(tzinfo=dt.timezone.utc)
         except Exception:
             continue
-        if pub >= cutoff and v["score"] >= 8:
+        if pub >= cutoff and v["score"] >= 8 and "sponsored-tool" not in v.get("tags", []):
             recent.append(v)
 
     recent.sort(key=lambda x: (x["score"], x.get("published_at", "")), reverse=True)
-    # Keep variety across creators (max 2 per creator)
     chosen: list[dict[str, Any]] = []
     per_creator: dict[str, int] = {}
     for v in recent:
@@ -75,7 +93,9 @@ def pick_weekly_top_videos(days: int = 7, limit: int = 7) -> list[dict[str, Any]
     return chosen
 
 
-def generate_two_host_script(videos: list[dict[str, Any]], api_key: str, opening: bool) -> dict[str, Any]:
+def generate_two_host_script(
+    videos: list[dict[str, Any]], api_key: str, brand_name: str, opening: bool
+) -> dict[str, Any]:
     bullets = []
     for v in videos:
         spoken_name = PHONETIC_NAMES.get(v["channel_handle"], v["channel_handle"].lstrip("@"))
@@ -86,11 +106,11 @@ def generate_two_host_script(videos: list[dict[str, Any]], api_key: str, opening
         )
 
     opener_note = (
-        "This is the VERY FIRST premiere Saturday episode, so spend the first ~25 seconds warmly welcoming listeners, "
-        "explaining why this site & weekend briefing exist (watching new AI YouTube tutorials so regular people don't waste time on hype), "
-        "and inviting them to click any card or chapter below to watch the demos themselves."
+        f"This is the VERY FIRST premiere episode of '{brand_name}', so spend the first ~25 seconds warmly welcoming listeners over Saturday coffee, "
+        f"explaining why '{brand_name}' exists (watching new AI YouTube tutorials so regular people don't waste time on hype), "
+        "and inviting them to click any guide or chapter on the page to watch the demos themselves."
         if opening
-        else "Open warmly for a Saturday morning coffee catch-up and connect this week's themes right away."
+        else f"Open warmly for '{brand_name}' over Saturday morning coffee and connect this week's themes right away."
     )
 
     prompt = f"""Write a natural, engaging two-host podcast episode script (~550–680 words total, roughly 3.5–4.5 minutes spoken) between Maya (warm, sharp, curious host) and Sam (grounded, slightly skeptical everyday-person co-host who loves practical shortcuts).
@@ -98,16 +118,17 @@ def generate_two_host_script(videos: list[dict[str, Any]], api_key: str, opening
 {opener_note}
 
 Rules:
-- Alternate strictly as `Maya: ...` and `Sam: ...` lines with short conversational turns (1–3 sentences per turn), natural back-and-forth reactions, and zero robotic bullet-reading.
-- Spell any tricky creator names phonetically exactly as provided in parentheses (e.g., "Ben A. I.", "Nick Saray-ev", "Jeff Soo") so text-to-speech pronounces them cleanly.
+- Mention the show name "{brand_name}" naturally once at the start and once at sign-off.
+- Alternate strictly as `Maya: ...` and `Sam: ...` lines with short conversational turns (1–3 sentences per turn), natural reactions, and zero robotic bullet-reading.
+- Spell any tricky creator names phonetically as provided in parentheses (e.g., "Ben A. I.", "Nick Saray-ev", "Jeff Soo") so text-to-speech pronounces them cleanly.
 - Explain every AI concept in plain everyday English (no unexplained acronyms like MCP or CLI).
-- Group connected ideas naturally, cover the standout guides below, and end with one quick "try this over the weekend" takeaway.
+- End with one quick "try this over the weekend" takeaway.
 
 This week's Top Picks to weave naturally into the conversation:
 {chr(10).join(bullets)}
 
 Return valid JSON matching the schema with:
-- episode_title: concise warm episode headline (e.g. "Saturday Cut: Simple AI Habits That Actually Save Time")
+- episode_title: warm, concise episode headline (no cringey hype)
 - episode_summary: 1 plain-English sentence summarizing what this episode covers
 - script_lines: array of strings, each starting with "Maya: " or "Sam: "
 """
@@ -179,6 +200,59 @@ def synthesize_two_host_audio(script_lines: list[str], api_key: str) -> bytes:
     raise RuntimeError(f"All TTS models failed: {last_err}")
 
 
+def write_podcast_rss(history: list[dict[str, Any]], cfg: dict[str, Any]) -> None:
+    """Write Spotify / Apple Podcasts compliant RSS 2.0 + iTunes podcast.xml."""
+    ET.register_namespace("itunes", "http://www.itunes.com/dtds/podcast-1.0.dtd")
+    ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
+    ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
+    ATOM = "{http://www.w3.org/2005/Atom}"
+
+    site_url = cfg["site_url"].rstrip("/") + "/"
+    rss_url = site_url + "podcast.xml"
+    cover_url = site_url + "assets/podcast-cover.jpg"
+
+    rss = ET.Element("rss", {"version": "2.0"})
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = cfg["podcast_title"]
+    ET.SubElement(channel, "link").text = site_url
+    ET.SubElement(channel, "description").text = cfg["podcast_description"]
+    ET.SubElement(channel, "language").text = "en-us"
+    ET.SubElement(channel, f"{ATOM}link", {"href": rss_url, "rel": "self", "type": "application/rss+xml"})
+    ET.SubElement(channel, f"{ITUNES}author").text = cfg["podcast_author"]
+    ET.SubElement(channel, f"{ITUNES}summary").text = cfg["podcast_description"]
+    ET.SubElement(channel, f"{ITUNES}explicit").text = "false"
+    ET.SubElement(channel, f"{ITUNES}type").text = "episodic"
+    ET.SubElement(channel, f"{ITUNES}image", {"href": cover_url})
+    cat = ET.SubElement(channel, f"{ITUNES}category", {"text": "Technology"})
+    ET.SubElement(cat, f"{ITUNES}category", {"text": "Tech News"})
+
+    for ep in history:
+        item = ET.SubElement(channel, "item")
+        ep_url = site_url + ep["audio_path"].lstrip("/")
+        ET.SubElement(item, "title").text = ep["episode_title"]
+        ET.SubElement(item, "description").text = ep["episode_summary"]
+        ET.SubElement(item, f"{ITUNES}summary").text = ep["episode_summary"]
+        ET.SubElement(item, "link").text = site_url
+        ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = ep["guid"]
+        try:
+            pub_dt = dt.datetime.fromisoformat(ep["published_at"].replace("Z", "+00:00"))
+        except Exception:
+            pub_dt = dt.datetime.now(dt.timezone.utc)
+        ET.SubElement(item, "pubDate").text = email.utils.format_datetime(pub_dt)
+        mime = "audio/mpeg" if ep["audio_path"].endswith(".mp3") else "audio/wav"
+        ET.SubElement(
+            item,
+            "enclosure",
+            {"url": ep_url, "length": str(ep.get("audio_bytes", 0)), "type": mime},
+        )
+        ET.SubElement(item, f"{ITUNES}duration").text = str(ep.get("duration_seconds", 0))
+        ET.SubElement(item, f"{ITUNES}explicit").text = "false"
+
+    tree = ET.ElementTree(rss)
+    ET.indent(tree, space="  ")
+    tree.write(BASE_DIR / "podcast.xml", encoding="utf-8", xml_declaration=True)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--days", type=int, default=7)
@@ -190,21 +264,26 @@ def main() -> None:
     if not api_key:
         raise SystemExit("GEMINI_API_KEY is missing.")
 
+    cfg = load_site_config()
     videos = pick_weekly_top_videos(days=args.days, limit=7)
     if not videos:
         print("No high-signal videos found in window; skipping podcast build.")
         return
 
-    print(f"Drafting 2-host Saturday podcast script from {len(videos)} Top Picks...")
-    ep = generate_two_host_script(videos, api_key, opening=args.opening)
+    print(f"Drafting 2-host podcast script for {cfg['brand_name']} from {len(videos)} Top Picks...")
+    ep = generate_two_host_script(videos, api_key, brand_name=cfg["brand_name"], opening=args.opening)
     print(f"Episode title: {ep['episode_title']} ({len(ep['script_lines'])} turns)")
 
     pcm_bytes = synthesize_two_host_audio(ep["script_lines"], api_key)
     duration_sec = round(len(pcm_bytes) / (24000 * 2))
 
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    wav_path = AUDIO_DIR / "weekly-recap.wav"
-    mp3_path = AUDIO_DIR / "weekly-recap.mp3"
+    # Remove old un-dated weekly-recap.mp3 if present so audio/ stays tidy
+    (AUDIO_DIR / "weekly-recap.mp3").unlink(missing_ok=True)
+
+    date_slug = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    wav_path = AUDIO_DIR / f"{date_slug}.wav"
+    mp3_path = AUDIO_DIR / f"{date_slug}.mp3"
 
     with wave.open(str(wav_path), "wb") as wf:
         wf.setnchannels(1)
@@ -212,7 +291,7 @@ def main() -> None:
         wf.setframerate(24000)
         wf.writeframes(pcm_bytes)
 
-    audio_rel = "audio/weekly-recap.wav"
+    final_path = wav_path
     ffmpeg_bin = shutil.which("ffmpeg")
     if ffmpeg_bin:
         res = subprocess.run(
@@ -222,20 +301,41 @@ def main() -> None:
         )
         if res.returncode == 0 and mp3_path.exists():
             wav_path.unlink(missing_ok=True)
-            audio_rel = "audio/weekly-recap.mp3"
+            final_path = mp3_path
+
+    audio_rel = f"audio/{final_path.name}"
+    audio_bytes = final_path.stat().st_size
 
     meta = {
+        "guid": f"{cfg['brand_name'].lower().replace(' ', '-')}-{date_slug}",
         "episode_title": ep["episode_title"],
         "episode_summary": ep["episode_summary"],
         "published_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "date_label": date_slug,
         "duration_seconds": duration_sec,
         "audio_path": audio_rel,
-        "hosts": ["Maya", "Sam"],
+        "audio_bytes": audio_bytes,
+        "hosts": cfg.get("podcast_hosts", ["Maya", "Sam"]),
         "featured_video_ids": [v["video_id"] for v in videos],
         "script_lines": ep["script_lines"],
     }
+
+    hist_path = DATA_DIR / "podcast_history.json"
+    history: list[dict[str, Any]] = []
+    if hist_path.exists():
+        history = json.loads(hist_path.read_text(encoding="utf-8"))
+    history = [meta] + [h for h in history if h.get("date_label") != date_slug]
+    # Keep latest 8 episodes and clean older files
+    kept, removed = history[:8], history[8:]
+    for old in removed:
+        old_file = BASE_DIR / old.get("audio_path", "")
+        if old_file.exists():
+            old_file.unlink(missing_ok=True)
+
+    hist_path.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (DATA_DIR / "podcast.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Saved podcast episode -> {audio_rel} ({duration_sec}s)")
+    write_podcast_rss(kept, cfg)
+    print(f"Saved podcast episode -> {audio_rel} ({duration_sec}s, {audio_bytes} bytes) + podcast.xml")
 
 
 if __name__ == "__main__":

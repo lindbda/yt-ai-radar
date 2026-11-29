@@ -65,10 +65,10 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "24-minute deep guide to Google AI Studio's Playground and Build mode: system rules, Search + structured JSON outputs, side-by-side model testing, Google Maps/Firebase integration, two-way GitHub sync, exporting straight to Google Antigravity, and real API cost/usage logs.",
+      "practical_summary": "This deep dive shows you how to use Google's AI playground to test ideas, connect to Google Maps, and sync your work directly to your coding tools. It covers everything from setting rules to tracking your actual costs.",
       "practical_takeaways": [
-        "Prototype with Search grounding and strict JSON schemas in Google AI Studio, then sync to GitHub and open in Antigravity (20:43) to finish.",
-        "Check Usage & Logs (22:06) before deploying to avoid surprise Gemini API bills."
+        "Build your project using Google Search and specific structured formats in the playground, then sync it to your workspace to finish the job (20:43).",
+        "Always check the usage logs in the settings before finishing to avoid surprise AI service bills (22:06)."
       ],
       "tools_mentioned": [
         "Google AI Studio",
@@ -162,9 +162,9 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "51-minute full beginner course on OpenCode 2.0 across 12 lessons—installation, Plan/Build, undo/redo, subagents, skills, MCP servers, free models, custom rules/commands, and permissions (with config files).",
+      "practical_summary": "This is a complete beginner's course on using a free AI coding tool, covering everything from installation to managing helper bots and permissions. It is a perfect starting point for anyone wanting to build apps with AI for free.",
       "practical_takeaways": [
-        "Bookmark as a complete open-source agentic coding reference—especially Lessons 5–7 (subagents, skills, MCP) and Lesson 11 (permissions)."
+        "Use this as your go-to guide for free AI coding—pay special attention to the lessons on helper bots and setting up permissions (Lessons 5–7 and 11)."
       ],
       "tools_mentioned": [
         "OpenCode 2.0",

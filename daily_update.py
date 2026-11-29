@@ -41,12 +41,13 @@ ALLOWED_TOPICS = [
 ]
 
 PREFERRED_FLASH_MODELS = [
-    "gemini-3-flash-preview",
-    "gemini-4-hydrogen",
     "gemini-3.5-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite-preview",
+    "gemini-3.6-flash",
     "gemini-3.8-flash",
+    "gemini-flash-latest",
+    "gemini-3-flash-preview",
+    "gemini-3.7-flash",
+    "gemini-3.5-flash-lite",
 ]
 
 RUBRIC_PROMPT = """You are scoring and summarizing a newly uploaded AI YouTube video for a plain-English, everyday AI video guide.
@@ -158,30 +159,16 @@ def _call_gemini(payload: dict[str, Any], api_key: str, model: str, timeout: int
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    last_err: Exception | None = None
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
-            text = body["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text)
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="replace")
-            last_err = RuntimeError(f"HTTP {exc.code}: {err_body[:300]}")
-            if exc.code == 429 and attempt < 2:
-                time.sleep(20 * (attempt + 1))
-                continue
-            if exc.code in (500, 502, 503, 504) and attempt < 2:
-                time.sleep(3 * (attempt + 1))
-                continue
-            raise last_err
-        except Exception as exc:
-            last_err = exc
-            if attempt < 2:
-                time.sleep(2)
-                continue
-            raise last_err
-    raise RuntimeError(f"Gemini analysis failed: {last_err}")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        text = body["candidates"][0]["content"]["parts"][0]["text"]
+        return json.loads(text)
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"HTTP {exc.code}: {err_body[:300]}") from exc
+    except Exception as exc:
+        raise RuntimeError(f"{type(exc).__name__}: {exc}") from exc
 
 
 def analyze_video_with_gemini(

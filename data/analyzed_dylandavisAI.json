@@ -2,6 +2,37 @@
   "channel_slug": "dylandavisAI",
   "videos": [
     {
+      "video_id": "QOJcTAmJSiw",
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation",
+        "ai-business"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 3,
+        "demo_proof": 1,
+        "shelf_life": 2
+      },
+      "demo_start_time": 214,
+      "practical_summary": "Learn a strategic framework to identify business bottlenecks before automating, ensuring AI solves the right problems rather than just speeding up inefficient tasks.",
+      "practical_takeaways": [
+        "Use the '10x stress test' prompt to interview an AI assistant and find which part of your business would break first under heavy load (2:34).",
+        "Follow a strict 'Delete, Simplify, Automate' order to fix constraints, starting with removing unnecessary steps before letting AI take over (8:18)."
+      ],
+      "tools_mentioned": [
+        "ChatGPT",
+        "Claude",
+        "HubSpot",
+        "Salesforce",
+        "Slack",
+        "Teams",
+        "Jira",
+        "ClickUp"
+      ]
+    },
+    {
       "video_id": "GybI_imqHqQ",
       "source_basis": "Gemini Video + Description",
       "tags": [

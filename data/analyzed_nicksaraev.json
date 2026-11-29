@@ -193,9 +193,9 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "16-minute showcase spending $1,000 in Claude Fable 5.2 across 15 interactive 3D/game/lighting demos (pinball, soft baked lighting, shooters), sharing the prompt patterns and real API costs.",
+      "practical_summary": "See what $1,000 worth of AI power can create, featuring 15 impressive 3D games and lighting demos. The video shares the exact instruction patterns and costs for building these interactive experiences.",
       "practical_takeaways": [
-        "Grab the prompt techniques (like soft baked lighting at 1:57) if building interactive 3D/canvas web experiences."
+        "Use the specific instruction patterns shown in the video if you want to build high-quality interactive 3D experiences on the web (1:57)."
       ],
       "tools_mentioned": [
         "Claude Fable 5.2"
@@ -326,10 +326,10 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "A rapid 5-minute setup guide for using the Claude desktop app and Claude Code features to build apps and automate workflows. It demonstrates folder configuration, permission modes, context memory via CLAUDE.md, custom SKILL.md creation, and parallel execution with sub-agents.",
+      "practical_summary": "This quick guide shows you how to set up Claude on your computer to build apps and automate your daily work. You'll learn how to give Claude a memory so it remembers your project details every time you start a new chat.",
       "practical_takeaways": [
-        "Initialize persistent project memory by running '/init' to auto-generate a CLAUDE.md file so new sessions remember context without wasting tokens (2:32).",
-        "Package successful prompt sequences into reusable skills using SKILL.md or offload side tasks to parallel sub-agents to accelerate complex builds (3:20)."
+        "Start your project by typing '/init' to create a saved instruction note so Claude remembers your progress without wasting credits (2:32).",
+        "Turn successful tasks into reusable skills or let extra mini-bots handle side jobs to finish complex projects faster (3:20)."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -381,52 +381,6 @@
       "tools_mentioned": [
         "GPT-6.1 Terra",
         "Claude Opus"
-      ]
-    },
-    {
-      "video_id": "U3BAkWPA2gw",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "creative-media",
-        "automation",
-        "sponsored-tool"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "9-minute end-to-end production pipeline for faceless AI VTuber videos—character creation, scripting, Fish Audio voice synthesis, storyboarding, animation, rendering, and exact per-video costs.",
-      "practical_takeaways": [
-        "Follow the script -> Fish Audio voice -> storyboard -> animation render pipeline to test faceless avatar content."
-      ],
-      "tools_mentioned": [
-        "Fish Audio",
-        "AI Video Tools"
-      ]
-    },
-    {
-      "video_id": "25KVZUg56_s",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-business",
-        "automation",
-        "skills-and-prompts"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 3,
-        "demo_proof": 1,
-        "shelf_life": 2
-      },
-      "practical_summary": "28-minute complete AI consulting blueprint covering Nick's 6-step delivery method: bottleneck discovery, the RACE framework, goal factoring, building and deploying routines, iterating with evals, and weekly team syncs.",
-      "practical_takeaways": [
-        "Run the RACE framework + Goal Factoring discovery call before writing any automation code for a client or team."
-      ],
-      "tools_mentioned": [
-        "Claude",
-        "Evals"
       ]
     }
   ]

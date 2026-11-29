@@ -1,0 +1,50 @@
+[
+  {
+    "guid": "first-pour-ai-2026-11-29",
+    "episode_title": "Antigravity Workspace, Claude Budget Hacks, and Simple Weekend Skills",
+    "episode_summary": "Maya and Sam break down the newest AI tutorials, featuring Google Antigravity builds, Claude cost control, and simple everyday skills you can set up over coffee.",
+    "published_at": "2026-11-29T08:56:49+00:00",
+    "date_label": "2026-11-29",
+    "duration_seconds": 174,
+    "audio_path": "audio/2026-11-29.mp3",
+    "audio_bytes": 2087180,
+    "hosts": [
+      "Maya",
+      "Sam"
+    ],
+    "featured_video_ids": [
+      "KUtFranDRaw",
+      "7cX9Jqgi7_I",
+      "pULHlDNvmd4",
+      "e0EGefCi7GE",
+      "z5cSKYwaD4I",
+      "IMSYKloMFrE",
+      "uYwE5e8LiN8"
+    ],
+    "script_lines": [
+      "Maya: Welcome to the very first episode of First Pour AI! Grab your Saturday coffee, sit back, and let us do the heavy lifting for you.",
+      "Sam: Exactly. Hundreds of new AI YouTube tutorials drop every single week, so we watch all of them so regular people don't waste their weekend on overhyped tools.",
+      "Maya: If anything catches your ear today, feel free to click any of the guides or chapter links on this page to watch the live creator demos yourself.",
+      "Sam: Today, we are cutting straight to the good stuff: the major new Google Antigravity update, setting up smart Claude agents, and keeping your AI budget strictly under control.",
+      "Maya: Let's dive right in with James No-Code (James No-Code). He broke down the massive update to Google Antigravity powered by Gemini 4.",
+      "Sam: He actually built a live 'Fridge Chef' app on stream to compare the Software Engineering layout against the Knowledge Work layout. It was super practical.",
+      "Maya: Definitely check out minute fourteen in his video. You get to see the Orchestrator Swarm and automated browser self-testing all happening inside one complete build.",
+      "Sam: Now, if you use Claude, creator Robo-Nuggets (Robo-Nuggets) had a brilliant five-minute walkthrough to turn Claude Desktop into a persistent to-do assistant.",
+      "Maya: His secret is setting Opus 5.5 to medium effort with Auto mode, which keeps it running steadily without burning through your usage caps.",
+      "Sam: My favorite shortcut was hitting Control D to voice-dump your preferences. Claude interviews you and automatically creates a workspace memory file, so zero tedious typing is required.",
+      "Maya: Robo-Nuggets (Robo-Nuggets) also pointed out that Anthropic's own engineers stopped building complex custom agent harnesses. Instead, they are building modular, portable Skill folders.",
+      "Sam: Speaking of keeping things under control, Ben A. I. (Ben A. I.) tackled every user's biggest fear: unexpected subscription and usage bills.",
+      "Maya: He introduced a custom spend review skill and budget mod for Claude Code. It shows real-time dollar costs per task step and sets hard spending limits that pause execution automatically.",
+      "Sam: That spend review feature is huge. It analyzes your prompt logs so you can spot high-cost subagent calls and adjust your model tiering before you waste money.",
+      "Maya: Over in the world of daily shortcuts, Jeff Soo (Jeff Soo) shared eight zero-hype plugins that save up to ten hours a week.",
+      "Sam: I loved his section on Excalidraw. Instead of static AI images that you can't touch, it generates fully editable workflow diagrams right on your screen.",
+      "Maya: And Scott Freeson at Simpletivity (Scott Freeson at Simpletivity) showed how easy it is to automate routine summaries using Google Gemini Skills.",
+      "Sam: You just write your instructions in the customize menu, and then in any chat, you type the '@' symbol to trigger your skill instantly.",
+      "Maya: To wrap up our builds, Jamie at Teachers Tech (Jamie at Teachers Tech) gave a step-by-step masterclass on Claude Artifacts.",
+      "Sam: He showed how to turn plain text documents into fully formatted slide decks using Claude Slides, and export them directly to Google Slides or PowerPoint.",
+      "Maya: So here is your quick weekend takeaway: pick one repetitive task, open your favorite AI tool, and build your very first reusable custom skill.",
+      "Sam: It takes five minutes to set up and will save you hours starting next Monday morning.",
+      "Maya: Thanks for sipping your coffee with us on this premiere episode of First Pour AI. Click any chapter link on the page to dive deeper, and we will see you next week!"
+    ]
+  }
+]

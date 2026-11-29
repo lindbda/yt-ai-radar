@@ -1,15 +1,15 @@
 # @princeeliot (Eliot Prince) — 30-Day AI Practical Summary
 
-- **Window:** 2026-10-29 to 2026-11-28 (30 days)
-- **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 8.12 / 10 | **Must-Watch (8–10):** 5
+- **Window:** 2026-10-30 to 2026-11-29 (30 days)
+- **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 8.0 / 10 | **Must-Watch (8–10):** 4
 - **Top Tags:** `#ai-business`, `#claude`, `#claude-workspace`, `#skills-and-prompts`, `#ai-agents`
 
 ---
 
 ## [Unfortunately, ChatGPT Is About to Change Forever...](https://www.youtube.com/watch?v=pIxS1JSlJLE)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 3,095 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 15m 59s · **Views:** 4,931 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#ai-business` `#mcp-and-tools`
 
 **Practical Summary:** Urgent migration playbook ahead of OpenAI's December 11 Custom GPT retirement: live test of what breaks when using OpenAI's auto-migrate button, how to preserve client share links via Chat Thing, and how Eliot replaced his own public GPT.
@@ -22,7 +22,7 @@
 
 ## [Give Me 18 Minutes and I'll Make You Better at Claude Than 99.9% of People](https://www.youtube.com/watch?v=3ly3ThfumQY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 18m 31s · **Views:** 9,471 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 18m 31s · **Views:** 9,614 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
 
 **Practical Summary:** 18-minute clean-slate Claude setup guide: configures plan, privacy, and memory settings first, frames the 4 Claude models as 4 distinct team roles, and runs a 15-minute live 'Claude Onboarding Interview' (free Notion prompt included) so Claude learns your business by asking questions.
@@ -35,7 +35,7 @@
 
 ## [26 Ways to Use Claude So Well It's Almost Unfair](https://www.youtube.com/watch?v=jdvr1k3st78)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 27,275 · **Basis:** Chapters + Description  
+**Date:** 2026-11-21 · **Duration:** 24m 26s · **Views:** 28,866 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#ai-business` `#claude-workspace`
 
 **Practical Summary:** 24-minute showcase of 26 real everyday and small-business jobs handed to Claude (with a free 26-prompt pack)—from auditing forgotten subscriptions and selling drawer items from photos to podcast booking outreach and convening an AI board of advisors.
@@ -48,7 +48,7 @@
 
 ## [I Made Claude & Grok Bot Do the Same 5 Jobs (RAW RESULTS)](https://www.youtube.com/watch?v=myIUwdP_tKY)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 19m 37s · **Views:** 2,051 · **Basis:** Chapters + Description  
+**Date:** 2026-11-19 · **Duration:** 19m 37s · **Views:** 2,067 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#grok` `#model-benchmarks` `#ai-agents` `#ai-business`
 
 **Practical Summary:** Unedited side-by-side test giving Claude and Grok Bot the exact same 5 business tasks—turning transcripts into LinkedIn posts, designing a YouTube thumbnail, hunting Black Friday SaaS deals, building a promo offer, and mining audience leads—with a clear verdict on which tool wins each job.
@@ -60,7 +60,7 @@
 
 ## [I Stopped Using PowerPoint, Word & Excel. Claude Does It All Now](https://www.youtube.com/watch?v=LiGVnlShHBc)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-11 · **Duration:** 27m 12s · **Views:** 7,886 · **Basis:** Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 27m 12s · **Views:** 7,905 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-business` `#app-and-web-building`
 
 **Practical Summary:** 27-minute end-to-end client pitch build entirely inside Claude's new native suite—live search dashboard in Claude Data, brand design system, keyword research in Claude Sheets, pitch deck in Claude Slides, written proposal in Claude Docs, and strategy diagram on a Claude Whiteboard.
@@ -75,7 +75,7 @@
 
 ## [The Most Valuable Claude Training You'll Ever Watch](https://www.youtube.com/watch?v=i84snbcqe5s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 50m 35s · **Views:** 10,426 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 50m 35s · **Views:** 10,472 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#automation` `#ai-business` `#skills-and-prompts`
 
 **Practical Summary:** 50-minute deep masterclass on escaping 'sacred long chats' by understanding context/tokens, building a Company HQ Claude Project with structured Company DNA files, writing COO-level instructions, and delegating recurring work to scheduled tasks (13 jobs completed before morning).
@@ -90,7 +90,7 @@
 
 ## [Alex Hormozi's Advice on Using AI in Your Business](https://www.youtube.com/watch?v=mD8Z2AUPbjE)
 **Score:** 6/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-02 · **Duration:** 14m 49s · **Views:** 2,047 · **Basis:** Chapters + Description  
+**Date:** 2026-11-02 · **Duration:** 14m 49s · **Views:** 2,056 · **Basis:** Chapters + Description  
 **Tags:** `#ai-business` `#ai-agents`
 
 **Practical Summary:** Practical translation of Alex Hormozi's AI playbook (including 5 support agents handling 120k tickets at 90% resolution) for small/solo operators without a $100M team—where Hormozi is right, where guardrails are essential, and why AI should buy back time rather than just pile on output.
@@ -98,20 +98,5 @@
 **Key Takeaways:**
 - Target repetitive customer support and bottlenecked workflows first, with human guardrails.
 - Stop letting 'it's faster to do it myself' block delegation of repeatable tasks.
-
----
-
-## [If You Don't Understand Skills, You Don't Understand Claude](https://www.youtube.com/watch?v=-LptlCd1rw4)
-**Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-10-29 · **Duration:** 20m 14s · **Views:** 7,060 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#skills-and-prompts` `#claude-workspace`
-
-**Practical Summary:** 20-minute visual breakdown of Claude Skills: demonstrates editing the exact same short video with vs. without a Skill, inspects the internal anatomy of a real Skill folder, and highlights the 3 biggest mistakes non-technical users make when building Skills.
-
-**Key Takeaways:**
-- Encode repeatable formatting, tone, and quality rules into Skills instead of re-explaining them in prompts.
-- Avoid the 3 common Skill mistakes uncovered across 3,300+ students.
-
-**Key Chapters:** [0:00 Why Claude Skills?](https://www.youtube.com/watch?v=-LptlCd1rw4&t=0s) · [1:25 What is a skill?](https://www.youtube.com/watch?v=-LptlCd1rw4&t=85s) · [4:02 Prompt vs skill](https://www.youtube.com/watch?v=-LptlCd1rw4&t=242s) · [9:49 Anatomy of a skill](https://www.youtube.com/watch?v=-LptlCd1rw4&t=589s) · [16:50 3 big mistakes](https://www.youtube.com/watch?v=-LptlCd1rw4&t=1010s) · [19:50 build your first skill](https://www.youtube.com/watch?v=-LptlCd1rw4&t=1190s)
 
 ---

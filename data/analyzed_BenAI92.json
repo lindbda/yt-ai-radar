@@ -16,10 +16,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Learn how to leverage Claude Desktop alongside the Higgsfield MCP connector to design landing pages, product demo videos, high-converting thumbnails, and motion graphics. The video breaks down a structured workflow using design systems, live interactive artifacts, and custom skills to turn raw scripts or assets into complete media builds.",
+      "practical_summary": "Learn how to use Claude with a direct tool connection to Higgsfield to create professional landing pages, product videos, and graphics. This guide shows you how to turn simple scripts into high-quality media using interactive previews and smart design rules.",
       "practical_takeaways": [
-        "Set up a reusable design system in Claude using brand guidelines or reference sites like Refero Styles to prevent generic AI UI outputs (0:40).",
-        "Produce automated video motion graphics by running Whisper locally for word-level timestamps, generating a multi-frame storyboard artifact, and rendering interactive HTML previews via HyperFrames Studio (13:50)."
+        "Set up a design system in Claude using brand guides or style websites to ensure the AI creates professional looks rather than generic designs (0:40).",
+        "Create automated video graphics by using a tool to time words perfectly and previewing the result as an interactive webpage (13:50)."
       ],
       "tools_mentioned": [
         "Claude",
@@ -132,10 +132,10 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "This video breaks down Anthropic's agent memory architecture across global, project, and topic files, and provides a multi-agent '/dream' skill to automatically audit, clean, and consolidate Claude's memory from past chat sessions.",
+      "practical_summary": "This video explains how Claude organizes its memory and introduces a custom bot setup that automatically cleans and summarizes your past chat history. It is a great way to keep your AI assistant focused and organized over time.",
       "practical_takeaways": [
-        "Navigate hidden Claude Code memory directories at ~/.claude/CLAUDE.md for global instructions and project-level MEMORY.md file indexes (05:21).",
-        "Automate nightly memory maintenance using a 6-step multi-agent pipeline (Lead, Analyzers, Organizer) with human-in-the-loop approval via a generated HTML review page (09:03)."
+        "Find Claude's hidden memory files in a specific folder on your computer to see your saved instruction notes and project summaries (05:21).",
+        "Set up an automatic nightly cleanup where the AI organizes its memory and lets you review the changes on a simple webpage (09:03)."
       ],
       "tools_mentioned": [
         "Claude",
@@ -158,10 +158,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Learn how to structure workflows with Anthropic's Claude Meetings across four levels, from real-time meeting artifact generation to autonomous post-call task execution using scheduled tasks.",
+      "practical_summary": "Discover how to use Claude to manage your meetings, from taking live notes to automatically finishing tasks after the call ends. It shows you how to turn spoken decisions into actual work without lifting a finger.",
       "practical_takeaways": [
-        "Add 'Before any work, read the meeting notes of all calls that happened today' into your CLAUDE.md file to feed fresh meeting decisions directly into subsequent AI chats (7:52).",
-        "Automate post-meeting workflows by prompting Claude Code to run a scheduled hourly task that converts meeting action items into reviewable drafts (10:02)."
+        "Add a note to your saved instruction note telling Claude to read today's meeting notes before starting any new work so it stays up to date (7:52).",
+        "Use the command tool to schedule an hourly task that turns meeting action items into ready-to-review drafts (10:02)."
       ],
       "tools_mentioned": [
         "Claude Meetings",
@@ -186,10 +186,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Explains Anthropic's framework for choosing the optimal Claude model tier and effort level to maximize output quality while reducing API token costs. Offers practical troubleshooting rules when LLM outputs fail, including why mid-chat model switches break prompt caching and thinking blocks.",
+      "practical_summary": "This guide helps you pick the right Claude model and 'effort level' to get the best results while keeping costs low. It also explains why switching models in the middle of a chat can cause the AI to lose its train of thought.",
       "practical_takeaways": [
-        "Select models based on knowledge requirements and use the effort dial to adjust reasoning depth rather than model intelligence (00:56).",
-        "Avoid changing models mid-chat in context-heavy sessions to prevent cache misses and lost thinking blocks; use a handoff prompt to open a fresh thread instead (13:39)."
+        "Choose a model based on what it needs to know and use the 'effort dial' to make it think harder rather than just switching to a more expensive model (00:56).",
+        "Avoid changing models during a long chat to keep the AI from forgetting its progress; instead, start a fresh chat with a summary of the work (13:39)."
       ],
       "tools_mentioned": [
         "Claude Code",

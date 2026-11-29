@@ -1,0 +1,100 @@
+{
+  "updated_at": "2026-11-29T08:53:24+00:00",
+  "videos": [
+    {
+      "video_id": "_bXcjHQNKR4",
+      "url": "https://www.youtube.com/watch?v=_bXcjHQNKR4",
+      "channel_handle": "@jamesblueai",
+      "channel_name": "James Blue",
+      "subscriber_count": 44400,
+      "title": "The Only NotebookLM Guide You'll Ever Need",
+      "upload_date": "2026-11-22",
+      "published_at": "2026-11-22T16:09:04Z",
+      "duration_seconds": 922,
+      "view_count": 27881,
+      "thumbnail": "https://i.ytimg.com/vi/_bXcjHQNKR4/hqdefault.jpg",
+      "chapters": [],
+      "source_basis": "Gemini Video + Description",
+      "tags": [
+        "skills-and-prompts",
+        "automation",
+        "ai-business"
+      ],
+      "demo_start_time": 36,
+      "score": 10,
+      "practical_summary": "Learn how to use Gemini Notebook (formerly NotebookLM) for professional workflows, including custom chat personas, cloud code execution on spreadsheets, deep research, and exporting structured slide decks.",
+      "practical_takeaways": [
+        "Configure custom chat behavior (1:17) and enable cloud code execution (2:22) to run automated mathematical calculations and plot line charts directly from raw data spreadsheets.",
+        "Use Deep Research (4:07) to gather company overviews and turn messy meeting transcripts into interactive mind maps (10:40) or editable PowerPoint slide decks (12:43)."
+      ]
+    },
+    {
+      "video_id": "ZJ2qLwB6EiQ",
+      "url": "https://www.youtube.com/watch?v=ZJ2qLwB6EiQ",
+      "channel_handle": "@gurrutechsolutions",
+      "channel_name": "Gurru Tech Solutions",
+      "subscriber_count": 93300,
+      "title": "NotebookLM Huge Update: Turn Ideas into stunning websites",
+      "upload_date": "2026-11-21",
+      "published_at": "2026-11-21T11:02:30Z",
+      "duration_seconds": 343,
+      "view_count": 28555,
+      "thumbnail": "https://i.ytimg.com/vi/ZJ2qLwB6EiQ/hqdefault.jpg",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction: NotebookLM Turn Documents into Websites"
+        },
+        {
+          "start_time": 38,
+          "title": "Setting Up NotebookLM & Uploading Sources"
+        },
+        {
+          "start_time": 80,
+          "title": "Generating Your First Website with One Simple Prompt"
+        },
+        {
+          "start_time": 107,
+          "title": "Reviewing the Generated Educational Site"
+        },
+        {
+          "start_time": 131,
+          "title": "Building an Advanced Learning Progress Tracker"
+        },
+        {
+          "start_time": 170,
+          "title": "Navigating Subjects & Tracking Completed Lessons"
+        },
+        {
+          "start_time": 194,
+          "title": "Creating a Daily Learning Plan & Checklist"
+        },
+        {
+          "start_time": 220,
+          "title": "Sharing Options & Source Privacy Best Practices"
+        },
+        {
+          "start_time": 253,
+          "title": "Downloading as HTML & Site Management"
+        },
+        {
+          "start_time": 273,
+          "title": "Summary, Tips & Final Thoughts"
+        }
+      ],
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "education",
+        "app-and-web-building",
+        "skills-and-prompts"
+      ],
+      "demo_start_time": 38,
+      "score": 9,
+      "practical_summary": "Learn how to convert uploaded document sources into interactive learning websites and progress trackers inside Google's NotebookLM without any coding skills.",
+      "practical_takeaways": [
+        "Upload PDFs to NotebookLM and type custom prompts to instantly build interactive educational dashboards and quizzes (1:20).",
+        "Export your AI-generated interactive web app directly as an HTML file to host or share with students and parents (4:13)."
+      ]
+    }
+  ]
+}

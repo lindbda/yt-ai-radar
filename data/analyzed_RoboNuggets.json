@@ -16,11 +16,10 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "Step-by-step non-technical walkthrough for turning Claude Desktop's Code tab into a persistent to-do agent: create a dedicated home folder, pick Opus 5.5 at medium effort with Auto mode, build a CLAUDE.md memory file by voice-interviewing Claude (Ctrl+D), connect task apps or build an installable Artifact to-do app, enable Remote Control from your phone, schedule routine runs, and convert repeated sessions into reusable Skills.",
+      "practical_summary": "Turn Claude into your personal assistant that manages your to-do list and runs tasks automatically. You'll learn how to set up a home for your AI on your computer and even control it from your phone.",
       "practical_takeaways": [
-        "Set Claude Code to Opus 5.5 (medium effort) + Auto mode for steady autonomous execution without burning usage limits.",
-        "Voice-dump your preferences (Ctrl+D) and let Claude interview you to populate your workspace memory file.",
-        "Install generated Artifacts as standalone desktop apps and save successful workflows as reusable Skill subfolders."
+        "Set Claude to 'medium effort' and 'Auto' mode to let it work on its own without hitting usage limits.",
+        "Use the voice shortcut (Ctrl+D) to tell Claude your preferences so it can build a saved instruction note for your workspace."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -66,10 +65,10 @@
         "demo_proof": 2,
         "shelf_life": 2
       },
-      "practical_summary": "Explains why Anthropic's internal engineers shifted from building brittle custom agent harnesses to modular Claude Skills, walking through a 7-level maturity ladder (Level 0 manual skills, Skill Creator, Skillify, screen-recording-to-skill, higher-order skills, borrowed skills, and smarter-model adaptation).",
+      "practical_summary": "Discover why experts are moving away from complex, one-off AI setups in favor of simple, reusable 'skills.' This video explains how to turn your repetitive daily tasks into a library of automated actions.",
       "practical_takeaways": [
-        "Invest in portable Skill folders instead of one-off complex agent orchestration.",
-        "Use Skillify and screen recordings to turn existing repetitive workflows into repeatable Skills."
+        "Focus on building a library of portable skill folders rather than complicated, one-time custom bot setups.",
+        "Use screen recordings of your work to teach the AI how to turn those actions into repeatable skills."
       ],
       "tools_mentioned": [
         "Claude Code",
@@ -119,10 +118,10 @@
         "demo_proof": 2,
         "shelf_life": 1
       },
-      "practical_summary": "Breaks down Claude Code's new 'Code Mode' harness (where the model writes compact code to batch tool calls instead of invoking tools one-by-one), compares it to Cloudflare's Code Mode, shows how to toggle it on, and shares A/B test results alongside Anthropic, Datadog, and Browser Use findings.",
+      "practical_summary": "Learn about a new feature that lets Claude work faster and more efficiently by grouping several tasks together. This 'Code Mode' helps the AI handle complex tool connections while saving you money on usage costs.",
       "practical_takeaways": [
-        "Enable Code Mode for multi-step tool chains to cut redundant token overhead.",
-        "Evaluate trade-offs using on-vs-off benchmarks before making it your default."
+        "Turn on Code Mode when you need the AI to use multiple tools in a row to reduce costs and repetitive steps.",
+        "Check the performance results in the video to see if this faster mode is right for your specific tasks."
       ],
       "tools_mentioned": [
         "Claude Code",

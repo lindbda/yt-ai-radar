@@ -128,6 +128,22 @@ def assign_launch_clusters(videos: list[dict[str, Any]]) -> None:
                 b["cluster_id"] = cid
 
 
+def load_site_config() -> dict[str, Any]:
+    cfg_path = BASE_DIR / "site_config.json"
+    if cfg_path.exists():
+        return json.loads(cfg_path.read_text(encoding="utf-8"))
+    return {
+        "brand_name": "First Pour AI",
+        "brand_short": "First Pour AI",
+        "tagline": "Skip the hype. Watch the AI guides worth your time.",
+        "description": "Warm, plain-English reviews of new AI video tutorials plus a two-host Saturday morning podcast recap.",
+        "site_url": "https://lindbda.github.io/yt-ai-radar/",
+        "clarity_id": "zl47yyvamd",
+        "podcast_title": "First Pour AI — Saturday Morning Recap",
+        "podcast_hosts": ["Maya", "Sam"],
+    }
+
+
 def verdict_for(score: int) -> str:
     if score >= 8:
         return "Must-Watch"
@@ -213,9 +229,12 @@ def merge_data() -> dict[str, Any]:
     all_videos.sort(key=lambda x: (x["score"], x["published_at"]), reverse=True)
     global_avg = sum(v["score"] for v in all_videos) / max(1, len(all_videos))
     prior_m = 5.0
+
+    top_picks_by_slug: Counter[str] = Counter(v["channel_slug"] for v in all_videos if v["score"] >= 9)
     for ch_block in merged_channels:
         c = ch_block["channel"]
         v_cnt = c["video_count"]
+        c["top_pick_count"] = top_picks_by_slug.get(c["slug"], 0)
         c["weighted_score"] = round((v_cnt * c["avg_score"] + prior_m * global_avg) / (v_cnt + prior_m), 2)
 
     merged_channels.sort(
@@ -223,16 +242,53 @@ def merge_data() -> dict[str, Any]:
         reverse=True,
     )
 
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    tag_counts = Counter(t for v in all_videos for t in v["tags"])
+    goal_counts = Counter(g for v in all_videos for g in v.get("goals", []))
+    window_counts = {"all": len(all_videos), "today": 0, "48h": 0, "7d": 0, "14d": 0}
+    for v in all_videos:
+        try:
+            pub_dt = dt.datetime.fromisoformat(str(v.get("published_at") or v["upload_date"]).replace("Z", "+00:00"))
+            if pub_dt.tzinfo is None:
+                pub_dt = pub_dt.replace(tzinfo=dt.timezone.utc)
+            age_h = (now_utc - pub_dt).total_seconds() / 3600.0
+            if age_h <= 24:
+                window_counts["today"] += 1
+            if age_h <= 48:
+                window_counts["48h"] += 1
+            if age_h <= 24 * 7:
+                window_counts["7d"] += 1
+            if age_h <= 24 * 14:
+                window_counts["14d"] += 1
+        except Exception:
+            pass
+
     podcast_path = DATA_DIR / "podcast.json"
     podcast_meta = json.loads(podcast_path.read_text(encoding="utf-8")) if podcast_path.exists() else None
+    hist_path = DATA_DIR / "podcast_history.json"
+    podcast_history = json.loads(hist_path.read_text(encoding="utf-8")) if hist_path.exists() else ([podcast_meta] if podcast_meta else [])
+    disc_path = DATA_DIR / "discoveries.json"
+    discoveries = json.loads(disc_path.read_text(encoding="utf-8")).get("videos", []) if disc_path.exists() else []
+    site_cfg = load_site_config()
 
     canonical = {
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "site": site_cfg,
+        "generated_at": now_utc.isoformat(timespec="seconds"),
         "cutoff_date": raw["cutoff_date"],
         "days": raw["days"],
         "total_videos": len(all_videos),
+        "stats": {
+            "new_this_week": window_counts["7d"],
+            "top_picks": sum(1 for v in all_videos if v["score"] >= 9),
+            "creators": len(merged_channels),
+        },
+        "tag_counts": dict(tag_counts),
+        "goal_counts": dict(goal_counts),
+        "window_counts": window_counts,
         "goals_catalog": [{"slug": s, "label": l} for s, l, _ in GOAL_RULES],
         "podcast": podcast_meta,
+        "podcast_history": podcast_history,
+        "discoveries": discoveries,
         "channels": merged_channels,
         "videos": all_videos,
     }
@@ -349,7 +405,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weekend AI — Plain-English AI Video Guide</title>
+  <title>__BRAND_NAME__ — Plain-English AI Video Guide</title>
+  <meta name="description" content="__DESCRIPTION__" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="__BRAND_NAME__ — __TAGLINE__" />
+  <meta property="og:description" content="__DESCRIPTION__" />
+  <meta property="og:url" content="__SITE_URL__" />
+  <meta property="og:image" content="__OG_IMAGE__" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="__BRAND_NAME__ — __TAGLINE__" />
+  <meta name="twitter:description" content="__DESCRIPTION__" />
+  <meta name="twitter:image" content="__OG_IMAGE__" />
+  <link rel="alternate" type="application/rss+xml" title="__BRAND_NAME__ Saturday Podcast" href="podcast.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -358,7 +425,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zl47yyvamd");
+    })(window, document, "clarity", "script", "__CLARITY_ID__");
   </script>
   <style>
     :root {
@@ -818,6 +885,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
     .cluster-item:hover { border-color: var(--accent); }
     .load-more-wrap { display: flex; justify-content: center; margin-top: 24px; }
+    .podcast-meta-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+    .discover-section { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .discover-section[hidden] { display: none; }
+    @media (max-width: 640px) {
+      .container { padding: 0 16px 56px; }
+      .btn, .drawer-btn, .tier-btn, .pill, .mini-icon-btn, .watch-inline-btn { min-height: 38px; }
+      .ch-arrow { width: 40px; height: 40px; }
+      .podcast-bar { padding: 15px 16px; }
+      .modal-backdrop { padding: 8px; }
+      .modal-header { padding: 12px 14px; }
+      .modal-body { padding: 16px 14px 20px; }
+    }
 
     /* Inline Video & Chapter Player Modal */
     .modal-backdrop {
@@ -892,7 +971,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <div class="container">
   <header class="masthead">
     <div class="brand-group">
-      <a class="brand" href="#top">Weekend AI<span class="brand-dot">.</span></a>
+      <a class="brand" href="#top">__BRAND_NAME__<span class="brand-dot">.</span></a>
       <span class="update-stamp" id="updateStamp">Last updated</span>
     </div>
     <div class="nav-actions">
@@ -903,10 +982,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   <section class="hero" id="top">
     <div>
-      <div class="eyebrow">Plain-English AI Video Guide</div>
+      <div class="eyebrow">Plain-English AI Guides &amp; Audio Recap</div>
       <h1>Skip the hype. Watch the AI guides worth your time.</h1>
       <p class="hero-sub">
-        Every day we review new videos from trusted AI builders and educators, pull out plain-English takeaways, and highlight the step-by-step tutorials that actually teach something useful.
+        We review new tutorials from helpful AI builders and educators every day, pull out plain-English takeaways, and brew a short Saturday morning podcast so you only spend time on what works.
       </p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#controlsSection">Browse the Picks</a>
@@ -973,6 +1052,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <section class="cards" id="cardsGrid"></section>
   <div class="load-more-wrap" id="loadMoreWrap"></div>
 
+  <section class="discover-section" id="discoverSection" hidden>
+    <div class="section-head">
+      <div>
+        <h2>Worth Discovering</h2>
+        <div class="section-hint">Standout guides vetted from creators outside our regular list</div>
+      </div>
+    </div>
+    <div class="cards" id="discoverGrid"></div>
+  </section>
+
   <footer class="editorial-footer">
     <div>
       <strong>How videos are grouped:</strong>
@@ -1000,7 +1089,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <iframe id="playerFrame" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
     <div class="player-note">
-      <span>Playing right inside Weekend AI. Click any chapter below to jump straight to that moment.</span>
+      <span>Playing right inside __BRAND_NAME__. Click any chapter below to jump straight to that moment.</span>
       <span>Blocked from embedding by the creator? Use <strong>Watch on YouTube ↗</strong> above.</span>
     </div>
     <div class="modal-body">
@@ -1101,8 +1190,29 @@ function esc(str) {
   return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
+let fullFeedLoaded = false;
+let fullFeedPromise = null;
+
+function ensureFullFeed() {
+  if (fullFeedLoaded) return Promise.resolve();
+  if (fullFeedPromise) return fullFeedPromise;
+  fullFeedPromise = fetch("data/feed.json")
+    .then(r => r.ok ? r.json() : null)
+    .then(allList => {
+      if (Array.isArray(allList) && allList.length > DATA.videos.length) {
+        DATA.videos = allList;
+        fullFeedLoaded = true;
+        renderCards();
+      } else {
+        fullFeedLoaded = true;
+      }
+    })
+    .catch(() => { fullFeedLoaded = true; });
+  return fullFeedPromise;
+}
+
 function videoById(id) {
-  return DATA.videos.find(v => v.video_id === id);
+  return DATA.videos.find(v => v.video_id === id) || (DATA.discoveries || []).find(v => v.video_id === id);
 }
 
 function updateSavedTab() {
@@ -1286,8 +1396,10 @@ function renderHeroAndStats() {
 
   renderSpotlight();
 
-  const newThisWeek = DATA.videos.filter(v => inTimeWindow(v, "7d")).length;
-  const topCount = DATA.videos.filter(v => v.score >= 9).length;
+  const s = DATA.stats || {};
+  const newThisWeek = s.new_this_week ?? DATA.videos.filter(v => inTimeWindow(v, "7d")).length;
+  const topCount = s.top_picks ?? DATA.videos.filter(v => v.score >= 9).length;
+  const creatorsCount = s.creators ?? DATA.channels.length;
 
   document.getElementById("statsStrip").innerHTML = `
     <div class="stat-box">
@@ -1302,7 +1414,7 @@ function renderHeroAndStats() {
     </div>
     <div class="stat-box">
       <div class="stat-label">Creators Tracked</div>
-      <div class="stat-val">${DATA.channels.length}</div>
+      <div class="stat-val">${creatorsCount}</div>
       <div class="stat-sub">Builders &amp; everyday teachers</div>
     </div>
   `;
@@ -1310,19 +1422,14 @@ function renderHeroAndStats() {
 
 function renderChannels() {
   const el = document.getElementById("channelsGrid");
-  const topPickBySlug = {};
-  DATA.videos.forEach(v => {
-    if (v.score >= 9) topPickBySlug[v.channel_slug] = (topPickBySlug[v.channel_slug] || 0) + 1;
-  });
-
   const ranked = [...DATA.channels].sort((a, b) =>
     (b.channel.weighted_score ?? b.channel.avg_score) - (a.channel.weighted_score ?? a.channel.avg_score) ||
-    (topPickBySlug[b.channel.slug] || 0) - (topPickBySlug[a.channel.slug] || 0)
+    (b.channel.top_pick_count || 0) - (a.channel.top_pick_count || 0)
   );
 
   el.innerHTML = ranked.map(block => {
     const c = block.channel;
-    const picks = topPickBySlug[c.slug] || 0;
+    const picks = c.top_pick_count ?? 0;
     const active = state.channel === c.slug ? "active" : "";
     const topCls = picks >= 3 ? "top-creator" : "";
     const vidWord = c.video_count === 1 ? "video" : "videos";
@@ -1343,6 +1450,7 @@ function renderChannels() {
     card.addEventListener("click", () => {
       const slug = card.dataset.slug;
       state.channel = state.channel === slug ? "all" : slug;
+      state.visibleLimit = 12;
       renderChannels();
       renderCards();
     });
@@ -1359,9 +1467,14 @@ const WINDOWS = [
   ["14d", "Last 2 Weeks"]
 ];
 
+let selectedEpisodeIdx = 0;
+
 function renderPodcastBar() {
   const bar = document.getElementById("podcastBar");
-  const pod = DATA.podcast;
+  const hist = (DATA.podcast_history && DATA.podcast_history.length)
+    ? DATA.podcast_history
+    : (DATA.podcast ? [DATA.podcast] : []);
+  const pod = hist[selectedEpisodeIdx] || hist[0];
   if (!pod || !pod.audio_path) {
     bar.hidden = true;
     return;
@@ -1369,25 +1482,113 @@ function renderPodcastBar() {
   bar.hidden = false;
   const dur = fmtTime(pod.duration_seconds || 0);
   const linesHtml = (pod.script_lines || []).map(line => `<div style="margin-bottom:5px;">${esc(line)}</div>`).join("");
+  const epSelectHtml = hist.length > 1 ? `
+    <select id="podcastEpSelect" aria-label="Choose podcast episode" style="padding:5px 10px;font-size:0.78rem;">
+      ${hist.map((ep, idx) => `<option value="${idx}" ${idx === selectedEpisodeIdx ? 'selected' : ''}>${esc(ep.date_label || '')} · ${esc(ep.episode_title)}</option>`).join("")}
+    </select>` : "";
+
   bar.innerHTML = `
     <div>
       <div class="podcast-kicker">Saturday Audio Recap · ${esc((pod.hosts || ["Maya", "Sam"]).join(" & "))} · ${dur}</div>
-      <h2 class="podcast-title">${esc(pod.episode_title || "Weekend AI Recap")}</h2>
+      <h2 class="podcast-title">${esc(pod.episode_title || "Saturday Recap")}</h2>
       <p class="podcast-desc">${esc(pod.episode_summary || "")}</p>
     </div>
     <div class="podcast-controls">
       <audio controls preload="none" src="${esc(pod.audio_path)}"></audio>
-      ${linesHtml ? `<details class="podcast-script"><summary>Read episode script</summary><div class="podcast-lines">${linesHtml}</div></details>` : ""}
+      <div class="podcast-meta-row">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <a class="mini-icon-btn" href="podcast.xml" target="_blank" rel="noopener" style="text-decoration:none;">RSS / Podcast Feed ↗</a>
+          <button class="mini-icon-btn" id="copyRssBtn" type="button">Copy RSS URL</button>
+          ${epSelectHtml}
+        </div>
+        ${linesHtml ? `<details class="podcast-script"><summary>Read script</summary><div class="podcast-lines">${linesHtml}</div></details>` : ""}
+      </div>
     </div>
   `;
+
+  document.getElementById("copyRssBtn").addEventListener("click", e => {
+    const rssUrl = new URL("podcast.xml", window.location.href).toString();
+    const btn = e.currentTarget;
+    const done = () => { btn.textContent = "RSS Copied!"; setTimeout(() => { btn.textContent = "Copy RSS URL"; }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(rssUrl).then(done).catch(done);
+    else done();
+  });
+  const sel = document.getElementById("podcastEpSelect");
+  if (sel) {
+    sel.addEventListener("change", e => {
+      selectedEpisodeIdx = Number(e.target.value);
+      renderPodcastBar();
+    });
+  }
+}
+
+function renderDiscoveries() {
+  const sec = document.getElementById("discoverSection");
+  const grid = document.getElementById("discoverGrid");
+  const list = DATA.discoveries || [];
+  if (!list.length) {
+    sec.hidden = true;
+    return;
+  }
+  sec.hidden = false;
+  grid.innerHTML = list.map(v => {
+    const isSaved = savedIds.has(v.video_id);
+    const subs = v.subscriber_count ? `${fmtViews(v.subscriber_count)} subs` : "";
+    const demoBtn = v.demo_start_time
+      ? `<button class="demo-btn" data-vid="${esc(v.video_id)}" data-start="${v.demo_start_time}" type="button">⚡ Jump to Demo (${fmtTime(v.demo_start_time)})</button>`
+      : "";
+    return `
+      <article class="card">
+        <div class="card-top">
+          <button class="thumb-btn" data-vid="${esc(v.video_id)}" data-start="0" type="button" aria-label="Play ${esc(v.title)}">
+            <img class="thumb" src="${esc(v.thumbnail)}" alt="" loading="lazy" />
+            <span class="thumb-play">▶ Play</span>
+            <span class="thumb-dur mono">${fmtTime(v.duration_seconds)}</span>
+          </button>
+          <div class="card-head-right">
+            <div class="badge-row">
+              <span class="tier-badge tier-top">★ Outside Gem</span>
+              ${subs ? `<span class="tier-badge tier-worth">${esc(subs)}</span>` : ""}
+            </div>
+            <h3 class="card-title"><button data-vid="${esc(v.video_id)}" data-start="0" type="button">${esc(v.title)}</button></h3>
+            <div class="card-meta">
+              <strong>${esc(v.channel_handle)}</strong>
+              <span>· ${esc(v.upload_date)}</span>
+              <span>· ${fmtViews(v.view_count)} views</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p class="summary">${esc(v.practical_summary)}</p>
+          <ul class="takeaways">${(v.practical_takeaways || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+          <div class="card-actions">
+            <div class="card-action-row">
+              <div class="action-btns-left">
+                <button class="watch-inline-btn" data-vid="${esc(v.video_id)}" data-start="0" type="button">▶ Watch Here</button>
+                ${demoBtn}
+              </div>
+              <div class="action-btns-right">
+                <button class="mini-icon-btn ${isSaved ? 'saved' : ''}" data-save-vid="${esc(v.video_id)}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                <button class="mini-icon-btn" data-share-vid="${esc(v.video_id)}" type="button">Share</button>
+                <a class="yt-ext-link" href="${esc(v.url)}" target="_blank" rel="noopener">YouTube ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  grid.querySelectorAll("[data-vid]").forEach(b => b.addEventListener("click", () => openPlayer(b.dataset.vid, Number(b.dataset.start || 0))));
+  grid.querySelectorAll("[data-save-vid]").forEach(b => b.addEventListener("click", () => { toggleSave(b.dataset.saveVid); renderDiscoveries(); }));
+  grid.querySelectorAll("[data-share-vid]").forEach(b => b.addEventListener("click", () => copyShareLink(b.dataset.shareVid, 0, b)));
 }
 
 function renderGoals() {
   const bar = document.getElementById("goalBar");
   const catalog = DATA.goals_catalog || [];
   if (!catalog.length) { bar.innerHTML = ""; return; }
-  const counts = {};
-  DATA.videos.forEach(v => (v.goals || []).forEach(g => counts[g] = (counts[g] || 0) + 1));
+  const counts = DATA.goal_counts || {};
   bar.innerHTML = `<span class="bar-label">Your Goal</span>` +
     catalog.filter(g => counts[g.slug]).map(g => {
       const active = state.goal === g.slug ? "active" : "";
@@ -1407,9 +1608,10 @@ function renderGoals() {
 
 function renderWindowBar() {
   const bar = document.getElementById("windowBar");
+  const wc = DATA.window_counts || {};
   bar.innerHTML = `<span class="bar-label">Published</span>` +
     WINDOWS.map(([key, label]) => {
-      const cnt = DATA.videos.filter(v => inTimeWindow(v, key)).length;
+      const cnt = wc[key] ?? DATA.videos.filter(v => inTimeWindow(v, key)).length;
       const active = state.window === key ? "active" : "";
       return `<button class="pill ${active}" data-win="${key}" type="button">${label} (${cnt})</button>`;
     }).join("");
@@ -1425,8 +1627,7 @@ function renderWindowBar() {
 }
 
 function renderTags() {
-  const counts = {};
-  DATA.videos.forEach(v => v.tags.forEach(t => counts[t] = (counts[t] || 0) + 1));
+  const counts = DATA.tag_counts || {};
 
   const pBar = document.getElementById("platformBar");
   pBar.innerHTML = `<span class="bar-label">AI Tools</span>` +
@@ -1517,8 +1718,9 @@ function renderCards() {
   document.getElementById("resetBtn").hidden = !hasFilters;
 
   const shown = list.slice(0, state.visibleLimit);
-  document.getElementById("resultsCount").textContent = list.length > shown.length
-    ? `Showing ${shown.length} of ${list.length} videos`
+  const effectiveTotal = (!fullFeedLoaded && !hasFilters) ? DATA.total_videos : list.length;
+  document.getElementById("resultsCount").textContent = effectiveTotal > shown.length
+    ? `Showing ${shown.length} of ${effectiveTotal} videos`
     : `Showing ${list.length} of ${DATA.total_videos} videos`;
 
   const grid = document.getElementById("cardsGrid");
@@ -1611,7 +1813,7 @@ function renderCards() {
     `;
   }).join("");
 
-  const remaining = list.length - shown.length;
+  const remaining = effectiveTotal - shown.length;
   loadWrap.innerHTML = remaining > 0
     ? `<button class="btn" id="loadMoreBtn" type="button">Show ${Math.min(12, remaining)} more (${remaining} left)</button>`
     : "";
@@ -1751,13 +1953,18 @@ renderWindowBar();
 renderTags();
 updateSavedTab();
 renderCards();
+renderDiscoveries();
+ensureFullFeed();
 
-// Open shared ?v=VIDEO_ID deep links cleanly on load
+// Open shared ?v=VIDEO_ID deep links cleanly on load (awaiting full feed if needed)
 try {
   const params = new URLSearchParams(window.location.search);
   const deepVid = params.get("v");
   const deepStart = Number(params.get("t") || 0);
-  if (deepVid && videoById(deepVid)) openPlayer(deepVid, deepStart);
+  if (deepVid) {
+    if (videoById(deepVid)) openPlayer(deepVid, deepStart);
+    else ensureFullFeed().then(() => { if (videoById(deepVid)) openPlayer(deepVid, deepStart); });
+  }
 } catch (_) {}
 </script>
 </body>
@@ -1765,9 +1972,58 @@ try {
 """
 
 
+def trim_video_for_web(v: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "video_id": v["video_id"],
+        "url": v["url"],
+        "channel_handle": v["channel_handle"],
+        "channel_slug": v["channel_slug"],
+        "title": v["title"],
+        "upload_date": v["upload_date"],
+        "published_at": v["published_at"],
+        "duration_seconds": v["duration_seconds"],
+        "view_count": v["view_count"],
+        "thumbnail": v["thumbnail"],
+        "chapters": v.get("chapters", []),
+        "tags": v["tags"],
+        "goals": v.get("goals", []),
+        "demo_start_time": v.get("demo_start_time"),
+        "cluster_id": v.get("cluster_id"),
+        "score": v["score"],
+        "practical_summary": v["practical_summary"],
+        "practical_takeaways": v["practical_takeaways"],
+        "tools_mentioned": v.get("tools_mentioned", []),
+    }
+
+
 def write_html_dashboard(data: dict[str, Any]) -> None:
-    embedded = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    trimmed = [trim_video_for_web(v) for v in data["videos"]]
+    (DATA_DIR / "feed.json").write_text(
+        json.dumps(trimmed, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+    newest = sorted(trimmed, key=lambda x: x.get("published_at", x["upload_date"]), reverse=True)[:15]
+    top_pool = [v for v in trimmed if v["score"] >= 9 and "sponsored-tool" not in v["tags"]][:10]
+    boot_map: dict[str, dict[str, Any]] = {}
+    for item in newest + top_pool:
+        boot_map.setdefault(item["video_id"], item)
+
+    boot_data = dict(data)
+    boot_data["channels"] = [{"channel": b["channel"]} for b in data.get("channels", [])]
+    boot_data["videos"] = list(boot_map.values())
+
+    site = data.get("site") or load_site_config()
+    site_url = str(site.get("site_url", "https://lindbda.github.io/yt-ai-radar/")).rstrip("/") + "/"
+    embedded = json.dumps(boot_data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
     page = HTML_TEMPLATE.replace("__DATA_JSON__", embedded)
+    page = page.replace("__BRAND_NAME__", html.escape(site.get("brand_name", "First Pour AI")))
+    page = page.replace("__TAGLINE__", html.escape(site.get("tagline", "")))
+    page = page.replace("__DESCRIPTION__", html.escape(site.get("description", "")))
+    page = page.replace("__SITE_URL__", html.escape(site_url))
+    page = page.replace("__OG_IMAGE__", html.escape(site_url + "assets/og-preview.jpg"))
+    page = page.replace("__CLARITY_ID__", html.escape(site.get("clarity_id", "zl47yyvamd")))
     (BASE_DIR / "index.html").write_text(page, encoding="utf-8")
 
 

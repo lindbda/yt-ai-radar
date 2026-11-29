@@ -167,28 +167,6 @@
       "tools_mentioned": [
         "AI Support Agents"
       ]
-    },
-    {
-      "video_id": "-LptlCd1rw4",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "skills-and-prompts",
-        "claude-workspace"
-      ],
-      "rubric": {
-        "actionability": 3,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 2
-      },
-      "practical_summary": "20-minute visual breakdown of Claude Skills: demonstrates editing the exact same short video with vs. without a Skill, inspects the internal anatomy of a real Skill folder, and highlights the 3 biggest mistakes non-technical users make when building Skills.",
-      "practical_takeaways": [
-        "Encode repeatable formatting, tone, and quality rules into Skills instead of re-explaining them in prompts.",
-        "Avoid the 3 common Skill mistakes uncovered across 3,300+ students."
-      ],
-      "tools_mentioned": [
-        "Claude Skills"
-      ]
     }
   ]
 }
