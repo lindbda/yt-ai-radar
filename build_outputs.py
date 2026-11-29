@@ -349,7 +349,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Daily Cut — Plain-English AI Video Guide</title>
+  <title>Weekend AI — Plain-English AI Video Guide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -892,18 +892,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <div class="container">
   <header class="masthead">
     <div class="brand-group">
-      <a class="brand" href="#top">The Daily Cut<span class="brand-dot">.</span></a>
+      <a class="brand" href="#top">Weekend AI<span class="brand-dot">.</span></a>
       <span class="update-stamp" id="updateStamp">Last updated</span>
     </div>
     <div class="nav-actions">
       <button class="btn btn-subtle" id="themeBtn" type="button">Charcoal Dark</button>
-      <button class="btn btn-primary" id="heroWatchBtn" type="button">▶ Watch Today's Pick</button>
+      <button class="btn btn-primary" id="heroWatchBtn" type="button">▶ Watch a Top Pick</button>
     </div>
   </header>
 
   <section class="hero" id="top">
     <div>
-      <div class="eyebrow">Your Daily AI Briefing</div>
+      <div class="eyebrow">Plain-English AI Video Guide</div>
       <h1>Skip the hype. Watch the AI guides worth your time.</h1>
       <p class="hero-sub">
         Every day we review new videos from trusted AI builders and educators, pull out plain-English takeaways, and highlight the step-by-step tutorials that actually teach something useful.
@@ -1000,7 +1000,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <iframe id="playerFrame" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
     <div class="player-note">
-      <span>Playing right inside The Daily Cut. Click any chapter below to jump straight to that moment.</span>
+      <span>Playing right inside Weekend AI. Click any chapter below to jump straight to that moment.</span>
       <span>Blocked from embedding by the creator? Use <strong>Watch on YouTube ↗</strong> above.</span>
     </div>
     <div class="modal-body">
@@ -1245,36 +1245,46 @@ function formatLastUpdated(iso) {
   return `Last updated: ${datePart} | ${timePart}`;
 }
 
-function renderHeroAndStats() {
-  const topPicks = DATA.videos
-    .filter(v => v.score >= 9)
-    .sort((a, b) => (b.published_at || b.upload_date).localeCompare(a.published_at || a.upload_date) || b.score - a.score);
-  const preferChaptered = topPicks.find(v => v.chapters && v.chapters.length >= 2) || topPicks[0] || DATA.videos[0];
-  spotlightVideo = preferChaptered;
+function pickRandomSpotlight(excludeId = null) {
+  let pool = DATA.videos.filter(v => v.score >= 9 && !v.tags.includes("sponsored-tool") && inTimeWindow(v, "14d"));
+  if (pool.length < 3) pool = DATA.videos.filter(v => v.score >= 9 && !v.tags.includes("sponsored-tool"));
+  if (!pool.length) pool = DATA.videos;
+  const filtered = pool.length > 1 && excludeId ? pool.filter(v => v.video_id !== excludeId) : pool;
+  return filtered[Math.floor(Math.random() * filtered.length)];
+}
 
+function renderSpotlight(excludeId = null) {
+  spotlightVideo = pickRandomSpotlight(excludeId);
+  if (!spotlightVideo) return;
+  const chapsCount = (spotlightVideo.chapters || []).length;
+  document.getElementById("spotlightCard").innerHTML = `
+    <button class="spotlight-media" id="spotlightPlayTrigger" type="button" aria-label="Watch spotlight video">
+      <img src="${esc(spotlightVideo.thumbnail)}" alt="${esc(spotlightVideo.title)}" />
+      <span class="play-chip">▶ Watch Here${chapsCount ? ` · ${chapsCount} Chapters` : ''}</span>
+      <span class="dur-pill mono">${fmtTime(spotlightVideo.duration_seconds)}</span>
+    </button>
+    <div class="spotlight-body">
+      <div class="spotlight-kicker">
+        <span class="tier-badge tier-top">★ Spotlight Pick</span>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span>${esc(spotlightVideo.channel_handle)} · ${esc(spotlightVideo.upload_date)}</span>
+          <button class="mini-icon-btn" id="shuffleSpotlightBtn" type="button" title="Show a different Top Pick">↻ Another</button>
+        </div>
+      </div>
+      <h3 class="spotlight-title" id="spotlightTitleBtn">${esc(spotlightVideo.title)}</h3>
+      <p class="spotlight-summary">${esc(spotlightVideo.practical_summary)}</p>
+    </div>
+  `;
+  document.getElementById("spotlightPlayTrigger").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
+  document.getElementById("spotlightTitleBtn").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
+  document.getElementById("shuffleSpotlightBtn").addEventListener("click", () => renderSpotlight(spotlightVideo.video_id));
+}
+
+function renderHeroAndStats() {
   document.getElementById("updateStamp").textContent = formatLastUpdated(DATA.generated_at);
   document.getElementById("coverageStamp").textContent = `Window: ${DATA.cutoff_date} → ${DATA.generated_at.slice(0, 10)}`;
 
-  if (spotlightVideo) {
-    const chapsCount = (spotlightVideo.chapters || []).length;
-    document.getElementById("spotlightCard").innerHTML = `
-      <button class="spotlight-media" id="spotlightPlayTrigger" type="button" aria-label="Watch spotlight video">
-        <img src="${esc(spotlightVideo.thumbnail)}" alt="${esc(spotlightVideo.title)}" />
-        <span class="play-chip">▶ Watch Here${chapsCount ? ` · ${chapsCount} Chapters` : ''}</span>
-        <span class="dur-pill mono">${fmtTime(spotlightVideo.duration_seconds)}</span>
-      </button>
-      <div class="spotlight-body">
-        <div class="spotlight-kicker">
-          <span class="tier-badge tier-top">★ Today's Spotlight</span>
-          <span>${esc(spotlightVideo.channel_handle)} · ${esc(spotlightVideo.upload_date)}</span>
-        </div>
-        <h3 class="spotlight-title" id="spotlightTitleBtn">${esc(spotlightVideo.title)}</h3>
-        <p class="spotlight-summary">${esc(spotlightVideo.practical_summary)}</p>
-      </div>
-    `;
-    document.getElementById("spotlightPlayTrigger").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
-    document.getElementById("spotlightTitleBtn").addEventListener("click", () => openPlayer(spotlightVideo.video_id, 0));
-  }
+  renderSpotlight();
 
   const newThisWeek = DATA.videos.filter(v => inTimeWindow(v, "7d")).length;
   const topCount = DATA.videos.filter(v => v.score >= 9).length;
