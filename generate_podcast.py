@@ -43,9 +43,9 @@ PHONETIC_NAMES = {
     "@EricCurts": "Eric Curts",
     "@aiexplained-official": "A. I. Explained",
     "@googleantigravity": "Google Antigravity",
-    "@simpletivity": "Scott Freeson at Simpletivity",
+    "@simpletivity": "Simpletivity",
     "@KevinStratvert": "Kevin Stratvert",
-    "@TeachersTech": "Jamie at Teachers Tech",
+    "@TeachersTech": "Teachers Tech",
     "@SkillLeapAI": "Skill Leap A. I.",
 }
 
@@ -100,7 +100,7 @@ def generate_two_host_script(
     for v in videos:
         spoken_name = PHONETIC_NAMES.get(v["channel_handle"], v["channel_handle"].lstrip("@"))
         bullets.append(
-            f"- Creator (pronounce as '{spoken_name}'): {v['title']}\n"
+            f"- Creator: {spoken_name} | Video: {v['title']}\n"
             f"  Summary: {v['practical_summary']}\n"
             f"  Takeaways: {' | '.join(v.get('practical_takeaways', [])[:2])}"
         )
@@ -120,7 +120,7 @@ def generate_two_host_script(
 Rules:
 - Mention the show name "{brand_name}" naturally once at the start and once at sign-off.
 - Alternate strictly as `Maya: ...` and `Sam: ...` lines with short conversational turns (1–3 sentences per turn), natural reactions, and zero robotic bullet-reading.
-- Spell any tricky creator names phonetically as provided in parentheses (e.g., "Ben A. I.", "Nick Saray-ev", "Jeff Soo") so text-to-speech pronounces them cleanly.
+- Write each creator's name ONCE cleanly just as listed after `Creator:` above — NEVER add `@handles`, parentheses, or repeated pronunciation notes inside the dialogue!
 - Explain every AI concept in plain everyday English (no unexplained acronyms like MCP or CLI).
 - End with one quick "try this over the weekend" takeaway.
 
@@ -154,7 +154,16 @@ Return valid JSON matching the schema with:
 
     for model in daily_update.resolve_gemini_model_chain(api_key):
         try:
-            return daily_update._call_gemini(payload, api_key, model, timeout=90)
+            res = daily_update._call_gemini(payload, api_key, model, timeout=90)
+            # Strip accidental parenthetical name echoes like "Simpletivity (Simpletivity)"
+            import re
+            clean_lines = []
+            for ln in res.get("script_lines", []):
+                ln = re.sub(r"\b([A-Z][\w .'-]{1,40})\s*\(\s*\1\s*\)", r"\1", ln)
+                ln = re.sub(r"\s*\(@[A-Za-z0-9_-]+\)", "", ln)
+                clean_lines.append(ln.strip())
+            res["script_lines"] = [x for x in clean_lines if x]
+            return res
         except Exception as exc:
             print(f"Scriptwriter fallback from {model}: {exc}")
     raise RuntimeError("All Flash models failed while writing podcast script")
@@ -222,6 +231,10 @@ def write_podcast_rss(history: list[dict[str, Any]], cfg: dict[str, Any]) -> Non
     ET.SubElement(channel, f"{ITUNES}summary").text = cfg["podcast_description"]
     ET.SubElement(channel, f"{ITUNES}explicit").text = "false"
     ET.SubElement(channel, f"{ITUNES}type").text = "episodic"
+    if cfg.get("podcast_owner_email"):
+        owner = ET.SubElement(channel, f"{ITUNES}owner")
+        ET.SubElement(owner, f"{ITUNES}name").text = cfg.get("podcast_owner_name", cfg["brand_name"])
+        ET.SubElement(owner, f"{ITUNES}email").text = cfg["podcast_owner_email"]
     ET.SubElement(channel, f"{ITUNES}image", {"href": cover_url})
     cat = ET.SubElement(channel, f"{ITUNES}category", {"text": "Technology"})
     ET.SubElement(cat, f"{ITUNES}category", {"text": "Tech News"})
