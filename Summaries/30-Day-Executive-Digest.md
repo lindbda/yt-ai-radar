@@ -1,50 +1,50 @@
 # YT-AI 30-Day Executive Digest
 
-- **Generated:** 2026-11-29 08:57
+- **Generated:** 2026-11-29 18:59
 - **Coverage:** 2026-10-30 to 2026-11-29 across 17 channels
-- **Total Full-Length Videos:** 165 | **Must-Watch (8–10):** 111
+- **Total Full-Length Videos:** 164 | **Must-Watch (8–10):** 112
 
 ## Channel Comparison
 
 | Channel | Videos | Must-Watch (8–10) | Weighted | Avg Score | Primary Focus Tags |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| [@BenAI92](https://www.youtube.com/@BenAI92) | 14 | 13 | 8.88 | 9.21 | `#claude`, `#automation`, `#mcp-and-tools`, `#skills-and-prompts` |
-| [@dylandavisAI](https://www.youtube.com/@dylandavisAI) | 16 | 16 | 8.8 | 9.06 | `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation` |
-| [@TeachersTech](https://www.youtube.com/@TeachersTech) | 7 | 6 | 8.65 | 9.14 | `#automation`, `#app-and-web-building`, `#claude`, `#sponsored-tool` |
-| [@KevinStratvert](https://www.youtube.com/@KevinStratvert) | 9 | 9 | 8.63 | 9.0 | `#skills-and-prompts`, `#automation`, `#ai-agents`, `#creative-media` |
-| [@SkillLeapAI](https://www.youtube.com/@SkillLeapAI) | 6 | 6 | 8.62 | 9.17 | `#claude`, `#skills-and-prompts`, `#automation`, `#claude-workspace` |
-| [@jamesnocode](https://www.youtube.com/@jamesnocode) | 8 | 6 | 8.6 | 9.0 | `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts` |
-| [@JeffSu](https://www.youtube.com/@JeffSu) | 2 | 2 | 8.55 | 10.0 | `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts` |
-| [@simpletivity](https://www.youtube.com/@simpletivity) | 4 | 4 | 8.21 | 8.5 | `#automation`, `#ai-business`, `#sponsored-tool`, `#gemini` |
-| [@RoboNuggets](https://www.youtube.com/@RoboNuggets) | 9 | 6 | 8.06 | 8.11 | `#claude`, `#claude-code`, `#ai-agents`, `#skills-and-prompts` |
-| [@princeeliot](https://www.youtube.com/@princeeliot) | 7 | 4 | 7.99 | 8.0 | `#ai-business`, `#claude`, `#claude-workspace`, `#skills-and-prompts` |
-| [@EricCurts](https://www.youtube.com/@EricCurts) | 1 | 1 | 7.97 | 8.0 | `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news` |
-| [@wearenocode](https://www.youtube.com/@wearenocode) | 13 | 11 | 7.93 | 7.92 | `#claude`, `#claude-code`, `#automation`, `#ai-agents` |
-| [@aiexplained-official](https://www.youtube.com/@aiexplained-official) | 3 | 2 | 7.73 | 7.33 | `#claude`, `#gemini`, `#model-benchmarks`, `#chatgpt` |
-| [@googleantigravity](https://www.youtube.com/@googleantigravity) | 6 | 3 | 7.71 | 7.5 | `#gemini`, `#antigravity`, `#ai-agents`, `#mcp-and-tools` |
-| [@nicksaraev](https://www.youtube.com/@nicksaraev) | 17 | 7 | 7.17 | 6.94 | `#claude`, `#app-and-web-building`, `#ai-news`, `#model-benchmarks` |
-| [@nateherk](https://www.youtube.com/@nateherk) | 24 | 9 | 7.13 | 6.96 | `#claude`, `#claude-code`, `#ai-business`, `#skills-and-prompts` |
-| [@PaulJLipsky](https://www.youtube.com/@PaulJLipsky) | 19 | 6 | 6.78 | 6.47 | `#gemini`, `#claude`, `#chatgpt`, `#ai-news` |
+| [@BenAI92](https://www.youtube.com/@BenAI92) | 15 | 14 | 8.9 | 9.2 | `#claude`, `#automation`, `#mcp-and-tools`, `#skills-and-prompts` |
+| [@dylandavisAI](https://www.youtube.com/@dylandavisAI) | 16 | 16 | 8.81 | 9.06 | `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation` |
+| [@jamesnocode](https://www.youtube.com/@jamesnocode) | 7 | 6 | 8.76 | 9.29 | `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts` |
+| [@TeachersTech](https://www.youtube.com/@TeachersTech) | 7 | 6 | 8.67 | 9.14 | `#automation`, `#app-and-web-building`, `#claude`, `#sponsored-tool` |
+| [@KevinStratvert](https://www.youtube.com/@KevinStratvert) | 9 | 9 | 8.65 | 9.0 | `#skills-and-prompts`, `#automation`, `#ai-agents`, `#creative-media` |
+| [@SkillLeapAI](https://www.youtube.com/@SkillLeapAI) | 6 | 6 | 8.64 | 9.17 | `#claude`, `#skills-and-prompts`, `#automation`, `#claude-workspace` |
+| [@JeffSu](https://www.youtube.com/@JeffSu) | 2 | 2 | 8.58 | 10.0 | `#claude`, `#chatgpt`, `#gemini`, `#skills-and-prompts` |
+| [@simpletivity](https://www.youtube.com/@simpletivity) | 4 | 4 | 8.23 | 8.5 | `#automation`, `#ai-business`, `#sponsored-tool`, `#gemini` |
+| [@RoboNuggets](https://www.youtube.com/@RoboNuggets) | 9 | 6 | 8.07 | 8.11 | `#claude`, `#claude-code`, `#ai-agents`, `#skills-and-prompts` |
+| [@EricCurts](https://www.youtube.com/@EricCurts) | 1 | 1 | 8.01 | 8.0 | `#gemini`, `#education`, `#skills-and-prompts`, `#ai-news` |
+| [@princeeliot](https://www.youtube.com/@princeeliot) | 7 | 4 | 8.0 | 8.0 | `#ai-business`, `#claude`, `#claude-workspace`, `#skills-and-prompts` |
+| [@wearenocode](https://www.youtube.com/@wearenocode) | 13 | 11 | 7.94 | 7.92 | `#claude`, `#claude-code`, `#automation`, `#ai-agents` |
+| [@aiexplained-official](https://www.youtube.com/@aiexplained-official) | 3 | 2 | 7.75 | 7.33 | `#claude`, `#gemini`, `#model-benchmarks`, `#chatgpt` |
+| [@googleantigravity](https://www.youtube.com/@googleantigravity) | 6 | 3 | 7.73 | 7.5 | `#gemini`, `#antigravity`, `#ai-agents`, `#mcp-and-tools` |
+| [@nateherk](https://www.youtube.com/@nateherk) | 25 | 10 | 7.2 | 7.04 | `#claude`, `#claude-code`, `#ai-business`, `#automation` |
+| [@nicksaraev](https://www.youtube.com/@nicksaraev) | 16 | 6 | 7.15 | 6.88 | `#claude`, `#app-and-web-building`, `#ai-news`, `#ai-business` |
+| [@PaulJLipsky](https://www.youtube.com/@PaulJLipsky) | 18 | 6 | 6.87 | 6.56 | `#gemini`, `#claude`, `#model-benchmarks`, `#chatgpt` |
 
 ## Top Themes (Tag Frequency)
 
 - `#claude`: 115 videos
-- `#automation`: 77 videos
+- `#automation`: 79 videos
 - `#skills-and-prompts`: 65 videos
 - `#ai-agents`: 51 videos
-- `#app-and-web-building`: 49 videos
-- `#claude-code`: 41 videos
-- `#chatgpt`: 40 videos
-- `#ai-business`: 40 videos
+- `#app-and-web-building`: 47 videos
+- `#claude-code`: 43 videos
+- `#ai-business`: 41 videos
 - `#mcp-and-tools`: 39 videos
-- `#gemini`: 35 videos
+- `#chatgpt`: 38 videos
+- `#gemini`: 34 videos
 - `#claude-workspace`: 32 videos
-- `#model-benchmarks`: 29 videos
-- `#sponsored-tool`: 24 videos
-- `#ai-news`: 23 videos
-- `#creative-media`: 19 videos
+- `#model-benchmarks`: 28 videos
+- `#sponsored-tool`: 25 videos
+- `#ai-news`: 22 videos
+- `#creative-media`: 20 videos
 - `#antigravity`: 12 videos
-- `#grok`: 10 videos
+- `#grok`: 9 videos
 - `#education`: 7 videos
 
 ## Top 15 Highest-Value Must-Watch Videos
@@ -114,12 +114,12 @@ Learn 15 advanced, actionable tips for mastering Claude 3.5/5.5 workflows, cover
 
 This video provides a complete step-by-step walkthrough of the latest Google Gemini features including Notebooks, Skills, Tasks, and Scheduled Actions using a continuous small-business coffee roaster example.
 
-### 14. [How to Build Your First AI Agent in Claude Code (It Runs Your Week)](https://www.youtube.com/watch?v=p_8qG98AtgY) — **10/10**
-**@TeachersTech** · 2026-11-11 · 19m 23s · `#claude`, `#claude-workspace`, `#ai-agents`, `#automation`, `#mcp-and-tools` *(Basis: Gemini Video + Chapters + Description)*
-
-Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.
-
-### 15. [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo) — **10/10**
+### 14. [How to Use Claude with Blender](https://www.youtube.com/watch?v=hnpNRoKdneo) — **10/10**
 **@KevinStratvert** · 2026-11-18 · 5m 33s · `#claude`, `#mcp-and-tools`, `#ai-agents`, `#creative-media`, `#automation` *(Basis: Gemini Video + Chapters + Description)*
 
 Learn how to link Claude to the 3D design software Blender using a direct tool connection. This allows you to build, change, and animate 3D scenes just by describing what you want in plain English.
+
+### 15. [How to Build Your First AI Agent in Claude Code (It Runs Your Week)](https://www.youtube.com/watch?v=p_8qG98AtgY) — **10/10**
+**@TeachersTech** · 2026-11-11 · 19m 23s · `#claude`, `#claude-workspace`, `#ai-agents`, `#automation`, `#mcp-and-tools` *(Basis: Gemini Video + Chapters + Description)*
+
+Build your own AI assistant to handle boring business chores like drafting emails and tracking inventory without writing a single line of code. This step-by-step guide shows you how to automate your weekly routine.

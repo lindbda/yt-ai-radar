@@ -9,7 +9,7 @@
 
 ## [Building a real-time AI language tutor](https://www.youtube.com/watch?v=Li3fV7uA8Ww)
 **Score:** 6/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 3m 03s · **Views:** 67,420 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-18 · **Duration:** 3m 03s · **Views:** 67,630 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#education`
 
 **Practical Summary:** Google engineers demonstrate how they built a phone-based AI language tutor that works entirely offline. They use a mix of design tools and direct connections to make the AI work seamlessly with phones and smart glasses.
@@ -22,7 +22,7 @@
 
 ## [Google Antigravity, Redesigned](https://www.youtube.com/watch?v=jYWQtG8BBSY)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 213,956 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-17 · **Duration:** 4m 26s · **Views:** 214,743 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#automation` `#app-and-web-building`
 
 **Practical Summary:** Google Antigravity introduced a redesigned interface optimized for orchestrating multiple AI agents in parallel, featuring enhanced composer controls, live browser monitoring, and side-question threads.
@@ -35,7 +35,7 @@
 
 ## [Bug Triage with Gemini 4 Hydrogen and Gemini 4 Carbon](https://www.youtube.com/watch?v=3tacaSEZM9M)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-12 · **Duration:** 1m 51s · **Views:** 30,455 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-12 · **Duration:** 1m 51s · **Views:** 30,535 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#automation` `#mcp-and-tools`
 
 **Practical Summary:** Demonstrates a dual-agent open-source maintenance workflow using Google Antigravity, where specialized Gemini models automatically triage GitHub issues and execute pull requests.
@@ -48,7 +48,7 @@
 
 ## [Voice mode in Google Antigravity](https://www.youtube.com/watch?v=9Y-bOQkXh-I)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-06 · **Duration:** 3m 11s · **Views:** 24,557 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-06 · **Duration:** 3m 11s · **Views:** 24,589 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#app-and-web-building`
 
 **Practical Summary:** Google's new voice feature lets you talk to your AI assistant to change code, approve tasks, and guide development hands-free. It makes building software feel as natural as having a conversation.
@@ -61,7 +61,7 @@
 
 ## [Accelerating cheminformatics with Google Antigravity](https://www.youtube.com/watch?v=afQqqcmLUWw)
 **Score:** 9/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-03 · **Duration:** 4m 40s · **Views:** 10,028 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-03 · **Duration:** 4m 40s · **Views:** 10,039 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#skills-and-prompts`
 
 **Practical Summary:** Google DeepMind researchers demonstrate new cheminformatics skills for Google Antigravity that enable AI agents to automate literature mining, matched molecular pair analysis, predictive potency modeling, and de novo drug candidate design.
@@ -74,7 +74,7 @@
 
 ## [New Updates in Google Antigravity | Episode 9](https://www.youtube.com/watch?v=UO2mTQMlB-8)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-02 · **Duration:** 4m 50s · **Views:** 40,832 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-02 · **Duration:** 4m 50s · **Views:** 40,862 · **Basis:** Gemini Video + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#mcp-and-tools` `#automation`
 
 **Practical Summary:** This update for Google's AI platform introduces better ways for AI bots to talk to each other and new settings for automatically approving safe tasks. It’s designed to make your automated workflows much smoother and faster.

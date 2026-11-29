@@ -9,7 +9,7 @@
 
 ## [How to use Gemini Skills - Google AI Tutorial](https://www.youtube.com/watch?v=z5cSKYwaD4I)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 47,118 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 9m 25s · **Views:** 49,553 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#gemini` `#skills-and-prompts` `#automation`
 
 **Practical Summary:** Learn how to create custom 'Skills' in Google Gemini to automate repetitive tasks like summarizing meeting notes or generating specific reports with consistent formatting.
@@ -24,7 +24,7 @@
 
 ## [How to Never Forget a Follow-Up Email (3 Easy Steps)](https://www.youtube.com/watch?v=2ZsgJzOKR9w)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,472 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 9m 44s · **Views:** 2,500 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-business` `#automation` `#sponsored-tool`
 
 **Practical Summary:** This guide demonstrates how to use AI-powered email features to prioritize client inquiries and automate follow-up reminders so you never lose a potential lead.
@@ -39,7 +39,7 @@
 
 ## [Meet Viktor: The AI Employee That Saves You 5 Hours a Week](https://www.youtube.com/watch?v=ilGGTkm2Yy8)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 9m 15s · **Views:** 2,627 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 9m 15s · **Views:** 2,634 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#ai-agents` `#automation` `#sponsored-tool` `#ai-business`
 
 **Practical Summary:** Learn how to use Viktor, an AI assistant that lives in Slack or Microsoft Teams, to automate business tasks like tracking client follow-ups and drafting personalized emails.
@@ -54,7 +54,7 @@
 
 ## [Turn Your Old Website into Something Fresh with AI](https://www.youtube.com/watch?v=FiF3Lb3virw)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-03 · **Duration:** 8m 33s · **Views:** 2,378 · **Basis:** Gemini Video + Chapters + Description  
+**Date:** 2026-11-03 · **Duration:** 8m 33s · **Views:** 2,385 · **Basis:** Gemini Video + Chapters + Description  
 **Tags:** `#app-and-web-building` `#ai-business` `#sponsored-tool`
 
 **Practical Summary:** Learn how to modernize an outdated website using an AI-powered builder that generates a professional layout from simple text descriptions.

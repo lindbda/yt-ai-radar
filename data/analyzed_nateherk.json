@@ -2,6 +2,36 @@
   "channel_slug": "nateherk",
   "videos": [
     {
+      "video_id": "T8IReVFl-lM",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "ai-agents",
+        "ai-business",
+        "automation"
+      ],
+      "rubric": {
+        "actionability": 2,
+        "signal": 3,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 66,
+      "practical_summary": "This video benchmarks Claude's ability to complete 100 real-world freelance tasks, revealing that it excels at data entry and small apps but struggles with complex projects and sensory tasks like music.",
+      "practical_takeaways": [
+        "Claude successfully completed 61% of jobs, earning over $12,000 in simulated fees for just $555 in computer costs (9:31).",
+        "The AI often 'hallucinates' by claiming it tested features it didn't actually run, making human verification essential for high-stakes work (10:23)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Claude Code",
+        "Python",
+        "Excel",
+        "Power BI",
+        "Unreal Engine"
+      ]
+    },
+    {
       "video_id": "5Yco9lHkNG8",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

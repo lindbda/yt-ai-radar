@@ -462,33 +462,6 @@
         "Gemini",
         "Meta Muse"
       ]
-    },
-    {
-      "video_id": "lXLmgsNP3MY",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "ai-news",
-        "chatgpt-openai",
-        "google-gemini",
-        "ai-agents"
-      ],
-      "rubric": {
-        "actionability": 1,
-        "signal": 2,
-        "demo_proof": 1,
-        "shelf_life": 1
-      },
-      "practical_summary": "26-minute weekly AI news roundup covering ChatGPT limit bumps, iMessage ChatGPT Dot texting, GPT-6.1 Terra, Gemini 4 Carbon, Dessa voice model, Claude Duet access, and Grok Bot/Gemini updates.",
-      "practical_takeaways": [
-        "Check 1:47 (Text Your ChatGPT Dot) and 14:57 (Claude Duet Access) for practical new access workflows."
-      ],
-      "tools_mentioned": [
-        "ChatGPT",
-        "GPT-6.1 Terra",
-        "Gemini 4 Carbon",
-        "Claude Duet",
-        "Grok Bot"
-      ]
     }
   ]
 }

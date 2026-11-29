@@ -1,15 +1,15 @@
 # @jamesnocode (James NoCode) — 30-Day AI Practical Summary
 
 - **Window:** 2026-10-30 to 2026-11-29 (30 days)
-- **Videos Analyzed:** 8 *(skipped 0 Shorts <= 90s)*
-- **Average Usefulness Score:** 9.0 / 10 | **Must-Watch (8–10):** 6
+- **Videos Analyzed:** 7 *(skipped 0 Shorts <= 90s)*
+- **Average Usefulness Score:** 9.29 / 10 | **Must-Watch (8–10):** 6
 - **Top Tags:** `#app-and-web-building`, `#ai-agents`, `#mcp-and-tools`, `#skills-and-prompts`, `#gemini`
 
 ---
 
 ## [Learn 90% of the NEW Google Antigravity in 20 Minutes (2026 Update)](https://www.youtube.com/watch?v=KUtFranDRaw)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 6,096 · **Basis:** Chapters + Description  
+**Date:** 2026-11-26 · **Duration:** 21m 24s · **Views:** 6,779 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#ai-agents` `#app-and-web-building` `#automation`
 
 **Practical Summary:** 21-minute comprehensive tour and live build ('Fridge Chef') in the redesigned Google Antigravity: Software Engineering vs. Knowledge Work layouts, Gemini 4 Carbon/Hydrogen/Neon, Orchestrator, Swarm, Marketplace plugins, /schedule automations, Voice Mode, Remote Control, and built-in browser testing with real cost breakdown.
@@ -24,7 +24,7 @@
 
 ## [Learn 90% Of Supabase In Under 25 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=Pp6aTBoD0DM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,263 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 22m 46s · **Views:** 1,289 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#ai-agents`
 
 **Practical Summary:** 23-minute end-to-end Supabase tutorial connecting a real coding agent to build 'Gift Stash'—covering Postgres tables, SQL Editor, Auth/Logins, Row Level Security, Storage, Realtime updates, and Edge Functions.
@@ -38,7 +38,7 @@
 
 ## [Learn 90% of Google AI Studio’s Advanced Features in Under 25 Minutes (2026)](https://www.youtube.com/watch?v=fVBpYMZzN-0)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,366 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 23m 59s · **Views:** 1,382 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#antigravity` `#app-and-web-building` `#mcp-and-tools`
 
 **Practical Summary:** This deep dive shows you how to use Google's AI playground to test ideas, connect to Google Maps, and sync your work directly to your coding tools. It covers everything from setting rules to tracking your actual costs.
@@ -53,7 +53,7 @@
 
 ## [The Best Free AI Models in OpenCode: I Tested The Top Ones (2026)](https://www.youtube.com/watch?v=WY5-O853Xsg)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 6,123 · **Basis:** Chapters + Description  
+**Date:** 2026-11-13 · **Duration:** 17m 33s · **Views:** 6,216 · **Basis:** Chapters + Description  
 **Tags:** `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** 17.5-minute 3-round head-to-head test (build, rule change, bug fix) comparing free coding models inside OpenCode—DeepSeek, GLM, Beam, and MiMo—with a clear podium ranking.
@@ -67,7 +67,7 @@
 
 ## [Learn 90% of DeepSeek Harness in Under 20 Minutes (Claude Code Alternative)](https://www.youtube.com/watch?v=Szq0P5vEoAs)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 5,011 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 16m 53s · **Views:** 5,077 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-agents` `#app-and-web-building` `#skills-and-prompts`
 
 **Practical Summary:** 17-minute walkthrough of DeepSeek Harness (Claude Code alternative)—covering desktop/web setup, plan mode, subagents, custom plugin creation, automation tasks, cost, and privacy.
@@ -81,7 +81,7 @@
 
 ## [Learn 90% of Codex In Under 20 Minutes (2026 Tutorial)](https://www.youtube.com/watch?v=KlpTiPmidpk)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 2,752 · **Basis:** Chapters + Description  
+**Date:** 2026-11-04 · **Duration:** 18m 19s · **Views:** 2,814 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#app-and-web-building` `#ai-agents` `#skills-and-prompts`
 
 **Practical Summary:** 18-minute practical guide to OpenAI Codex: AGENTS.md setup, plan-first builds, git worktrees for risky edits, subagents, automated code review, custom skills, and scheduled tasks.
@@ -95,7 +95,7 @@
 
 ## [Master OpenCode 2.0 in Under an Hour: Full Course for Beginners (2026)](https://www.youtube.com/watch?v=aLeDrIRbTC8)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-02 · **Duration:** 51m 10s · **Views:** 9,992 · **Basis:** Chapters + Description  
+**Date:** 2026-11-02 · **Duration:** 51m 10s · **Views:** 10,183 · **Basis:** Chapters + Description  
 **Tags:** `#app-and-web-building` `#mcp-and-tools` `#skills-and-prompts`
 
 **Practical Summary:** This is a complete beginner's course on using a free AI coding tool, covering everything from installation to managing helper bots and permissions. It is a perfect starting point for anyone wanting to build apps with AI for free.
@@ -104,19 +104,5 @@
 - Use this as your go-to guide for free AI coding—pay special attention to the lessons on helper bots and setting up permissions (Lessons 5–7 and 11).
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=0s) · [1:49 Lesson 1: Install and first look](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=109s) · [5:35 Lesson 2: Your first chat](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=335s) · [11:48 Lesson 3: Plan and Build](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=708s) · [16:08 Lesson 4: Review, undo and redo](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=968s) · [19:12 Lesson 5: Subagents and custom agents](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=1152s) · [23:36 Lesson 6: Skills](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=1416s) · [26:30 Lesson 7: MCP servers](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=1590s) · [31:40 Lesson 8: Models and providers](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=1900s) · [34:37 Lesson 9: Free models, Go and what it costs](https://www.youtube.com/watch?v=aLeDrIRbTC8&t=2077s)
-
----
-
-## [Lovable Tutorial for Beginners (2026): Build a Real App with AI](https://www.youtube.com/watch?v=Tw_5H6d4PRU)
-**Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-10-30 · **Duration:** 28m 07s · **Views:** 730 · **Basis:** Chapters + Description  
-**Tags:** `#app-and-web-building`
-
-**Practical Summary:** 28-minute beginner Lovable walkthrough building and publishing a live quiz app with leaderboards, Lovable Cloud backend, security scan, and credit cost breakdown.
-
-**Key Takeaways:**
-- Run Lovable's security scan (22:58) and review credit burn before publishing AI-built web apps.
-
-**Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=0s) · [0:41 Part 1: What Lovable is](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=41s) · [2:37 A tour of the dashboard](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=157s) · [3:41 Part 2: Every feature you'll use](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=221s) · [5:14 The editor](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=314s) · [6:10 Chat mode](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=370s) · [7:34 Edit from the preview](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=454s) · [9:42 History and drafts](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=582s) · [10:39 Credits](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=639s) · [11:52 Part 3: Build a real app](https://www.youtube.com/watch?v=Tw_5H6d4PRU&t=712s)
 
 ---

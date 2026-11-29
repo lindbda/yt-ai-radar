@@ -2,6 +2,37 @@
   "channel_slug": "BenAI92",
   "videos": [
     {
+      "video_id": "tHhlKXpJEHE",
+      "source_basis": "Gemini Video + Chapters + Description",
+      "tags": [
+        "claude-code",
+        "automation",
+        "creative-media",
+        "sponsored-tool"
+      ],
+      "rubric": {
+        "actionability": 3,
+        "signal": 2,
+        "demo_proof": 2,
+        "shelf_life": 2
+      },
+      "demo_start_time": 107,
+      "practical_summary": "This guide demonstrates a 6-step workflow to automate video editing using Claude, covering everything from automated cutting and storyboarding to generating motion graphics via code.",
+      "practical_takeaways": [
+        "Use Whisper to generate word-level timestamps so the AI can precisely remove pauses and mistakes from your raw footage (1:47).",
+        "Build a visual design system and storyboard in Claude to preview animations before committing to the final render (6:09)."
+      ],
+      "tools_mentioned": [
+        "Claude",
+        "Whisper",
+        "HyperFrames",
+        "Higgsfield",
+        "Remotion",
+        "Screen Studio",
+        "OBS"
+      ]
+    },
+    {
       "video_id": "6JkQlMufzGE",
       "source_basis": "Gemini Video + Chapters + Description",
       "tags": [

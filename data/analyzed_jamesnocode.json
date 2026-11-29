@@ -170,27 +170,6 @@
         "OpenCode 2.0",
         "MCP"
       ]
-    },
-    {
-      "video_id": "Tw_5H6d4PRU",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 2,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "28-minute beginner Lovable walkthrough building and publishing a live quiz app with leaderboards, Lovable Cloud backend, security scan, and credit cost breakdown.",
-      "practical_takeaways": [
-        "Run Lovable's security scan (22:58) and review credit burn before publishing AI-built web apps."
-      ],
-      "tools_mentioned": [
-        "Lovable",
-        "Lovable Cloud"
-      ]
     }
   ]
 }

@@ -9,7 +9,7 @@
 
 ## [GEG Ohio - November 2026](https://www.youtube.com/watch?v=0ZvYc-ztsnQ)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-18 · **Duration:** 1h 52m · **Views:** 715 · **Basis:** Chapters + Description  
+**Date:** 2026-11-18 · **Duration:** 1h 52m · **Views:** 716 · **Basis:** Chapters + Description  
 **Tags:** `#gemini` `#education` `#skills-and-prompts` `#ai-news`
 
 **Practical Summary:** Nearly 2-hour November 2026 Ohio Google Educator Group (GEG) session with full timestamped agenda and linked Google Doc—covering Gemini Skills, Student Hub, SynthID, publishing Gemini apps to Google Sites, editing files in Gemini, Gemini 4 Hydrogen, NotebookLM/Gemini Notebook updates, and Google Classroom/Workspace AI updates.

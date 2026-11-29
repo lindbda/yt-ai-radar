@@ -1,7 +1,7 @@
 # @dylandavisAI (Dylan Davis) — 30-Day AI Practical Summary
 
 - **Window:** 2026-10-30 to 2026-11-29 (30 days)
-- **Videos Analyzed:** 16 *(skipped 89 Shorts <= 90s)*
+- **Videos Analyzed:** 16 *(skipped 91 Shorts <= 90s)*
 - **Average Usefulness Score:** 9.06 / 10 | **Must-Watch (8–10):** 16
 - **Top Tags:** `#claude`, `#skills-and-prompts`, `#chatgpt`, `#automation`, `#ai-business`
 
@@ -9,7 +9,7 @@
 
 ## [ChatGPT Will Automate the Wrong Thing. Ask This First](https://www.youtube.com/watch?v=QOJcTAmJSiw)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-28 · **Duration:** 14m 25s · **Views:** 1,677 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-28 · **Duration:** 14m 25s · **Views:** 2,463 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** Learn a strategic framework to identify business bottlenecks before automating, ensuring AI solves the right problems rather than just speeding up inefficient tasks.
@@ -22,7 +22,7 @@
 
 ## [ChatGPT & Claude Slop Is Flooding Work. Stop Accepting It](https://www.youtube.com/watch?v=GybI_imqHqQ)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-26 · **Duration:** 15m 24s · **Views:** 6,958 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-26 · **Duration:** 15m 24s · **Views:** 7,608 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-business` `#automation`
 
 **Practical Summary:** Learn a 4-part framework to eliminate 'AI slop' in professional communication by implementing specific prompt structures and team protocols for accountability.
@@ -35,7 +35,7 @@
 
 ## [ChatGPT & Claude: 5 Ways to Check Their Work in Minutes](https://www.youtube.com/watch?v=Lop2lUe_8IA)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-25 · **Duration:** 13m 44s · **Views:** 3,627 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-25 · **Duration:** 13m 44s · **Views:** 3,667 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** Learn a 5-part framework to eliminate the AI review bottleneck by converting complex, subjective tasks into binary, verifiable outputs. The video provides specific prompt templates for citing sources, verifying calculations, and using automated checklists to ensure model accuracy.
@@ -49,7 +49,7 @@
 
 ## [How I Build ChatGPT & Claude Skills With Clients](https://www.youtube.com/watch?v=DHmAQisJV_Q)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-23 · **Duration:** 22m 13s · **Views:** 7,131 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-23 · **Duration:** 22m 13s · **Views:** 7,202 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#skills-and-prompts` `#claude-workspace` `#ai-business` `#education`
 
 **Practical Summary:** Learn a 4-part framework to build reusable AI instructions by reverse-engineering finished work, documenting manual steps, or using AI-led interviews to extract expert judgment.
@@ -62,7 +62,7 @@
 
 ## [ChatGPT Can Catch the Errors Before Your Report Goes Out](https://www.youtube.com/watch?v=nshRjR6IH4A)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-21 · **Duration:** 10m 41s · **Views:** 2,853 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-21 · **Duration:** 10m 41s · **Views:** 2,864 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** Learn a multi-step prompt framework to use AI as a rigorous quality control layer for reports, checking for factual inconsistencies, logical gaps, and credibility issues before sharing.
@@ -75,7 +75,7 @@
 
 ## [New Claude Setup: The Few Parts That Do Most of the Work](https://www.youtube.com/watch?v=lRKAMBrlgPs)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-19 · **Duration:** 19m 50s · **Views:** 121,839 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-19 · **Duration:** 19m 50s · **Views:** 123,407 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-workspace` `#ai-agents` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** This video provides a comprehensive walkthrough of the unified Claude interface, focusing on how to leverage Cowork features like local folder linking and autonomous agents. Viewers learn how to structure folders for AI efficiency, set up recurring scheduled tasks, and manage granular tool permissions for safer automation.
@@ -88,7 +88,7 @@
 
 ## [ChatGPT Prompt Tips Contradict Each Other. Both Are Right](https://www.youtube.com/watch?v=E_9Sl9C7QNM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-18 · **Duration:** 8m 42s · **Views:** 2,787 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-18 · **Duration:** 8m 42s · **Views:** 2,792 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** Learn a 2-question framework to balance specificity and brevity in AI prompts by distinguishing between unique context and general concepts the model already understands.
@@ -101,7 +101,7 @@
 
 ## [5 Habits That Work on People and Backfire on ChatGPT](https://www.youtube.com/watch?v=bC90Djl8Cy8)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-16 · **Duration:** 10m 20s · **Views:** 4,169 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-16 · **Duration:** 10m 20s · **Views:** 4,174 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business` `#education`
 
 **Practical Summary:** Learn five common communication habits that work with humans but fail with AI, and how to replace them with high-leverage prompting techniques like 'rambling' for context and 'interviewing' the model.
@@ -129,7 +129,7 @@
 
 ## [I Tested Claude Fable 5.2 vs Opus 5.5 on Office Work](https://www.youtube.com/watch?v=0SsMF-kepFM)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-13 · **Duration:** 11m 09s · **Views:** 4,074 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-13 · **Duration:** 11m 09s · **Views:** 4,086 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#model-benchmarks` `#ai-business`
 
 **Practical Summary:** Learn a cost-effective workflow for Claude by starting with Opus 5.5 at medium effort for 90% of tasks, only escalating to Fable 5.2 for high-stakes verification or after repeated failures.
@@ -142,7 +142,7 @@
 
 ## [I Don't Write the Prompt Anymore. The AI Pulls It Out of Me](https://www.youtube.com/watch?v=EzDuzrnyuWc)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-11 · **Duration:** 12m 09s · **Views:** 8,873 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-11 · **Duration:** 12m 09s · **Views:** 8,881 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-business`
 
 **Practical Summary:** Dylan Davis demonstrates the 'Interview Rule' prompt architecture, having the AI question you dynamically one question at a time to extract tacit knowledge and expert judgment instead of writing lengthy prompts upfront.
@@ -155,7 +155,7 @@
 
 ## [50 Coaching Sessions In, I See the Same 4 AI Mistakes](https://www.youtube.com/watch?v=GkbfDDGqa2s)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 13m 44s · **Views:** 2,854 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-09 · **Duration:** 13m 44s · **Views:** 2,858 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#ai-business`
 
 **Practical Summary:** Dylan Davis details four common AI implementation failures observed across 50 coaching sessions and provides a structured framework for process auditing, testing, and organizational rollout.
@@ -169,7 +169,7 @@
 
 ## [ChatGPT Can Find the Work It Should Be Doing for You](https://www.youtube.com/watch?v=nOcVlG4VHsY)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-07 · **Duration:** 13m 09s · **Views:** 8,719 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-07 · **Duration:** 13m 09s · **Views:** 8,727 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#automation` `#skills-and-prompts` `#ai-business`
 
 **Practical Summary:** Learn how to systematically identify and automate high-value tasks by auditing real work data from calendars and emails, scoring tasks by complexity, and conducting an LLM interview to generate functional prompt specifications.
@@ -182,7 +182,7 @@
 
 ## [I Stopped Correcting ChatGPT and Claude in the Chat](https://www.youtube.com/watch?v=fgrJVdD12PA)
 **Score:** 8/10 (Must-Watch) — Actionability 3/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-04 · **Duration:** 11m 49s · **Views:** 9,401 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-04 · **Duration:** 11m 49s · **Views:** 9,406 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#ai-agents` `#automation`
 
 **Practical Summary:** Dylan Davis breaks down why native AI memory fails and introduces a three-tiered context architecture—Skills, Project/Folder Instructions, and an audited notes.md file—to make corrections permanent across ChatGPT and Claude sessions.
@@ -195,7 +195,7 @@
 
 ## [What I'd Do If I Started Using ChatGPT Today](https://www.youtube.com/watch?v=uhiT-nv1FXA)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-02 · **Duration:** 15m 21s · **Views:** 9,629 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-02 · **Duration:** 15m 21s · **Views:** 9,647 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#gemini` `#automation` `#skills-and-prompts` `#ai-agents` `#mcp-and-tools`
 
 **Practical Summary:** Dylan Davis outlines a 6-step framework to move beyond simple Q&A prompting into full AI workflow automation. The guide covers leveraging voice dictation, filtering repetitive tasks, saving iterative chats into reusable skills, setting up plugin permissions, and choosing appropriate model reasoning levels.
@@ -208,7 +208,7 @@
 
 ## [Anthropic's Staff Don't Have Better Prompts. They Do This](https://www.youtube.com/watch?v=pEUn-a3Swks)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-10-31 · **Duration:** 14m 50s · **Views:** 30,762 · **Basis:** Gemini Video + Description  
+**Date:** 2026-10-31 · **Duration:** 14m 50s · **Views:** 30,786 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#chatgpt` `#skills-and-prompts` `#automation` `#claude-workspace` `#education`
 
 **Practical Summary:** This video breaks down seven internal AI usage habits from Anthropic's research on its own employees, providing exact prompt templates to stop bottlenecking agents, automate repetitive tasks, and optimize AI context.

@@ -1,15 +1,15 @@
 # @nicksaraev (Nick Saraev) — 30-Day AI Practical Summary
 
 - **Window:** 2026-10-30 to 2026-11-29 (30 days)
-- **Videos Analyzed:** 17 *(skipped 1 Shorts <= 90s)*
-- **Average Usefulness Score:** 6.94 / 10 | **Must-Watch (8–10):** 7
-- **Top Tags:** `#claude`, `#app-and-web-building`, `#ai-news`, `#model-benchmarks`, `#ai-business`
+- **Videos Analyzed:** 16 *(skipped 1 Shorts <= 90s)*
+- **Average Usefulness Score:** 6.88 / 10 | **Must-Watch (8–10):** 6
+- **Top Tags:** `#claude`, `#app-and-web-building`, `#ai-news`, `#ai-business`, `#model-benchmarks`
 
 ---
 
 ## [This NEW Claude Update Literally Changed Everything](https://www.youtube.com/watch?v=F7QcpCl0Lg4)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-25 · **Duration:** 6m 28s · **Views:** 216,381 · **Basis:** Chapters + Description  
+**Date:** 2026-11-25 · **Duration:** 6m 28s · **Views:** 220,372 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-workspace` `#app-and-web-building` `#automation`
 
 **Practical Summary:** Walks through Claude Artifacts becoming installable desktop apps, demonstrating Linnet image editor, Sift folder automation, a 3D office planner, permission levels, and what native AI desktop apps mean for lightweight SaaS.
@@ -24,7 +24,7 @@
 
 ## [The CIA Hack Was a Test Run.. You're Next.](https://www.youtube.com/watch?v=pdRDp3iULGk)
 **Score:** 4/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 1/2  
-**Date:** 2026-11-24 · **Duration:** 7m 30s · **Views:** 85,142 · **Basis:** Chapters + Description  
+**Date:** 2026-11-24 · **Duration:** 7m 30s · **Views:** 85,736 · **Basis:** Chapters + Description  
 **Tags:** `#ai-news` `#ai-agents`
 
 **Practical Summary:** Analysis of recent high-profile AI-assisted security breaches and what shrinking open-internet trust means for agent permissions and personal/business opsec.
@@ -38,7 +38,7 @@
 
 ## [Claude is eating the world](https://www.youtube.com/watch?v=4TnNitqm8uM)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 0/2 · Shelf Life 2/2  
-**Date:** 2026-11-20 · **Duration:** 9m 55s · **Views:** 155,755 · **Basis:** Chapters + Description  
+**Date:** 2026-11-20 · **Duration:** 9m 55s · **Views:** 156,297 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#ai-business` `#ai-news`
 
 **Practical Summary:** Strategic breakdown of Anthropic's IPO filing and why frontier labs absorb thin wrapper ideas—sharing 4 defensive playbooks: skip generic wrappers, build where labs won't go, protect SOPs, and hot-swap models.
@@ -52,7 +52,7 @@
 
 ## [GPT-6.2 Astra Just Dropped, And It's Not Great](https://www.youtube.com/watch?v=JePtqPwfD6M)
 **Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-17 · **Duration:** 12m 37s · **Views:** 145,907 · **Basis:** Chapters + Description  
+**Date:** 2026-11-17 · **Duration:** 12m 37s · **Views:** 146,140 · **Basis:** Chapters + Description  
 **Tags:** `#chatgpt` `#model-benchmarks` `#app-and-web-building`
 
 **Practical Summary:** Hands-on 5-build stress test of OpenAI's GPT-6.2 Astra (landing pages, 3D water scene, arena shooter, robot escape level) comparing cost-per-task and visual/code reliability against competitors.
@@ -66,7 +66,7 @@
 
 ## [Something strange is happening to the internet](https://www.youtube.com/watch?v=kM7lnhS_uE8)
 **Score:** 3/10 (Skip / Light) — Actionability 1/3 · Signal 1/3 · Demo 0/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 6m 03s · **Views:** 301,537 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-16 · **Duration:** 6m 03s · **Views:** 302,168 · **Basis:** Gemini Video + Description  
 **Tags:** `#ai-news` `#ai-agents`
 
 **Practical Summary:** This video provides commentary on recent major infrastructure and banking outages, examining how open-weight AI models and autonomous agents might be accelerating cybersecurity threats.
@@ -79,7 +79,7 @@
 
 ## [It's Happening. Robots Just Took Another Blue Collar Job](https://www.youtube.com/watch?v=EMysvWtyK0o)
 **Score:** 5/10 (Useful Skim) — Actionability 1/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-11-16 · **Duration:** 8m 34s · **Views:** 34,739 · **Basis:** Chapters + Description  
+**Date:** 2026-11-16 · **Duration:** 8m 34s · **Views:** 34,876 · **Basis:** Chapters + Description  
 **Tags:** `#ai-news`
 
 **Practical Summary:** Essay on physical robotics and automation adoption (bathroom-cleaning robots, autonomous rideshare, creative industries) and what human skills remain defensible.
@@ -93,7 +93,7 @@
 
 ## [The Highest-Paying Careers for The Next 2+ Years](https://www.youtube.com/watch?v=Pyl5yyT7h-g)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-14 · **Duration:** 38m 24s · **Views:** 430,116 · **Basis:** Chapters + Description  
+**Date:** 2026-11-14 · **Duration:** 38m 24s · **Views:** 438,868 · **Basis:** Chapters + Description  
 **Tags:** `#ai-business` `#skills-and-prompts`
 
 **Practical Summary:** 38-minute breakdown of 6 high-leverage AI-era career paths (starting with Forward Deployed Engineer) built around four economic shifts as agents run longer autonomously.
@@ -107,7 +107,7 @@
 
 ## [Jensen Just Popped The AI Bubble](https://www.youtube.com/watch?v=PvhjesKPASs)
 **Score:** 3/10 (Skip / Light) — Actionability 1/3 · Signal 2/3 · Demo 0/2 · Shelf Life 0/2  
-**Date:** 2026-11-12 · **Duration:** 6m 46s · **Views:** 130,375 · **Basis:** Chapters + Description  
+**Date:** 2026-11-12 · **Duration:** 6m 46s · **Views:** 130,411 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#chatgpt` `#ai-news` `#ai-business`
 
 **Practical Summary:** 7-minute market reaction to NVIDIA leadership news and predictions on custom silicon vs. frontier labs.
@@ -121,7 +121,7 @@
 
 ## [I Threw $1000 at Fable 5.2 to Build The Coolest Demos Possible](https://www.youtube.com/watch?v=wpFw66kKixU)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-11 · **Duration:** 16m 14s · **Views:** 184,243 · **Basis:** Chapters + Description  
+**Date:** 2026-11-11 · **Duration:** 16m 14s · **Views:** 184,453 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#creative-media` `#model-benchmarks`
 
 **Practical Summary:** See what $1,000 worth of AI power can create, featuring 15 impressive 3D games and lighting demos. The video shares the exact instruction patterns and costs for building these interactive experiences.
@@ -135,7 +135,7 @@
 
 ## [13 INSANE Things You Can Build w/ Claude Fable 5.2](https://www.youtube.com/watch?v=5mA9Hab09Do)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-10 · **Duration:** 9m 13s · **Views:** 329,663 · **Basis:** Chapters + Description  
+**Date:** 2026-11-10 · **Duration:** 9m 13s · **Views:** 330,011 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#app-and-web-building` `#creative-media`
 
 **Practical Summary:** Fast 9-minute tour of 13 interactive builds in Claude Fable 5.2—including a wind-up racing game, code-driven clay stop-motion, Kintsugi physics bowl, and tactile UI dials.
@@ -149,7 +149,7 @@
 
 ## [Anthropic has just DROPPED A NUKE! (Fable 5.2)](https://www.youtube.com/watch?v=foCBPrpbO68)
 **Score:** 7/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-11-09 · **Duration:** 8m 30s · **Views:** 431,265 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 8m 30s · **Views:** 431,311 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#model-benchmarks` `#claude-workspace`
 
 **Practical Summary:** 8.5-minute launch-day test of Claude Fable 5.2 covering benchmark gains, live websites, particle simulations, nested virtual computers, and knowledge-work suitability.
@@ -163,7 +163,7 @@
 
 ## [13 AI Hacks That Will Actually Improve Your Life](https://www.youtube.com/watch?v=yMKHtJpgZzc)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-09 · **Duration:** 10m 47s · **Views:** 283,522 · **Basis:** Chapters + Description  
+**Date:** 2026-11-09 · **Duration:** 10m 47s · **Views:** 284,243 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#skills-and-prompts`
 
 **Practical Summary:** 11-minute rapid-fire walkthrough of 13 practical personal workflows using Claude Code and voice/calling agents—such as calling your ISP to negotiate bills, diagnosing/speeding up your PC, and automating data-broker opt-outs.
@@ -177,7 +177,7 @@
 
 ## [How The #1 AI Engineer in The World Actually Uses AI](https://www.youtube.com/watch?v=3wCkFtIz88g)
 **Score:** 9/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 1/2 · Shelf Life 2/2  
-**Date:** 2026-11-05 · **Duration:** 5m 23s · **Views:** 902,178 · **Basis:** Chapters + Description  
+**Date:** 2026-11-05 · **Duration:** 5m 23s · **Views:** 905,339 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#skills-and-prompts` `#claude-code`
 
 **Practical Summary:** 5-minute distillation of Andrej Karpathy's real daily AI habits: short plain-English prompts, screenshots over long text explanations, custom personal model tests, cheap filters before Sonnet subagents, and sharing raw data rather than rigid apps.
@@ -191,7 +191,7 @@
 
 ## [33 Life-Changing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-02 · **Duration:** 14m 26s · **Views:** 1,728,329 · **Basis:** Chapters + Description  
+**Date:** 2026-11-02 · **Duration:** 14m 26s · **Views:** 1,740,968 · **Basis:** Chapters + Description  
 **Tags:** `#claude` `#claude-code` `#automation` `#app-and-web-building`
 
 **Practical Summary:** 14.5-minute showcase of 33 concrete Claude Code & Claude projects across home hardware, personal finance, and creative utilities—removing smart-TV ads, fixing routers, repurposing old iPads, canceling subscriptions, and translating kids' games (free prompt pack).
@@ -205,7 +205,7 @@
 
 ## [THE world's shortest Claude Code course (5 mins)](https://www.youtube.com/watch?v=8c6JZ18W0Bo)
 **Score:** 10/10 (Must-Watch) — Actionability 3/3 · Signal 3/3 · Demo 2/2 · Shelf Life 2/2  
-**Date:** 2026-11-01 · **Duration:** 4m 50s · **Views:** 577,127 · **Basis:** Gemini Video + Description  
+**Date:** 2026-11-01 · **Duration:** 4m 50s · **Views:** 581,122 · **Basis:** Gemini Video + Description  
 **Tags:** `#claude` `#claude-code` `#claude-workspace` `#ai-agents` `#skills-and-prompts`
 
 **Practical Summary:** This quick guide shows you how to set up Claude on your computer to build apps and automate your daily work. You'll learn how to give Claude a memory so it remembers your project details every time you start a new chat.
@@ -218,7 +218,7 @@
 
 ## [Why Big Corporations are Secretly Shifting to Chinese AI Models](https://www.youtube.com/watch?v=rl6QMOrwY5w)
 **Score:** 6/10 (Useful Skim) — Actionability 2/3 · Signal 2/3 · Demo 1/2 · Shelf Life 1/2  
-**Date:** 2026-10-31 · **Duration:** 11m 52s · **Views:** 114,088 · **Basis:** Chapters + Description  
+**Date:** 2026-10-31 · **Duration:** 11m 52s · **Views:** 114,244 · **Basis:** Chapters + Description  
 **Tags:** `#model-benchmarks` `#ai-business` `#sponsored-tool`
 
 **Practical Summary:** 12-minute analysis of why teams adopt open-weight/Chinese coding models like Kimi K3.1 Pro (price, 'good enough' benchmarks, deployment control, and security trade-offs).
@@ -227,19 +227,5 @@
 - Weigh cost vs. data-residency requirements before routing enterprise code through third-party hosted open-weight APIs.
 
 **Key Chapters:** [0:00 Intro](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=0s) · [0:50 How Big This Actually Is](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=50s) · [1:51 Reason One: Price](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=111s) · [2:50 Reason Two: Good Enough](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=170s) · [4:52 Reason Three: Control](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=292s) · [6:51 Try It Yourself](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=411s) · [9:06 The Risks](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=546s) · [9:24 What I Would Do](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=564s) · [11:24 Final Thoughts](https://www.youtube.com/watch?v=rl6QMOrwY5w&t=684s)
-
----
-
-## [OpenAI Made Vibe Coding Too Cheap It Feels Unfair](https://www.youtube.com/watch?v=lPo36U3q3h0)
-**Score:** 8/10 (Must-Watch) — Actionability 2/3 · Signal 3/3 · Demo 2/2 · Shelf Life 1/2  
-**Date:** 2026-10-30 · **Duration:** 13m 06s · **Views:** 102,319 · **Basis:** Chapters + Description  
-**Tags:** `#claude` `#chatgpt` `#model-benchmarks` `#app-and-web-building`
-
-**Practical Summary:** 13-minute controlled benchmark comparing OpenAI's GPT-6.1 Terra vs. Claude Opus across 5 builds, token/time cost, computer use, vision, factual error rate, and the effort picker.
-
-**Key Takeaways:**
-- Use GPT-6.1 Terra with the effort picker when token cost matters on bulk coding, and keep Opus for lower factual error rate.
-
-**Key Chapters:** [0:00 GPT-6.1 Terra Is Here](https://www.youtube.com/watch?v=lPo36U3q3h0&t=0s) · [0:18 How I Tested Both Models](https://www.youtube.com/watch?v=lPo36U3q3h0&t=18s) · [0:54 Build Time and Tokens: Terra vs Opus](https://www.youtube.com/watch?v=lPo36U3q3h0&t=54s) · [1:27 Stormwatch](https://www.youtube.com/watch?v=lPo36U3q3h0&t=87s) · [2:45 The Long Night](https://www.youtube.com/watch?v=lPo36U3q3h0&t=165s) · [3:40 Minecraft](https://www.youtube.com/watch?v=lPo36U3q3h0&t=220s) · [4:12 Neon Drift](https://www.youtube.com/watch?v=lPo36U3q3h0&t=252s) · [5:22 Meridian Landing Page](https://www.youtube.com/watch?v=lPo36U3q3h0&t=322s) · [6:20 What Did We Learn?](https://www.youtube.com/watch?v=lPo36U3q3h0&t=380s) · [6:56 Usability: The Effort Picker](https://www.youtube.com/watch?v=lPo36U3q3h0&t=416s)
 
 ---

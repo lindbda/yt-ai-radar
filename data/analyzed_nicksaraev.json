@@ -360,28 +360,6 @@
       "tools_mentioned": [
         "Kimi K3.1 Pro"
       ]
-    },
-    {
-      "video_id": "lPo36U3q3h0",
-      "source_basis": "Chapters + Description",
-      "tags": [
-        "model-benchmarks",
-        "app-and-web-building"
-      ],
-      "rubric": {
-        "actionability": 2,
-        "signal": 3,
-        "demo_proof": 2,
-        "shelf_life": 1
-      },
-      "practical_summary": "13-minute controlled benchmark comparing OpenAI's GPT-6.1 Terra vs. Claude Opus across 5 builds, token/time cost, computer use, vision, factual error rate, and the effort picker.",
-      "practical_takeaways": [
-        "Use GPT-6.1 Terra with the effort picker when token cost matters on bulk coding, and keep Opus for lower factual error rate."
-      ],
-      "tools_mentioned": [
-        "GPT-6.1 Terra",
-        "Claude Opus"
-      ]
     }
   ]
 }
